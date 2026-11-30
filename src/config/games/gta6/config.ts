@@ -1,4 +1,5 @@
 import { applyMysteryGuides } from './mysteryGuides'
+import { NOVEMBER30_NEW_PINS } from './november30Refresh'
 import type { GameMarker } from '@/types/game'
 import { defineGame } from '@/config/games/defineGame'
 import { gta6Categories } from '@/config/games/gta6/categories'
@@ -12,7 +13,7 @@ import { applyCatalogRefresh } from './catalogRefresh'
 import { deduplicateGta6Pins } from './deduplication'
 import { addReviewedVariants } from './extraVariants'
 
-export const gta6Catalog = addReviewedDiscoveries(applyCatalogRefresh(addReviewedVariants(applyVehicleCorrections([...GTA6_STORY_PINS, ...communityMarkers, ...(markers as GameMarker[])]))))
+export const gta6Catalog = [...addReviewedDiscoveries(applyCatalogRefresh(addReviewedVariants(applyVehicleCorrections([...GTA6_STORY_PINS, ...communityMarkers, ...(markers as GameMarker[])])))), ...NOVEMBER30_NEW_PINS]
 
 /**
  * Bounds match the published Leonida marker extent, padded so the map stays square.

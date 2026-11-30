@@ -1,23 +1,30 @@
 {
-  "reviewedAt": "2026-11-27",
+  "reviewedAt": "2026-11-30",
   "scope": "Automatic scan of encounter, easter-egg and missing-tourist records; named guide families reviewed against linked sources. This is not an in-game validation of every coordinate.",
-  "scanned": 591,
-  "enriched": 46,
+  "scanned": 607,
+  "enriched": 66,
   "families": {
     "alien": 3,
     "missing-persons": 12,
     "skunk-ape": 14,
     "final-flush": 12,
     "crab-lab": 4,
-    "haunted-hotel": 1
+    "haunted-hotel": 1,
+    "november-30": 20
   },
   "counts": {
-    "source-reviewed-guide": 29,
-    "needs-source-review": 530,
+    "source-reviewed-guide": 49,
+    "needs-source-review": 526,
     "existing-detail": 15,
     "quest-context-added-position-pending": 17
   },
   "rows": [
+    {
+      "id": "gta6-community-safehouse-001",
+      "title": "Jason's House",
+      "category": "community-safehouse",
+      "status": "source-reviewed-guide"
+    },
     {
       "id": "gta6-community-safehouse-003",
       "title": "Starlet Motel",
@@ -53,6 +60,12 @@
       "title": "Tree man",
       "category": "community-random-event",
       "status": "needs-source-review"
+    },
+    {
+      "id": "gta6-community-weapon-spawn-003",
+      "title": "Smuggler Gorse 425",
+      "category": "community-unique-weapon",
+      "status": "source-reviewed-guide"
     },
     {
       "id": "gta6-community-hidden-package-018",
@@ -403,6 +416,12 @@
       "status": "needs-source-review"
     },
     {
+      "id": "gta6-community-weapon-spawn-033",
+      "title": "Buntosaurus Bat",
+      "category": "community-unique-weapon",
+      "status": "source-reviewed-guide"
+    },
+    {
       "id": "gta6-community-random-event-063",
       "title": "Alien Encounter",
       "category": "community-random-event",
@@ -437,6 +456,12 @@
       "title": "Influencer Livestreaming on Bridge",
       "category": "community-random-event",
       "status": "needs-source-review"
+    },
+    {
+      "id": "gta6-community-weapon-spawn-039",
+      "title": "Drug Mule KZ-59",
+      "category": "community-unique-weapon",
+      "status": "source-reviewed-guide"
     },
     {
       "id": "gta6-community-random-event-069",
@@ -1063,6 +1088,12 @@
       "status": "needs-source-review"
     },
     {
+      "id": "gta6-community-weapon-spawn-078",
+      "title": "Couch Potato Mustang .357",
+      "category": "community-unique-weapon",
+      "status": "source-reviewed-guide"
+    },
+    {
       "id": "gta6-community-random-event-172",
       "title": "Kingfisher Intimidation",
       "category": "community-random-event",
@@ -1225,6 +1256,12 @@
       "status": "needs-source-review"
     },
     {
+      "id": "gta6-community-unique-weapon-018",
+      "title": "Tallaloko Knife",
+      "category": "community-unique-weapon",
+      "status": "source-reviewed-guide"
+    },
+    {
       "id": "gta6-community-hidden-package-105",
       "title": "Easter Egg: Porn Studio Basement",
       "category": "community-easter-egg",
@@ -1354,7 +1391,7 @@
       "id": "gta6-community-hidden-package-129",
       "title": "Fountain of Youth",
       "category": "community-easter-egg",
-      "status": "needs-source-review"
+      "status": "source-reviewed-guide"
     },
     {
       "id": "gta6-community-random-event-213",
@@ -1558,7 +1595,7 @@
       "id": "gta6-community-random-event-243",
       "title": "Bikini Robbery",
       "category": "community-random-event",
-      "status": "needs-source-review"
+      "status": "source-reviewed-guide"
     },
     {
       "id": "gta6-community-random-event-244",
@@ -2038,7 +2075,7 @@
       "id": "gta6-community-random-event-312",
       "title": "Trip of a Lifetime",
       "category": "community-random-event",
-      "status": "needs-source-review"
+      "status": "source-reviewed-guide"
     },
     {
       "id": "gta6-community-random-event-313",
@@ -2155,6 +2192,12 @@
       "status": "needs-source-review"
     },
     {
+      "id": "gta6-community-police-station-018",
+      "title": "Port Gellhorn Vehicle Impound Lot",
+      "category": "community-police-station",
+      "status": "source-reviewed-guide"
+    },
+    {
       "id": "gta6-community-random-event-330",
       "title": "Gang Robbery",
       "category": "community-random-event",
@@ -2207,6 +2250,12 @@
       "title": "Naked Yoga",
       "category": "community-random-event",
       "status": "needs-source-review"
+    },
+    {
+      "id": "gta6-community-easter-egg-022",
+      "title": "Burg Facility 1",
+      "category": "community-underwater",
+      "status": "source-reviewed-guide"
     },
     {
       "id": "gta6-community-random-event-339",
@@ -2554,7 +2603,7 @@
       "id": "gta6-community-easter-egg-038",
       "title": "Mysterious Purple Drank",
       "category": "community-easter-egg",
-      "status": "needs-source-review"
+      "status": "source-reviewed-guide"
     },
     {
       "id": "gta6-community-random-event-386",
@@ -2935,6 +2984,12 @@
       "status": "needs-source-review"
     },
     {
+      "id": "gta6-community-style-magazine-006",
+      "title": "Styling Magazine: Jason Hair Style",
+      "category": "community-style-magazine",
+      "status": "source-reviewed-guide"
+    },
+    {
       "id": "gta6-community-random-event-414",
       "title": "Bridge Jump & Car Chase",
       "category": "community-random-event",
@@ -2965,9 +3020,21 @@
       "status": "needs-source-review"
     },
     {
+      "id": "gta6-loc-1089558",
+      "title": "Dino Golf Challenge",
+      "category": "mg-29015",
+      "status": "source-reviewed-guide"
+    },
+    {
       "id": "gta6-loc-1089607",
       "title": "The Rusty Anchor",
       "category": "mg-29031",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-loc-1090216",
+      "title": "Poppers Convenience Store",
+      "category": "mg-29051",
       "status": "source-reviewed-guide"
     },
     {
@@ -3112,6 +3179,36 @@
       "id": "gta6-community-safe-070",
       "title": "Safe - Abandoned Research Lab",
       "category": "mg-29083",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-community-safe-079",
+      "title": "Safe (Lake Tallaloko cabin)",
+      "category": "mg-29083",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-community-standout-vehicle-100",
+      "title": "Western Peacock Sovereign",
+      "category": "mg-29095",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-community-standout-vehicle-105",
+      "title": "Karin Cheshire Rebel",
+      "category": "mg-29095",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-community-standout-vehicle-109",
+      "title": "Seashark Revolutionary Azure",
+      "category": "mg-29095",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-community-standout-vehicle-207",
+      "title": "Airgator Will O' The Wisp Airboat",
+      "category": "mg-29095",
       "status": "source-reviewed-guide"
     },
     {

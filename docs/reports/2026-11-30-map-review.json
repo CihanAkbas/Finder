@@ -1,0 +1,1032 @@
+{
+  "reviewedAt": "2026-11-30",
+  "scope": "General public-source review since the November 27 snapshot. Positions are published community estimates, not in-game verification. No claim of whole-game completeness.",
+  "sources": [
+    "https://gta6gps.com/map/whats-new",
+    "https://assets.gta6gps.com/app/map/data.b79031087e30.json",
+    "https://sixintelhq.com/changelog",
+    "https://gta6map.city/secrets/new/"
+  ],
+  "sourceSnapshots": {
+    "previousCount": 3711,
+    "currentCount": 3743,
+    "currentSha256": "ce85a61844ea95233f0291ea82feddddb82eb65ec11e1697d539a0c1ee4d95dd"
+  },
+  "counts": {
+    "added-as-community-estimate": 2,
+    "deferred": 5,
+    "existing-pin-reused": 27
+  },
+  "additions": [
+    {
+      "id": "pin-919092",
+      "name": "Western Peacock Sovereign",
+      "cat": "unique-vehicles",
+      "x": -6233,
+      "y": -788,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-community-standout-vehicle-100"
+    },
+    {
+      "id": "pin-919093",
+      "name": "Collectible Card",
+      "cat": "collectible-cards",
+      "x": -5604,
+      "y": 4486,
+      "status": "added-as-community-estimate",
+      "canonicalId": "gta6-gps-pin-919093",
+      "note": "Set/name incomplete; kept in additional cards rather than a named collection."
+    },
+    {
+      "id": "pin-919094",
+      "name": "Karin Cheshire Rebel",
+      "cat": "unique-vehicles",
+      "x": -5640,
+      "y": 4488,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-community-standout-vehicle-105"
+    },
+    {
+      "id": "pin-919095",
+      "name": "Two women stuck in a house",
+      "cat": "random-events",
+      "x": -1187,
+      "y": 220,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-community-random-event-243"
+    },
+    {
+      "id": "pin-919097",
+      "name": "Flamingo",
+      "cat": "flamingos",
+      "x": -2886,
+      "y": 724,
+      "status": "deferred",
+      "reason": "Nearby existing flamingo and another source marker; exact separate collectible not established."
+    },
+    {
+      "id": "pin-919098",
+      "name": "Collectible Card",
+      "cat": "collectible-cards",
+      "x": -1063,
+      "y": 217,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-loc-1098108"
+    },
+    {
+      "id": "pin-919099",
+      "name": "Flamingo",
+      "cat": "flamingos",
+      "x": -2843,
+      "y": 719,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-community-cocaine-flamingo-023"
+    },
+    {
+      "id": "pin-919101",
+      "name": "Collectible Card",
+      "cat": "collectible-cards",
+      "x": -1252,
+      "y": 24,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-loc-1098145"
+    },
+    {
+      "id": "pin-919102",
+      "name": "Collectible Card",
+      "cat": "collectible-cards",
+      "x": -1963,
+      "y": -2057,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-loc-1098144"
+    },
+    {
+      "id": "pin-919103",
+      "name": "Collectible Card",
+      "cat": "collectible-cards",
+      "x": -1137,
+      "y": 2718,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-loc-1098161"
+    },
+    {
+      "id": "pin-919105",
+      "name": "Angel Cienfuegos — Silver",
+      "cat": "collectible-cards",
+      "x": -1207,
+      "y": 2968,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-loc-1098143"
+    },
+    {
+      "id": "pin-919106",
+      "name": "Collectible Card",
+      "cat": "collectible-cards",
+      "x": -5017,
+      "y": -3067,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-loc-1098148"
+    },
+    {
+      "id": "pin-919107",
+      "name": "Collectible Card",
+      "cat": "collectible-cards",
+      "x": 1477,
+      "y": 608,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-loc-1098147"
+    },
+    {
+      "id": "pin-919108",
+      "name": "Collectible Card",
+      "cat": "collectible-cards",
+      "x": -4393,
+      "y": 2498,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-loc-1098146"
+    },
+    {
+      "id": "pin-919109",
+      "name": "Harold Toye — Blue",
+      "cat": "collectible-cards",
+      "x": -1215,
+      "y": -1857,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-loc-1098149"
+    },
+    {
+      "id": "pin-919110",
+      "name": "Julian Cruz — Silver",
+      "cat": "collectible-cards",
+      "x": -4862,
+      "y": -3425,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-loc-1098155"
+    },
+    {
+      "id": "pin-919113",
+      "name": "Collectible Card",
+      "cat": "collectible-cards",
+      "x": -1125,
+      "y": 1352,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-loc-1098159"
+    },
+    {
+      "id": "pin-919114",
+      "name": "Collectible Card",
+      "cat": "collectible-cards",
+      "x": -6894,
+      "y": 287,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-loc-1098162"
+    },
+    {
+      "id": "pin-919115",
+      "name": "Collectible Card",
+      "cat": "collectible-cards",
+      "x": -754,
+      "y": -1266,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-loc-1098164"
+    },
+    {
+      "id": "pin-919116",
+      "name": "Book",
+      "cat": "books",
+      "x": -2350,
+      "y": -5521,
+      "status": "deferred",
+      "reason": "Book identity/placement conflicts with nearby Lethal by Design and Body Copy records."
+    },
+    {
+      "id": "pin-919117",
+      "name": "Book",
+      "cat": "books",
+      "x": -2356,
+      "y": -5529,
+      "status": "deferred",
+      "reason": "Book identity/placement requires comparison with the existing house inventory."
+    },
+    {
+      "id": "pin-919118",
+      "name": "Style Unlock",
+      "cat": "style-unlocks",
+      "x": -2647,
+      "y": 462,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-community-style-magazine-006"
+    },
+    {
+      "id": "pin-919121",
+      "name": "Collectible Card",
+      "cat": "collectible-cards",
+      "x": 178,
+      "y": 4713,
+      "status": "added-as-community-estimate",
+      "canonicalId": "gta6-gps-pin-919121",
+      "note": "Set/name incomplete; kept in additional cards rather than a named collection."
+    },
+    {
+      "id": "pin-919122",
+      "name": "Airgator Airboat 09 (flame decals)",
+      "cat": "unique-vehicles",
+      "x": -3789,
+      "y": 1956,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-community-standout-vehicle-207"
+    },
+    {
+      "id": "pin-919123",
+      "name": "Collectible Card",
+      "cat": "collectible-cards",
+      "x": -980,
+      "y": 1485,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-loc-1097979"
+    },
+    {
+      "id": "pin-919124",
+      "name": "Magazine",
+      "cat": "magazines",
+      "x": -3370,
+      "y": 2820,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-community-magazine-103"
+    },
+    {
+      "id": "pin-919125",
+      "name": "Spiked drink skydive",
+      "cat": "random-events",
+      "x": -625,
+      "y": 724,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-community-easter-egg-038"
+    },
+    {
+      "id": "pin-919126",
+      "name": "Mysterious container",
+      "cat": "random-events",
+      "x": -1355,
+      "y": 7119,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-community-random-event-312",
+      "note": "Same documented Backrooms trip; retain current search-area pin and explain entrance uncertainty."
+    },
+    {
+      "id": "pin-919127",
+      "name": "Collectible Card",
+      "cat": "collectible-cards",
+      "x": -1422,
+      "y": -1137,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-loc-1098061"
+    },
+    {
+      "id": "pin-919128",
+      "name": "Collectible Card",
+      "cat": "collectible-cards",
+      "x": 63,
+      "y": 3679,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-loc-1097967"
+    },
+    {
+      "id": "pin-919131",
+      "name": "Main Mission",
+      "cat": "main-missions",
+      "x": -6344,
+      "y": 4511,
+      "status": "deferred",
+      "reason": "Unnamed main mission; no separate physical pin added."
+    },
+    {
+      "id": "pin-919132",
+      "name": "Revolutionary Azure",
+      "cat": "unique-vehicles",
+      "x": -2876,
+      "y": -6271,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-community-standout-vehicle-109"
+    },
+    {
+      "id": "pin-919133",
+      "name": "Impounded Vehicle",
+      "cat": "optional-missions",
+      "x": -6253,
+      "y": 3178,
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-community-police-station-018"
+    },
+    {
+      "id": "pin-919134",
+      "name": "Twist Wrist, Smash, Grab",
+      "cat": "optional-missions",
+      "x": -6381,
+      "y": 3935,
+      "status": "deferred",
+      "reason": "Already present in the story checklist; story-help map layer remains removed."
+    }
+  ],
+  "changedExistingSourceRecords": [
+    {
+      "id": "pin-914941",
+      "name": "Granny robber",
+      "changedFields": [
+        "name",
+        "description"
+      ],
+      "previousBinding": "gta6-community-random-event-010",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-915511",
+      "name": "Bravado Gauntlet Hellfire",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1091170",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-915671",
+      "name": "Wrong fuel",
+      "changedFields": [
+        "name",
+        "description"
+      ],
+      "previousBinding": "gta6-gps-pin-915671",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-915678",
+      "name": "Swamp plane crash",
+      "changedFields": [
+        "name",
+        "description"
+      ],
+      "previousBinding": "gta6-community-random-event-004",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-915680",
+      "name": "Luxury sports cars",
+      "changedFields": [
+        "name"
+      ],
+      "previousBinding": "gta6-gps-pin-915680",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-915697",
+      "name": "Plane crash in the hills",
+      "changedFields": [
+        "name",
+        "description"
+      ],
+      "previousBinding": "gta6-gps-pin-915697",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-915728",
+      "name": "Bravado Banshee",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1091167",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-915729",
+      "name": "Piccia Furia",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1091169",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-915730",
+      "name": "Granforma Zorrusso",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1091163",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-915731",
+      "name": "Invetero Coquette D10",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1091165",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-915732",
+      "name": "Pegassi '96 Infernus",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1091164",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-915733",
+      "name": "Pegassi Vitello",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1091166",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-915734",
+      "name": "Ascot Paragon",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1091168",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-915735",
+      "name": "Pegassi Tempesta",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1091171",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-915740",
+      "name": "Gang shootout aftermath",
+      "changedFields": [
+        "name",
+        "description"
+      ],
+      "previousBinding": "gta6-gps-pin-915740",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-916245",
+      "name": "Brian's Lockup",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": null,
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-916249",
+      "name": "Garage Safe - Nova Auto Junkyard",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1090294",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-916983",
+      "name": "Progen Purple Drank Emerus",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1091182",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-916984",
+      "name": "Progen Royal Ruby Emerus",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1091188",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-916987",
+      "name": "Pegassi Charred Toros",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1091191",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-916992",
+      "name": "Vapid Truth & Justice Caracara",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1091196",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-916994",
+      "name": "Vapid Smuggler Caracara",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1091198",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-917794",
+      "name": "Gun Nut SMS-01",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-unique-weapon-038",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-917806",
+      "name": "Drunk old sailor",
+      "changedFields": [
+        "name",
+        "description"
+      ],
+      "previousBinding": "gta6-community-random-event-346",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-917808",
+      "name": "Collectible Card",
+      "changedFields": [
+        "name",
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1098206",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-917809",
+      "name": "Contraband in the trunk",
+      "changedFields": [
+        "name",
+        "description"
+      ],
+      "previousBinding": "gta6-community-random-event-149",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-917810",
+      "name": "Missing Tourist",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-gps-pin-917810",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-917812",
+      "name": "Shark attack on a drug boat",
+      "changedFields": [
+        "name",
+        "description"
+      ],
+      "previousBinding": "gta6-gps-pin-917812",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-917831",
+      "name": "Polar bear and animal activists",
+      "changedFields": [
+        "name",
+        "description"
+      ],
+      "previousBinding": "gta6-gps-pin-917831",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-917837",
+      "name": "Declasse Twinstripe Vigero",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-088",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-917850",
+      "name": "Missing Tourist",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-gps-pin-917850",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-917877",
+      "name": "Collectible Card",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1091911",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-917900",
+      "name": "Maibatsu '97 Penumbra FF (Paul Walker tribute)",
+      "changedFields": [
+        "name"
+      ],
+      "previousBinding": "gta6-gps-pin-917900",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918019",
+      "name": "Pegassi Gold Rush Tempesta",
+      "changedFields": [
+        "x",
+        "y",
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-240",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918057",
+      "name": "The Truman Show garage",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": null,
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918063",
+      "name": "Maibatsu Partytime Caddy",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-104",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918065",
+      "name": "Declasse Mud Crasher Rancher",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-117",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918077",
+      "name": "Pegassi Lustrous Toros",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-140",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918111",
+      "name": "Dundreary Sal's Chino",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-203",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918126",
+      "name": "Grotti Itali RSX",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-gps-pin-918126",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918132",
+      "name": "Collectible Card",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-gps-pin-918132",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918290",
+      "name": "Basketball Hoop",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": null,
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918412",
+      "name": "Grotti 1010 Cheetah",
+      "changedFields": [
+        "name",
+        "description"
+      ],
+      "previousBinding": null,
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918464",
+      "name": "Vapid Caracara",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-186",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918465",
+      "name": "Nagasaki SFB 1000",
+      "changedFields": [
+        "name"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-128",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918467",
+      "name": "Dinka DIY Chavos",
+      "changedFields": [
+        "name"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-221",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918471",
+      "name": "Street Art Squalo",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-093",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918554",
+      "name": "Benefactor Gilded Dubsta",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-128",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918558",
+      "name": "Vapid Rocket Slamvan",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-282",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918564",
+      "name": "Safe",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-safe-115",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918594",
+      "name": "Collectible Card",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1098158",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918638",
+      "name": "Pfister Bubblegum Growler",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-229",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918675",
+      "name": "Progen Seaspray Emerus",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-130",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918738",
+      "name": "Maibatsu Seashell Boomazoom",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-247",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918769",
+      "name": "Buckingham Dragonfly Volatus",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-265",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918795",
+      "name": "Flamingo",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-gps-pin-918795",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918724",
+      "name": "Collectible Card",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-loc-1097852",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918730",
+      "name": "Second-floor office safe",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-safe-069",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918762",
+      "name": "Gallivanter Baller ST-D",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-gps-pin-918762",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918797",
+      "name": "Mer-Can Outlaw",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-110",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918798",
+      "name": "Benefactor coupe",
+      "changedFields": [
+        "name"
+      ],
+      "previousBinding": "gta6-gps-pin-917900",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918831",
+      "name": "Pegassi Mojito Tempesta",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-271",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918847",
+      "name": "KD's SFB 1000",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-225",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918886",
+      "name": "Nagasaki Azalea Street Blazer",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-279",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918889",
+      "name": "Übermacht APOC",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-202",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918890",
+      "name": "Ocean Pearl CB69",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-270",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918891",
+      "name": "Maibatsu Party Girl Penumbra",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-252",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918897",
+      "name": "Benefactor coupe",
+      "changedFields": [
+        "name"
+      ],
+      "previousBinding": "gta6-gps-pin-918897",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918907",
+      "name": "Vapid Citrus Ganado",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-257",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918926",
+      "name": "Collectible Card",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-gps-pin-918926",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918944",
+      "name": "Lapwing Silver Bullet Mallard",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-199",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918945",
+      "name": "Invetero Spiderweb Coquette",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-107",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-918947",
+      "name": "Buckingham Gilf Windsor",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-community-standout-vehicle-289",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-919042",
+      "name": "Buckingham Maverick",
+      "changedFields": [
+        "name"
+      ],
+      "previousBinding": "gta6-gps-pin-919042",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    },
+    {
+      "id": "pin-919082",
+      "name": "Buckingham Jubilee",
+      "changedFields": [
+        "description"
+      ],
+      "previousBinding": "gta6-gps-pin-919082",
+      "status": "not-bulk-imported; individual identity and source checks required"
+    }
+  ],
+  "removedSourceIds": [
+    "pin-918901",
+    "pin-918921"
+  ],
+  "limits": [
+    "GTABase direct snapshot and wardrobe guest API returned HTTP 403; existing snapshots retained.",
+    "Conflicting or ambiguous vehicle names and positions were not bulk-applied.",
+    "Source removals alone do not delete player-visible pins or saved progress.",
+    "Fountain buffs are not described as confirmed permanent maximum-stat increases.",
+    "Tenebrae Lux phone code varies; no universal code is supplied."
+  ]
+}

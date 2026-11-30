@@ -539,3 +539,33 @@ test('a reviewed vehicle-spawn route still warns that arrival does not guarantee
  const guide = markerGuide({id:'reviewed-spawn',title:'Vehicle',category:'community-vehicle-spawn',x:0,y:0,description:'',guide:{directions:[{en:'Inspect the garage.',tr:'Garajı incele.'}]}}, 'en')
  assert.ok(guide.warnings.some(text=>text.includes('Arrival does not guarantee')))
 })
+
+import { NOVEMBER30_NEW_PINS, NOVEMBER30_GUIDES } from '../config/games/gta6/november30Refresh'
+test('November review adds only unmatched cards and preserves named collection totals and old map positions', () => {
+ const previous = JSON.parse(readFileSync('src/config/games/gta6/catalogRefresh.json', 'utf8')) as {id:string;x:number;y:number}[]
+ for (const pin of NOVEMBER30_NEW_PINS) {
+  assert.equal(pin.category, 'community-collectible-card')
+  assert.equal(pin.source, 'approximate')
+  assert.equal(gta6.markers.filter(row => row.id === pin.id).length, 1)
+  assert.ok(markerTitle('tr', pin.title).includes('Koleksiyon kartı'))
+  assert.ok(pin.guide?.warnings?.length)
+ }
+ for (const pin of gta6.markers.filter(row => NOVEMBER30_GUIDES[row.id])) {
+  const old = previous.find(row => row.id === pin.id)
+  if (old) assert.deepEqual([pin.x,pin.y], [old.x,old.y])
+  assert.equal(pin.reviewedAt, '2026-11-30')
+ }
+ const report = JSON.parse(readFileSync('docs/reports/2026-11-30-map-review.json','utf8'))
+ assert.equal(report.additions.length,34)
+ for (const entry of report.additions.filter((row:{canonicalId?:string}) => row.canonicalId)) {
+  assert.ok(gta6.markers.some(pin => pin.id === entry.canonicalId), entry.id)
+ }
+})
+test('new mystery notes distinguish door codes, temporary buffs and variable minigame codes', () => {
+ const guide = (id:string) => markerGuide(gta6.markers.find(row=>row.id===id)!, 'tr')
+ assert.ok(guide('gta6-community-safe-079').warnings.some(text=>text.includes('oda kapısını')))
+ assert.ok(guide('gta6-community-hidden-package-129').warnings.some(text=>text.includes('kalıcı azami')))
+ assert.ok(guide('gta6-community-safehouse-001').warnings.some(text=>text.includes('kendi kodunu')))
+ assert.ok(guide('gta6-community-safehouse-001').directions.some(text=>text.includes('Tenebrae Lux')))
+ assert.ok(guide('gta6-community-random-event-312').rewards.some(text=>text.includes('Mind Maze')))
+})

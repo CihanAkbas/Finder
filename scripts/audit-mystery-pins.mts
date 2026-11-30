@@ -13,6 +13,6 @@ const rows = gta6.markers.filter(marker => categories.has(marker.category) || re
 })
 for (const id of reviewed) if (!rows.some(row => row.id === id)) throw Error('Reviewed pin absent: '+id)
 const counts = rows.reduce<Record<string,number>>((out, row) => ({...out, [row.status]: (out[row.status] ?? 0)+1}), {})
-const report = { reviewedAt: '2026-11-27', scope: 'Automatic scan of encounter, easter-egg and missing-tourist records; named guide families reviewed against linked sources. This is not an in-game validation of every coordinate.', scanned: rows.length, enriched: reviewed.size, families: Object.fromEntries(Object.entries(MYSTERY_FAMILIES).map(([key, ids]) => [key, ids.length])), counts, rows }
+const report = { reviewedAt: '2026-11-30', scope: 'Automatic scan of encounter, easter-egg and missing-tourist records; named guide families reviewed against linked sources. This is not an in-game validation of every coordinate.', scanned: rows.length, enriched: reviewed.size, families: Object.fromEntries(Object.entries(MYSTERY_FAMILIES).map(([key, ids]) => [key, ids.length])), counts, rows }
 if (process.argv.includes('--report')) { await mkdir('docs/reports', {recursive:true}); await writeFile('docs/reports/mystery-pin-audit.json',JSON.stringify(report,null,2)+'\n') }
 console.log(JSON.stringify({scanned:report.scanned,enriched:report.enriched,families:report.families,counts}))

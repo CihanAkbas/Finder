@@ -1,4 +1,5 @@
 import { GTA6_SAFEHOUSE_GUIDES } from './safehouseGuides'
+import { NOVEMBER30_GUIDES, NOVEMBER30_REVIEWED_AT } from './november30Refresh'
 import type { GuideText, MarkerGuide, GameMarker } from '@/types/game'
 const t = (en: string, tr: string): GuideText => ({ en, tr })
 const source = (title: string, url: string) => ({ title, url })
@@ -123,6 +124,7 @@ MYSTERY_GUIDES[alienLab].rewards = [t('Guides report permanent Health, Stamina a
 for (const id of [merle, waffles, 'gta6-community-random-event-122']) MYSTERY_GUIDES[id].rewards = [t('Completing The Final Flush grants a permanent maximum-stamina increase.', 'The Final Flush’ı bitirmek azami dayanıklılığı kalıcı artırır.')]
 for (const id of MYSTERY_FAMILIES['crab-lab']) MYSTERY_GUIDES[id].rewards = [t('The dock building contains the unique Crabshack VF5; the research safe contains cash and the dock clue.', 'İskele binasında özel Crabshack VF5 bulunur; araştırma kasasında para ve iskele ipucu vardır.')]
 MYSTERY_GUIDES['gta6-community-easter-egg-010'].rewards = [t('Cash and the Crowex Ambassador "Breakfast" watch in the safe.', 'Kasada para ve Crowex Ambassador "Breakfast" saat.')]
+for (const [id, guide] of Object.entries(NOVEMBER30_GUIDES)) add('november-30', [id], guide)
 
 /** Enrich the existing records; preserve identity, category, coordinates and source confidence. */
 export function applyMysteryGuides(markers: GameMarker[]) {
@@ -140,6 +142,6 @@ export function applyMysteryGuides(markers: GameMarker[]) {
       sources: unique([...(guide.sources ?? []), ...(existing?.sources ?? [])]),
       relatedPins: unique([...(guide.relatedPins ?? []), ...(existing?.relatedPins ?? [])]),
     }
-    return { ...marker, guide: merged, reviewedAt: '2026-11-27', description: marker.description || guide.summary?.en || '', descriptionTr: marker.description ? marker.descriptionTr : guide.summary?.tr, tags: [...new Set([...(marker.tags ?? []), family, 'Reviewed secret', 'Gizli görev'])] }
+    return { ...marker, guide: merged, reviewedAt: NOVEMBER30_GUIDES[marker.id] ? NOVEMBER30_REVIEWED_AT : '2026-11-27', description: marker.description || guide.summary?.en || '', descriptionTr: marker.description ? marker.descriptionTr : guide.summary?.tr, tags: [...new Set([...(marker.tags ?? []), family, ...(NOVEMBER30_GUIDES[marker.id] ? ['Reviewed guide', 'Konum rehberi'] : ['Reviewed secret', 'Gizli görev'])])] }
   })
 }
