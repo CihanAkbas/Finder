@@ -1563,8 +1563,8 @@
   {
     "id": "gta6-mission-it-s-a-date",
     "title": "It's a Date!",
-    "detail": "Optional story activity in Chapter 4.",
-    "detailTr": "4. bölümdeki isteğe bağlı hikâye görevi.",
+    "detail": "Optional story activity in Chapter 4. Rockstar fixed a bug that hid this mission’s map marker in the November 30 update (930.087.001).",
+    "detailTr": "4. bölümdeki isteğe bağlı hikâye görevi. Rockstar, bu görevin harita işaretini gizleyen hatayı 30 Kasım güncellemesinde (930.087.001) düzeltti.",
     "group": "strangers",
     "requiredFor100": false,
     "storyOptional": true,
@@ -1750,8 +1750,8 @@
   {
     "id": "gta6-mission-fully-catered",
     "title": "Fully Catered",
-    "detail": "Main story mission in Chapter 4.",
-    "detailTr": "4. bölümün ana hikâye görevi.",
+    "detail": "Main story mission in Chapter 4. If the Catering Truck step appears twice and blocks completion, install the November 30 update (930.087.001) and restart the game.",
+    "detailTr": "4. bölümün ana hikâye görevi. Catering Truck adımı iki kez görünüp görevi tamamlamanı engelliyorsa 30 Kasım güncellemesini (930.087.001) yükle ve oyunu yeniden başlat.",
     "group": "story",
     "requiredFor100": false,
     "storyOptional": false,
