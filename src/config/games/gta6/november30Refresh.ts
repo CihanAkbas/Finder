@@ -152,3 +152,59 @@ NOVEMBER30_GUIDES['gta6-community-standout-vehicle-089'] = {
   warnings: [t('The pin marks the Crimson Palms area. Check the upper deck and scan the vehicle for the full variant name.', 'Pin Crimson Palms çevresini gösterir. Üst kat otoparkına çık ve varyantın tam adını tarayarak kontrol et.')],
   sources: [{ title: 'Rizzy RP · Crimson Palms gameplay', url: 'https://www.youtube.com/watch?v=7e3wqJhLSZE' }],
 }
+
+const muralSource = { title: 'PowerPyx · 1010 Murals walkthrough', url: 'https://www.powerpyx.com/gta-6-all-1010-mural-locations/' }
+const cheetah = 'gta6-community-vehicle-spawn-030'
+const murals = [
+  ['gta6-loc-1091859', 'Downtown · Piker Financial Center', 'Take the elevator to the roof and climb the radio tower. Photograph the painted roof below from the marked spot.', 'Asansörle çatıya çık, radyo kulesine tırman. İşaretten aşağıdaki boyalı çatıyı çek.'],
+  ['gta6-loc-1091858', 'Downtown · New Quay Plaza', 'Take the elevator to the roof. Use the corner marker to photograph the rooftop below.', 'Asansörle çatıya çık. Köşedeki işaretten aşağıdaki çatıyı çek.'],
+  ['gta6-loc-1091860', 'Ocean Beach · Barlow St', 'Use the sidewalk marker facing the parking garage wall.', 'Katlı otoparkın duvarına bakan kaldırım işaretini kullan.'],
+  ['gta6-loc-1091861', 'Crosstown · NE 2nd Ave', 'Wait at the sidewalk marker for the painted train to line up at the station, then take the photo.', 'Kaldırım işaretinde boyalı tren istasyonda hizalanana kadar bekle, sonra fotoğrafı çek.'],
+  ['gta6-loc-1091857', 'Rockridge · Parlor Apartments', 'From the roof marker, frame the circular rainbow-painted building across the street.', 'Çatıdaki işaretten karşıdaki yuvarlak, gökkuşağı boyalı binayı kadraja al.'],
+] as const
+const muralLinks = [...murals.map(([id, label]) => ref(id, label, label)), ref(cheetah, 'Southside Storage reward', 'Southside Storage ödülü')]
+const snapmatic = t('Open the 1010 × Grotti collaboration post on Snapmatic during Chapter 3. The post disappears later, so open it while it is available.', '3. bölümde Snapmatic’te 1010 × Grotti iş birliği gönderisini aç. Gönderi ileride kaybolduğu için 3. bölümde görünür görünmez aç.')
+for (const [id, , en, tr] of murals) {
+  NOVEMBER30_GUIDES[id] = {
+    requirements: [snapmatic],
+    directions: [t(en, tr), t('Stand at the mark and use the phone Camera. Check that the photo counted in the 1010 Murals collection.', 'İşaretin üzerinde dur ve telefonun Kamera uygulamasını kullan. Çekimin 1010 duvar resimleri koleksiyonuna işlendiğini kontrol et.')],
+    relatedPins: muralLinks,
+    sources: [muralSource],
+  }
+}
+for (const id of [cheetah, 'gta6-loc-1096679']) {
+  NOVEMBER30_GUIDES[id] = {
+    requirements: [snapmatic, t('Register all five mural photos.', 'Beş duvar resmi fotoğrafını kaydettir.')],
+    directions: [t('At Southside Storage in southern Salton, north of Slator Towing, enter 1010 on the keypad beside the shutter.', 'Salton’un güneyinde, Slator Towing’in kuzeyindeki Southside Storage’a git. Kepengin yanındaki tuş takımına 1010 yaz.')],
+    rewards: [t('Custom Grotti 1010 Cheetah and the garage.', 'Özel Grotti 1010 Cheetah ve garaj.')],
+    relatedPins: muralLinks,
+    sources: [muralSource],
+  }
+}
+
+const candySpot = 'gta6-loc-1089617'
+const lureHouse = 'gta6-loc-1091640'
+const lureSource = { title: 'Candy Cane Lure · Gameplay walkthrough', url: 'https://www.youtube.com/watch?v=bxjQJlDmPqQ' }
+NOVEMBER30_GUIDES[lureHouse] = {
+  directions: [t('Check the garage at the Anti Sugar Residence for the Candy Cane Lure.', 'Candy Cane Lure için Anti Sugar Residence’ın garajına bak.')],
+  relatedPins: [ref(candySpot, 'Candy Fish hotspot', 'Candy Fish av noktası')],
+  sources: [lureSource],
+}
+NOVEMBER30_GUIDES[candySpot] = {
+  requirements: [t('Equip the Candy Cane Lure found at the Anti Sugar Residence.', 'Anti Sugar Residence’ta bulunan Candy Cane Lure yemini tak.')],
+  directions: [t('Head to the marked fishing area on Lake Leonida and cast with the special lure.', 'Lake Leonida’daki işaretli av bölgesine git ve özel yemle oltanı at.')],
+  relatedPins: [ref(lureHouse, 'Candy Cane Lure pickup', 'Candy Cane Lure yem konumu')],
+  sources: [lureSource, { title: 'Secousa · Candy Fish gameplay', url: 'https://www.tiktok.com/@secousa/video/7712994984915406110' }],
+}
+
+for (const [id, slug, en, tr] of [
+  ['106', 'emilios-lectro', 'Find the custom Lectro at Emilio’s Auto Center in Rockridge.', 'Özel Lectro’yu Rockridge’deki Emilio’s Auto Center’da ara.'],
+  ['136', 'pacific-manchez', 'Look behind the gas station shop in South Kelly County for the pink-and-blue Manchez. Check the rear entrance.', 'South Kelly County’deki benzin istasyonu marketinin arkasında pembe-mavi Manchez’i ara. Arka girişi kontrol et.'],
+  ['168', 'jackals-sanchez', 'Look for the Capri City Jackals livery at the motocross track in Waning Sands.', 'Waning Sands’teki motokros pistinde Capri City Jackals kaplamalı modeli ara.'],
+  ['209', 'oxygen-zombie-bobber', 'Check the parking lot in Washington Beach for the twin-exhaust Oxygen variant.', 'Washington Beach’teki otoparkta çift egzozlu Oxygen varyantını ara.'],
+] as const) {
+  NOVEMBER30_GUIDES['gta6-community-standout-vehicle-' + id] = {
+    directions: [t(en, tr)],
+    sources: [{ title: 'GTABase · Standout Vehicle location', url: 'https://www.gtabase.com/gta-6/vehicles/' + slug }],
+  }
+}

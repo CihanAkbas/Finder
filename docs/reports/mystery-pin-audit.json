@@ -1,8 +1,8 @@
 {
   "reviewedAt": "2026-11-30",
   "scope": "Automatic scan of encounter, easter-egg and missing-tourist records; named guide families reviewed against linked sources. This is not an in-game validation of every coordinate.",
-  "scanned": 613,
-  "enriched": 72,
+  "scanned": 626,
+  "enriched": 85,
   "families": {
     "alien": 3,
     "missing-persons": 12,
@@ -10,10 +10,10 @@
     "final-flush": 12,
     "crab-lab": 4,
     "haunted-hotel": 1,
-    "november-30": 26
+    "november-30": 39
   },
   "counts": {
-    "source-reviewed-guide": 55,
+    "source-reviewed-guide": 68,
     "needs-source-review": 526,
     "existing-detail": 15,
     "quest-context-added-position-pending": 17
@@ -3032,6 +3032,12 @@
       "status": "source-reviewed-guide"
     },
     {
+      "id": "gta6-loc-1089617",
+      "title": "Hotspot - Candy Fish",
+      "category": "mg-29099",
+      "status": "source-reviewed-guide"
+    },
+    {
       "id": "gta6-loc-1090216",
       "title": "Poppers Convenience Store",
       "category": "mg-29051",
@@ -3041,6 +3047,12 @@
       "id": "gta6-loc-1090263",
       "title": "Frank's Waffles",
       "category": "mg-29052",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-loc-1091640",
+      "title": "Anti Sugar Residence",
+      "category": "mg-29066",
       "status": "source-reviewed-guide"
     },
     {
@@ -3059,6 +3071,42 @@
       "id": "gta6-loc-1091829",
       "title": "Body Copy 1",
       "category": "mg-29120",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-loc-1091857",
+      "title": "Loophole Architecture",
+      "category": "mg-29144",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-loc-1091858",
+      "title": "Extraction Service",
+      "category": "mg-29144",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-loc-1091859",
+      "title": "Compliance Theater",
+      "category": "mg-29144",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-loc-1091860",
+      "title": "Privatized Pains Socialized Gains",
+      "category": "mg-29144",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-loc-1091861",
+      "title": "You Signed the Terms & Conditions",
+      "category": "mg-29144",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-loc-1096679",
+      "title": "Southside Storage",
+      "category": "mg-29062",
       "status": "source-reviewed-guide"
     },
     {
@@ -3236,8 +3284,26 @@
       "status": "source-reviewed-guide"
     },
     {
+      "id": "gta6-community-standout-vehicle-106",
+      "title": "Principe Emilio's Lectro",
+      "category": "mg-29095",
+      "status": "source-reviewed-guide"
+    },
+    {
       "id": "gta6-community-standout-vehicle-109",
       "title": "Seashark Revolutionary Azure",
+      "category": "mg-29095",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-community-standout-vehicle-136",
+      "title": "Maibatsu Pacific Manchez",
+      "category": "mg-29095",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-community-standout-vehicle-168",
+      "title": "Maibatsu Jackals Sanchez",
       "category": "mg-29095",
       "status": "source-reviewed-guide"
     },
@@ -3248,9 +3314,21 @@
       "status": "source-reviewed-guide"
     },
     {
+      "id": "gta6-community-standout-vehicle-209",
+      "title": "Western Oxygen Zombie Bobber",
+      "category": "mg-29095",
+      "status": "source-reviewed-guide"
+    },
+    {
       "id": "gta6-community-strangers-001",
       "title": "Dr Merle",
       "category": "community-strangers",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-community-vehicle-spawn-030",
+      "title": "Cheetah (1010 Murals reward)",
+      "category": "mg-29095",
       "status": "source-reviewed-guide"
     },
     {
