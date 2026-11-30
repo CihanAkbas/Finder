@@ -1,8 +1,8 @@
 {
   "reviewedAt": "2026-11-30",
   "scope": "Automatic scan of encounter, easter-egg and missing-tourist records; named guide families reviewed against linked sources. This is not an in-game validation of every coordinate.",
-  "scanned": 607,
-  "enriched": 66,
+  "scanned": 611,
+  "enriched": 70,
   "families": {
     "alien": 3,
     "missing-persons": 12,
@@ -10,10 +10,10 @@
     "final-flush": 12,
     "crab-lab": 4,
     "haunted-hotel": 1,
-    "november-30": 20
+    "november-30": 24
   },
   "counts": {
-    "source-reviewed-guide": 49,
+    "source-reviewed-guide": 53,
     "needs-source-review": 526,
     "existing-detail": 15,
     "quest-context-added-position-pending": 17
@@ -3080,6 +3080,24 @@
       "status": "needs-source-review"
     },
     {
+      "id": "gta6-community-magazine-040",
+      "title": "Ashes of Glory",
+      "category": "mg-29120",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-community-magazine-041",
+      "title": "Lethal by Design",
+      "category": "mg-29120",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-community-magazine-045",
+      "title": "Orca: A Whole Different Animal",
+      "category": "mg-29120",
+      "status": "source-reviewed-guide"
+    },
+    {
       "id": "gta6-community-random-event-437",
       "title": "Shooting Contest (ecologists)",
       "category": "community-random-event",
@@ -3185,6 +3203,12 @@
       "id": "gta6-community-safe-079",
       "title": "Safe (Lake Tallaloko cabin)",
       "category": "mg-29083",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-community-standout-vehicle-089",
+      "title": "Pegassi Gold Rush Tempesta",
+      "category": "mg-29095",
       "status": "source-reviewed-guide"
     },
     {

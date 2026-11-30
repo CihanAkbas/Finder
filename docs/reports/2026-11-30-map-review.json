@@ -14,8 +14,8 @@
   },
   "counts": {
     "added-as-community-estimate": 2,
-    "deferred": 5,
-    "existing-pin-reused": 27
+    "deferred": 3,
+    "existing-pin-reused": 29
   },
   "additions": [
     {
@@ -196,8 +196,8 @@
       "cat": "books",
       "x": -2350,
       "y": -5521,
-      "status": "deferred",
-      "reason": "Book identity/placement conflicts with nearby Lethal by Design and Body Copy records."
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-community-magazine-041"
     },
     {
       "id": "pin-919117",
@@ -205,8 +205,8 @@
       "cat": "books",
       "x": -2356,
       "y": -5529,
-      "status": "deferred",
-      "reason": "Book identity/placement requires comparison with the existing house inventory."
+      "status": "existing-pin-reused",
+      "canonicalId": "gta6-community-magazine-040"
     },
     {
       "id": "pin-919118",

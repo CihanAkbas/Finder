@@ -80,10 +80,11 @@ function remember(unit: Unit, complete: boolean) {
   return item.id
 }
 for (const unit of publicUnits.data) remember(unit, true)
-const outfits = new Map<string, StyleOutfit>()
+const itemsOnly = process.argv.includes('--items-only')
+const outfits = new Map<string, StyleOutfit>(itemsOnly ? previous.outfits.map(outfit => [outfit.sourceUrl, outfit]) : [])
 const seenPages = new Set<string>()
-let advertisedOutfits = 0
-for (let page = 0; page < 1000; page++) {
+let advertisedOutfits = itemsOnly ? (previous.coverage?.outfits.discovered ?? previous.outfits.length) : 0
+for (let page = 0; !itemsOnly && page < 1000; page++) {
   const result = await json<CompPage>(`/api/comps?units=true&tags=true&unitTags=true&user=true&page=${page}&count=true`)
   if (!Array.isArray(result.data) || typeof result.count !== 'number') throw Error('Outfit pagination schema changed; no catalog was written')
   advertisedOutfits = Math.max(advertisedOutfits, result.count)
@@ -99,7 +100,7 @@ for (let page = 0; page < 1000; page++) {
   console.log(`Public outfits: ${outfits.size}/${advertisedOutfits}`)
   if (outfits.size >= advertisedOutfits) break
 }
-if (outfits.size < advertisedOutfits) throw Error('Incomplete outfit pagination; no catalog was written')
+if (!itemsOnly && outfits.size < advertisedOutfits) throw Error('Incomplete outfit pagination; no catalog was written')
 // A removed community look remains available to someone who has it saved. Keep its
 // stable ID, with an explicit archive flag, rather than silently dropping progress.
 for (const outfit of previous.outfits) if (!outfits.has(outfit.sourceUrl)) outfits.set(outfit.sourceUrl, { ...outfit, archived: true })

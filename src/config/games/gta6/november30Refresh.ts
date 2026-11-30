@@ -128,3 +128,24 @@ NOVEMBER30_GUIDES['gta6-community-random-event-312'] = {
   warnings: [t('The existing pin marks the search area; community entrance coordinates differ. Watch your air in the flooded section.', 'Mevcut pin arama alanını gösterir; topluluk giriş koordinatları farklıdır. Su basmış bölümde nefesini takip et.')],
   sources: [{ title: 'Hold To Reset · Backrooms walkthrough', url: 'https://holdtoreset.com/how-to-enter-the-backrooms-in-gta-6/' }],
 }
+
+const houseBookSource = { title: 'Rare Thief · Jason’s house collectibles', url: 'https://rarethief.com/all-gta-vi-magazines-books-comics-locations/' }
+for (const [id, en, tr] of [
+  ['gta6-community-magazine-040', 'Read Ashes of Glory by the bed in Jason’s bedroom.', 'Jason’ın yatak odasında, yatağın yanındaki Ashes of Glory kitabını oku.'],
+  ['gta6-community-magazine-041', 'Read Lethal by Design on the living room table.', 'Oturma odasındaki masada duran Lethal by Design kitabını oku.'],
+  ['gta6-community-magazine-045', 'Look in the living room for Orca: A Whole Different Animal.', 'Orca: A Whole Different Animal kitabı için oturma odasına bak.'],
+] as const) {
+  NOVEMBER30_GUIDES[id] = {
+    directions: [t(en, tr)],
+    requirements: [t('Visit Jason’s Key Lento home in Chapter 1 after Gone Fishing.', '1. bölümde Gone Fishing’den sonra Jason’ın Key Lento’daki evine git.')],
+    relatedPins: [ref('gta6-community-safehouse-001', 'Jason’s house', 'Jason’ın evi')],
+    sources: [houseBookSource],
+  }
+}
+
+NOVEMBER30_GUIDES['gta6-community-standout-vehicle-089'] = {
+  directions: [t('At Crimson Palms Condominiums in Washington Beach, take the exterior ramp to the covered upper parking deck overlooking the ocean.', 'Washington Beach’teki Crimson Palms Condominiums’ta dış rampadan denize bakan üstü kapalı otoparka çık.')],
+  requirements: [t('The recorded pickup uses the Chapter 3 Key Cloner to drive the car.', 'Kayıttaki oyuncu aracı sürmek için 3. bölümde açılan Key Cloner’ı kullanıyor.')],
+  warnings: [t('The pin marks the Crimson Palms area. Check the upper deck and scan the vehicle for the full variant name.', 'Pin Crimson Palms çevresini gösterir. Üst kat otoparkına çık ve varyantın tam adını tarayarak kontrol et.')],
+  sources: [{ title: 'Rizzy RP · Crimson Palms gameplay', url: 'https://www.youtube.com/watch?v=7e3wqJhLSZE' }],
+}
