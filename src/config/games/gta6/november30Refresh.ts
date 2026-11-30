@@ -134,12 +134,15 @@ for (const [id, en, tr] of [
   ['gta6-community-magazine-040', 'Read Ashes of Glory by the bed in Jason’s bedroom.', 'Jason’ın yatak odasında, yatağın yanındaki Ashes of Glory kitabını oku.'],
   ['gta6-community-magazine-041', 'Read Lethal by Design on the living room table.', 'Oturma odasındaki masada duran Lethal by Design kitabını oku.'],
   ['gta6-community-magazine-045', 'Look in the living room for Orca: A Whole Different Animal.', 'Orca: A Whole Different Animal kitabı için oturma odasına bak.'],
+  ['gta6-loc-1091829', 'Check the table on the back deck for Body Copy.', 'Body Copy için arka terastaki masayı kontrol et.'],
+  ['gta6-loc-1091821', 'Check the tool shed beneath the house for Off the Hook.', 'Off the Hook için evin altındaki alet kulübesine bak.'],
 ] as const) {
   NOVEMBER30_GUIDES[id] = {
     directions: [t(en, tr)],
     requirements: [t('Visit Jason’s Key Lento home in Chapter 1 after Gone Fishing.', '1. bölümde Gone Fishing’den sonra Jason’ın Key Lento’daki evine git.')],
     relatedPins: [ref('gta6-community-safehouse-001', 'Jason’s house', 'Jason’ın evi')],
-    sources: [houseBookSource],
+    warnings: [t('Collect this copy before starting Tourist Trap at the end of Chapter 1. This cutoff applies to the copy at Jason’s house.', 'Bu nüshayı 1. bölümün sonunda Tourist Trap görevine başlamadan al. Bu süre sınırı Jason’ın evindeki nüsha için geçerli.')],
+    sources: [houseBookSource, { title: 'Tourist Trap · Chapter 1 cutoff', url: 'https://www.watchpreviously.com/news/gta-6-walkthrough/tourist-trap/' }],
   }
 }
 

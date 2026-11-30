@@ -1,8 +1,8 @@
 {
   "reviewedAt": "2026-11-30",
   "scope": "Automatic scan of encounter, easter-egg and missing-tourist records; named guide families reviewed against linked sources. This is not an in-game validation of every coordinate.",
-  "scanned": 611,
-  "enriched": 70,
+  "scanned": 613,
+  "enriched": 72,
   "families": {
     "alien": 3,
     "missing-persons": 12,
@@ -10,10 +10,10 @@
     "final-flush": 12,
     "crab-lab": 4,
     "haunted-hotel": 1,
-    "november-30": 24
+    "november-30": 26
   },
   "counts": {
-    "source-reviewed-guide": 53,
+    "source-reviewed-guide": 55,
     "needs-source-review": 526,
     "existing-detail": 15,
     "quest-context-added-position-pending": 17
@@ -3047,6 +3047,18 @@
       "id": "gta6-loc-1091668",
       "title": "NoFlusher Homestead",
       "category": "mg-29066",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-loc-1091821",
+      "title": "Off the Hook 1",
+      "category": "mg-29120",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-loc-1091829",
+      "title": "Body Copy 1",
+      "category": "mg-29120",
       "status": "source-reviewed-guide"
     },
     {
