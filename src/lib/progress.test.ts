@@ -569,3 +569,15 @@ test('new mystery notes distinguish door codes, temporary buffs and variable min
  assert.ok(guide('gta6-community-safehouse-001').directions.some(text=>text.includes('Tenebrae Lux')))
  assert.ok(guide('gta6-community-random-event-312').rewards.some(text=>text.includes('Mind Maze')))
 })
+
+import { storyAccessFor } from '../config/games/gta6/storyAccess'
+test('story access distinguishes missing progress, opening, cutoff and advisory-only locations', () => {
+  const book = 'gta6-community-magazine-040'
+  assert.equal(storyAccessFor(book, [])?.state, 'unknown')
+  assert.equal(storyAccessFor(book, ['gta6-mission-prologue'])?.state, 'locked')
+  assert.equal(storyAccessFor(book, ['gta6-mission-gone-fishing'])?.state, 'eligible')
+  assert.equal(storyAccessFor(book, ['gta6-mission-tourist-trap'])?.state, 'closed')
+  assert.equal(storyAccessFor(book, ['gta6-mission-discharge-time'])?.state, 'closed')
+  assert.equal(storyAccessFor('gta6-community-book-swap-009', ['gta6-mission-checking-out'])?.state, 'advisory')
+  assert.equal(storyAccessFor('unreviewed-pin', []), undefined)
+})

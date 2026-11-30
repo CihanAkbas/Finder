@@ -1,16 +1,34 @@
 'use client'
+import Link from 'next/link'
 import { canonicalMarkerId } from '@/lib/markerAliases'
+import { storyAccessFor } from '@/config/games/gta6/storyAccess'
+import { useCompanionStore } from '@/store/useCompanionStore'
 import { useMapStore } from '@/store/useMapStore'
 import type { GameMarker, GameConfig } from '@/types/game'
 import { markerGuide } from '@/lib/markerGuides'
 import { useI18n } from '@/i18n/provider'
 export function MarkerGuideCard({ marker, game }: { marker: GameMarker; game: GameConfig }) {
   const { locale } = useI18n(), tr = locale === 'tr'
+  const completed = useCompanionStore(state => state.byGame.gta6?.checklistDone)
+  const access = game.slug === 'gta6' ? storyAccessFor(marker.id, completed ?? []) : undefined
   const guide = markerGuide(marker, locale)
   const related = guide.relatedPins.flatMap(ref => { const pin = game.markers.find(pin => pin.id === canonicalMarkerId(ref.id)); return pin && pin.id !== marker.id ? [{ ...ref, pin }] : [] })
   const directions = guide.directions.filter((text) => !text.startsWith('Konum notunda adı geçen yerler:') && !text.startsWith('Places named in this location note:'))
-  if (!directions.length && !guide.requirements.length && !guide.facts.length && !related.length && !guide.rewards.length) return null
-  return <><details className="rounded-lg border border-white/10 bg-white/[0.03] p-3 text-sm leading-6">
+  if (!access && !directions.length && !guide.requirements.length && !guide.facts.length && !related.length && !guide.rewards.length) return null
+  const status = {
+    advisory: tr ? 'Erişim uyarısı' : 'Access advisory',
+    closed: tr ? 'Erişim süresi geçti' : 'Access window passed',
+    locked: tr ? 'Hikâyede henüz açılmadı' : 'Not unlocked in story yet',
+    unknown: tr ? 'Hikâye ilerlemesi bilinmiyor' : 'Story progress unknown',
+    eligible: tr ? 'İşaretlenen ilerlemeye göre erişilebilir' : 'Available by story progress',
+  }
+  return <>{access ? <div className="space-y-1 rounded-lg border border-amber-300/30 p-3 text-sm">
+    <p className="font-semibold text-amber-200">{status[access.state]}</p>
+    {access.opensAfter ? <p>{tr ? `${access.opensAfter} tamamlanınca açılır.` : `Opens after ${access.opensAfter}.`}</p> : null}
+    {access.closesAt ? <p>{tr ? `${access.closesAt} başlamadan ziyaret et.` : `Visit before starting ${access.closesAt}.`}</p> : null}
+    {access.recommendBefore ? <p>{tr ? `${access.recommendBefore} öncesinde ziyaret etmen önerilir.` : `Recommended before ${access.recommendBefore}.`}</p> : null}
+    <Link href="/gta6/checklist" className="text-emerald-300 underline">{tr ? 'Hikâye ilerlemesini güncelle' : 'Update story progress'}</Link>
+  </div> : null}<details className="rounded-lg border border-white/10 bg-white/[0.03] p-3 text-sm leading-6">
     <summary className="cursor-pointer font-semibold">{tr ? 'Ulaşım ve erişim bilgileri' : 'Directions and access'}</summary>
     <div className="mt-3 space-y-3">
       {directions.length ? <ul className="list-disc space-y-1 pl-4 text-[#d9d3c8]">{directions.map((text) => <li key={text}>{text}</li>)}</ul> : null}
