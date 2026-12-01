@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { useSearchParams } from 'next/navigation'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { ModuleFrame } from '@/components/layout/CompanionShell'
 import { Gta6CatalogTable, type TableRow } from './Gta6CatalogTable'
 import { Gta6CharacterBoard } from './Gta6CharacterBoard'
@@ -28,6 +28,19 @@ const sections = [
 const normalize = (name: string) => name.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '')
 const pageSize = 48
 type CatalogRow = Omit<TableRow, 'title'> & { name: string; aliases: string[] }
+type PhotoIndex = Partial<Record<(typeof sections)[number]['id'], Record<string, NonNullable<TableRow['photo']>>>>
+
+function catalogPhoto(row: CatalogRow, photos: PhotoIndex, kind: (typeof sections)[number]['id']) {
+  const index = photos[kind]
+  if (!index) return undefined
+  const name = row.name.replace(/^(?:Hotspot\s*-\s*|Unique\s+)/i, '')
+  const entry = row.entry
+  const maker = entry && 'manufacturer' in entry ? entry.manufacturer : ''
+  const model = maker && name.toLowerCase().startsWith(maker.toLowerCase() + ' ') ? name.slice(maker.length + 1) : name
+  const entryId = entry?.id ?? ''
+  const id = entryId.startsWith('gta6-base-') ? entryId.slice('gta6-base-'.length) : ''
+  return [name, ...row.aliases, model, id].map(normalize).map(key => index[key]).find(Boolean)
+}
 
 function catalogRows(section: (typeof sections)[number]) {
   const categories = new Set<string>(section.categories)
@@ -88,6 +101,15 @@ function Catalog({ initialSection, initialQuery }: {
   const [sectionId, setSection] = useState<(typeof sections)[number]['id']>(initialSection)
   const [query, setQuery] = useState(initialQuery)
   const [page, setPage] = useState(0)
+  const [photos, setPhotos] = useState<PhotoIndex>({})
+  useEffect(() => {
+    const controller = new AbortController()
+    fetch('/catalog-photos.local.json', { signal: controller.signal })
+      .then(response => response.ok ? response.json() : undefined)
+      .then(data => { if (data) setPhotos(data) })
+      .catch(() => {})
+    return () => controller.abort()
+  }, [])
   const section = sections.find(item => item.id === sectionId)!
   const search = query.trim().toLocaleLowerCase(locale)
   const rows = catalogRows(section)
@@ -144,18 +166,24 @@ function Catalog({ initialSection, initialQuery }: {
           if (!matches.length) return null
           const node = gta6.categories.flatMap(group => group.children ?? [group]).find(item => item.id === category)
           const sprite = gta6CategoryIcons[category]
+          const cover = photos.gangs?.[category]
           return <section key={category} className="rounded-xl border border-white/10 p-4">
             <h2 className="mb-3 flex items-center gap-2 font-semibold">
               {sprite ? <MarkerGlyph sprite={sprite} size={22} /> : null}
               {localizeCategory(node, locale)?.name ?? category}
               <span className="text-sm text-slate-400">({matches.length})</span>
             </h2>
+            {cover ? <a href={cover.source} target="_blank" rel="noreferrer" className="mb-3 inline-block">
+              <Image unoptimized src={cover.image} alt={node?.name ?? category} width={160} height={90} className="rounded-md" />
+            </a> : null}
             {renderGrid(matches)}
           </section>
         })}
       </div>
     ) : sectionId === 'vehicles' || sectionId === 'weapons' || sectionId === 'animals' ? (
-      <Gta6CatalogTable key={sectionId} kind={sectionId} locale={locale} rows={rows.slice(page * pageSize, (page + 1) * pageSize)} />
+      <Gta6CatalogTable key={sectionId} kind={sectionId} locale={locale} rows={rows.slice(page * pageSize, (page + 1) * pageSize).map(row => ({
+        ...row, photo: catalogPhoto(row, photos, sectionId),
+      }))} />
     ) : renderGrid(rows.slice(page * pageSize, (page + 1) * pageSize)) : <p>{tr ? 'Eşleşen kayıt bulunamadı.' : 'No matching entries.'}</p>}
     {sectionId !== 'gangs' && pages > 1 ? <nav aria-label={tr ? 'Sayfalar' : 'Pages'} className="mt-4 flex items-center gap-4">
       <button type="button" disabled={page === 0} className="px-2 py-1 disabled:opacity-40" onClick={() => setPage(page - 1)}>{tr ? 'Önceki' : 'Previous'}</button>

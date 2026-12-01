@@ -12,6 +12,7 @@ export type TableRow = {
   id: string
   title: string
   pins: GameMarker[]
+  photo?: { image: string; source: string }
   entry?: Vehicle | (Partial<Weapon> & Pick<Weapon, 'class'> & { clipSize?: number })
 }
 
@@ -54,8 +55,8 @@ export function Gta6CatalogTable({ rows, kind, locale }: { rows: TableRow[]; kin
         const stats = ratings[key(row.title)]
         const spec = weaponSpecs[key(row.title)]
         const thrax = kind === 'vehicles' && key(row.title) === 'truffadeandrewnodesthrax'
-        const image = thrax ? 'https://www.gtabase.com/images/gta-6/vehicles/standouts/andrew-nodes-thrax.jpg' : undefined
-        const source = 'https://www.gtabase.com/gta-6/' + (thrax ? 'vehicles/andrew-nodes-thrax' : kind + '/')
+        const image = row.photo?.image ?? (thrax ? 'https://www.gtabase.com/images/gta-6/vehicles/standouts/andrew-nodes-thrax.jpg' : undefined)
+        const source = row.photo?.source ?? ('https://www.gtabase.com/gta-6/' + (thrax ? 'vehicles/andrew-nodes-thrax' : kind + '/'))
         const taggedRegion = pin?.description.split('\n')[0].split(' · ')[1]
         const type = pin?.category === 'mg-29099' ? (tr ? 'Balık avı' : 'Fishing')
           : pin?.category === 'community-hunting' ? (tr ? 'Avlanma alanı' : 'Hunting area') : (tr ? 'Özel hayvan' : 'Unique animal')
