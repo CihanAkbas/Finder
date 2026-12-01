@@ -71,7 +71,7 @@ export function Gta6CatalogTable({ rows, kind, locale }: { rows: TableRow[]; kin
         return <tbody key={row.id} className="border-t border-white/10">
           <tr className="bg-white/[0.02] transition-colors hover:bg-white/5">
             <td className="px-3 py-2">
-              {image ? <a href={source} target="_blank" rel="noreferrer" title="GTABase"><Gta6CatalogPhoto key={image} src={image} alt={row.title} width={96} height={56} fallback={tr ? 'Görsel yok' : 'No image'} className="grid h-14 w-24 place-items-center rounded-md bg-slate-900 object-contain text-xs text-slate-400" /></a>
+              {image ? <Gta6CatalogPhoto key={image} src={image} alt={row.title} width={96} height={56} fallback={tr ? 'Görsel yok' : 'No image'} className="grid h-14 w-24 place-items-center rounded-md bg-slate-900 object-contain text-xs text-slate-400" />
                 : <span className="flex h-14 w-24 items-center justify-center rounded-md bg-slate-900 text-xs text-slate-400">{tr ? 'Görsel yok' : 'No image'}</span>}
             </td>
             {fields.map((field, index) => <td key={labels[index]} className={`px-3 py-2 ${index === nameColumn ? 'min-w-44 font-semibold' : 'text-slate-300'}`}>{field ?? '—'}</td>)}

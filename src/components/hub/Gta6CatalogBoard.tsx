@@ -174,9 +174,7 @@ function Catalog({ initialSection, initialQuery }: {
               {localizeCategory(node, locale)?.name ?? category}
               <span className="text-sm text-slate-400">({matches.length})</span>
             </h2>
-            {cover ? <a href={cover.source} target="_blank" rel="noreferrer" className="mb-3 inline-block">
-              <Gta6CatalogPhoto key={cover.image} src={cover.image} alt={node?.name ?? category} width={160} height={90} className="rounded-md" />
-            </a> : null}
+            {cover ? <Gta6CatalogPhoto key={cover.image} src={cover.image} alt={node?.name ?? category} width={160} height={90} className="mb-3 rounded-md" /> : null}
             {renderGrid(matches)}
           </section>
         })}
