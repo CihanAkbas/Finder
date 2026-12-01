@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import { Gta6CatalogPhoto } from './Gta6CatalogPhoto'
 import Link from 'next/link'
 import { useState } from 'react'
 import type { GameMarker } from '@/types/game'
@@ -18,6 +18,7 @@ export type TableRow = {
 
 const ratings: Record<string, [string, string, number, number, number]> = {
   'truffadeandrewnodesthrax': ['Truffade', 'Bugatti Divo / Italdesign Zerouno', 9.2, 292, 847],
+  'truffadethrax': ['Truffade', 'Bugatti Divo / Italdesign Zerouno', 8.7, 286, 824],
   'progenseasprayemerus': ['Progen', 'McLaren Senna', 8.9, 213, 863],
   'progenhoneycombemerus': ['Progen', 'McLaren Senna', 8.9, 213, 862],
   'progenblackwidowemerus': ['Progen', 'McLaren Senna', 8.9, 212, 863],
@@ -54,9 +55,8 @@ export function Gta6CatalogTable({ rows, kind, locale }: { rows: TableRow[]; kin
         const weapon = entry && !('topSpeedKmh' in entry) ? entry : undefined
         const stats = ratings[key(row.title)]
         const spec = weaponSpecs[key(row.title)]
-        const thrax = kind === 'vehicles' && key(row.title) === 'truffadeandrewnodesthrax'
-        const image = row.photo?.image ?? (thrax ? 'https://www.gtabase.com/images/gta-6/vehicles/standouts/andrew-nodes-thrax.jpg' : undefined)
-        const source = row.photo?.source ?? ('https://www.gtabase.com/gta-6/' + (thrax ? 'vehicles/andrew-nodes-thrax' : kind + '/'))
+        const image = row.photo?.image
+        const source = row.photo?.source ?? 'https://www.gtabase.com/gta-6/' + kind + '/'
         const taggedRegion = pin?.description.split('\n')[0].split(' · ')[1]
         const type = pin?.category === 'mg-29099' ? (tr ? 'Balık avı' : 'Fishing')
           : pin?.category === 'community-hunting' ? (tr ? 'Avlanma alanı' : 'Hunting area') : (tr ? 'Özel hayvan' : 'Unique animal')
@@ -71,7 +71,7 @@ export function Gta6CatalogTable({ rows, kind, locale }: { rows: TableRow[]; kin
         return <tbody key={row.id} className="border-t border-white/10">
           <tr className="bg-white/[0.02] transition-colors hover:bg-white/5">
             <td className="px-3 py-2">
-              {image ? <a href={source} target="_blank" rel="noreferrer" title="GTABase"><Image unoptimized src={image} alt={row.title} width={96} height={56} className="h-14 w-24 rounded-md bg-slate-900 object-contain" /></a>
+              {image ? <a href={source} target="_blank" rel="noreferrer" title="GTABase"><Gta6CatalogPhoto key={image} src={image} alt={row.title} width={96} height={56} fallback={tr ? 'Görsel yok' : 'No image'} className="grid h-14 w-24 place-items-center rounded-md bg-slate-900 object-contain text-xs text-slate-400" /></a>
                 : <span className="flex h-14 w-24 items-center justify-center rounded-md bg-slate-900 text-xs text-slate-400">{tr ? 'Görsel yok' : 'No image'}</span>}
             </td>
             {fields.map((field, index) => <td key={labels[index]} className={`px-3 py-2 ${index === nameColumn ? 'min-w-44 font-semibold' : 'text-slate-300'}`}>{field ?? '—'}</td>)}

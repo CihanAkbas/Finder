@@ -6,6 +6,7 @@ import { useSearchParams } from 'next/navigation'
 import { useEffect, useState } from 'react'
 import { ModuleFrame } from '@/components/layout/CompanionShell'
 import { Gta6CatalogTable, type TableRow } from './Gta6CatalogTable'
+import { Gta6CatalogPhoto } from './Gta6CatalogPhoto'
 import { Gta6CharacterBoard } from './Gta6CharacterBoard'
 import { gangLayers, propertyLayers } from '@/config/games/gta6/referenceIndex'
 import { gta6 } from '@/config/games/gta6/config'
@@ -174,7 +175,7 @@ function Catalog({ initialSection, initialQuery }: {
               <span className="text-sm text-slate-400">({matches.length})</span>
             </h2>
             {cover ? <a href={cover.source} target="_blank" rel="noreferrer" className="mb-3 inline-block">
-              <Image unoptimized src={cover.image} alt={node?.name ?? category} width={160} height={90} className="rounded-md" />
+              <Gta6CatalogPhoto key={cover.image} src={cover.image} alt={node?.name ?? category} width={160} height={90} className="rounded-md" />
             </a> : null}
             {renderGrid(matches)}
           </section>
