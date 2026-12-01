@@ -2,7 +2,7 @@ import { gta6Categories } from './categories'
 import { leafCategories } from '@/lib/categories'
 import { COMMUNITY_GROUPS, COMMUNITY_LAYERS } from './community'
 
-export const gta6Atlas = { url: '/maps/gta6/marker-atlas-v3.png', width: 660, height: 780, pixelRatio: 2 } as const
+export const gta6Atlas = { url: '/maps/gta6/marker-atlas-v4.png', width: 660, height: 780, pixelRatio: 2 } as const
 export type MarkerSprite = { x: number; y: number; w: number; h: number }
 
 /** Lucide symbols used to build the local atlas. */
@@ -27,6 +27,9 @@ const symbols: Record<string, string> = {
   'mg-29015': 'FlagTriangleRight', 'mg-29061': 'CircleDot',
   'mg-29017': 'Target', 'mg-29028': 'Gamepad2', 'mg-29099': 'Fish',
   'mg-29019': 'MoveUpRight', 'mg-29057': 'Wind', 'mg-29059': 'Plane', 'mg-29060': 'PlaneTakeoff',
+  'mg-29133': 'Fish', 'mg-29134': 'ShieldAlert', 'mg-29135': 'UsersRound',
+  'mg-29136': 'Warehouse', 'mg-29137': 'Bike', 'mg-29138': 'Music',
+  'mg-29139': 'Radio', 'mg-29140': 'Ship', 'mg-29141': 'Flag',
   'mg-29142': 'Scan',
 }
 

@@ -230,7 +230,7 @@ test('the catalog revision is a date, not a claim of live data', () => {
 test('GTA VI checklist uses the published weights and leaves the GTA V formula alone', () => {
   const vi = gta6Checklist as ChecklistItem[]
   const shares = vi.filter((item) => item.requiredFor100).reduce((sum, item) => sum + (item.share ?? 0), 0)
-  assert.equal(shares, 99)
+  assert.equal(shares, 100)
   assert.equal(weightedCompletion(vi, new Set(), new Set(), []).percent, 0)
   assert.equal(weightedCompletion(vi, new Set(), new Set(['gta6-main-story']), []).percent, 50)
   const five = weightedCompletion(gta5Checklist as ChecklistItem[], new Set(), new Set(), [])
@@ -511,7 +511,7 @@ test('reviewed mystery guides preserve pin identity and coordinates with valid b
   assert.ok(pin, id)
   for (const locale of ['en','tr'] as const) {
    const guide = markerGuide(pin, locale)
-   assert.ok(guide.summary && guide.directions.length && guide.sources.length, id)
+   assert.ok(guide.summary && (guide.directions.length || guide.requirements.length) && guide.sources.length, id)
    for (const text of [...guide.directions,...guide.requirements,...guide.warnings,...guide.rewards]) assert.ok(text && !text.includes('undefined'), id)
    for (const ref of guide.relatedPins) { assert.ok(ref.label); assert.ok(after.some(row=>row.id===canonicalMarkerId(ref.id)),ref.id) }
   }

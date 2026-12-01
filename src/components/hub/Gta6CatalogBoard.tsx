@@ -4,6 +4,8 @@ import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import { useState } from 'react'
 import { ModuleFrame } from '@/components/layout/CompanionShell'
+import { Gta6CharacterBoard } from './Gta6CharacterBoard'
+import { gangLayers, propertyLayers } from '@/config/games/gta6/referenceIndex'
 import { gta6 } from '@/config/games/gta6/config'
 import vehicles from '@/config/games/gta6/vehicles.json'
 import weapons from '@/config/games/gta6/weapons.json'
@@ -13,6 +15,8 @@ import { markerTitle } from '@/i18n/markerText'
 const sections = [
   { id: 'vehicles', en: 'Vehicles', tr: 'Araçlar', categories: ['mg-29095', 'community-vehicle-spawn'], entries: vehicles },
   { id: 'weapons', en: 'Weapons', tr: 'Silahlar', categories: ['community-unique-weapon', 'community-weapon-spawn'], entries: weapons },
+  { id: 'gangs', en: 'Gangs', tr: 'Çeteler', categories: [...gangLayers, 'community-gang-compound'], entries: [] },
+  { id: 'properties', en: 'Properties', tr: 'Mülkler', categories: propertyLayers, entries: [] },
   { id: 'animals', en: 'Animals', tr: 'Hayvanlar', categories: ['community-unique-animals', 'community-hunting', 'mg-29099'], entries: [] },
 ] as const
 
@@ -22,6 +26,7 @@ const pageSize = 48
 export function Gta6CatalogBoard() {
   const params = useSearchParams()
   const section = params.get('kind') === 'weapon' ? sections[1] : sections[0]
+  if (params.get('kind') === 'characters') return <Gta6CharacterBoard />
   const itemId = params.get('id')
   const initialQuery = section.entries.find(item => item.id === itemId)?.name ?? ''
   return <Catalog key={section.id + ':' + (itemId ?? '')} initialSection={section.id} initialQuery={initialQuery} />
@@ -48,8 +53,9 @@ function Catalog({ initialSection, initialQuery }: {
     .sort((a, b) => a.title.localeCompare(b.title, locale))
   const pages = Math.max(1, Math.ceil(rows.length / pageSize))
 
-  return <ModuleFrame kicker="GTA VI" title={tr ? 'Araçlar, silahlar ve hayvanlar' : 'Vehicles, weapons and animals'}>
+  return <ModuleFrame kicker="GTA VI" title={tr ? 'Leonida kataloğu' : 'Leonida catalog'}>
     <div className="mb-4 flex flex-wrap gap-2">
+      <Link href="/gta6/database?kind=characters" className="rounded-lg border border-white/15 px-4 py-2">{tr ? 'Karakterler' : 'Characters'}</Link>
       {sections.map(item => <button key={item.id} type="button" aria-pressed={sectionId === item.id}
         className="rounded-lg border border-white/15 px-4 py-2 aria-pressed:border-emerald-300 aria-pressed:text-emerald-300"
         onClick={() => { setSection(item.id); setQuery(''); setPage(0) }}>

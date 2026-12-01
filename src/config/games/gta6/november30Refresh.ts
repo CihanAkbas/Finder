@@ -208,3 +208,31 @@ for (const [id, slug, en, tr] of [
     sources: [{ title: 'GTABase · Standout Vehicle location', url: 'https://www.gtabase.com/gta-6/vehicles/' + slug }],
   }
 }
+
+const propertiesSource = { title: 'GTABase · Property unlocks', url: 'https://www.gtabase.com/gta-6/properties/' }
+for (const [id, mission, spots] of [
+  ['1091097', 'Daily Driver', 1],
+  ['1091095', 'Company Cars', 2],
+  ['1091096', 'Operation Savage Glory', 2],
+  ['1091094', 'Operation Savage Glory', 3],
+] as const) {
+  NOVEMBER30_GUIDES['gta6-loc-' + id] = {
+    requirements: [t(`Complete ${mission} to unlock this story garage.`, `Hikâye garajını açmak için ${mission} görevini tamamla.`)],
+    rewards: [t(`${spots} parking spaces.`, `${spots} araçlık park alanı.`)],
+    sources: [propertiesSource],
+  }
+}
+for (const [id, en, tr] of [
+  ['gta6-loc-1096672', 'Finish Randy’s Wish List for this garage.', 'Bu garaj için Randy’s Wish List görev zincirini bitir.'],
+  ['gta6-loc-1096674', 'Requires Ultimate Edition.', 'Ultimate Edition gerektirir.'],
+  ['gta6-loc-1096676', 'Requires the pre-order bonus.', 'Ön sipariş bonusu gerektirir.'],
+  ['gta6-community-garage-019', 'Reach Chapter 3 with an active GTA+ membership.', 'Etkin GTA+ üyeliğiyle 3. bölüme ulaş.'],
+] as const) {
+  NOVEMBER30_GUIDES[id] = { requirements: [t(en, tr)], sources: [propertiesSource] }
+}
+
+NOVEMBER30_GUIDES['gta6-loc-1091975'] = {
+  requirements: [t('Ultimate Edition bonus operation.', 'Ultimate Edition bonus operasyonu.')],
+  warnings: [t('This operation is outside the 39 tracked for 100% completion.', 'Bu operasyon %100 tamamlama için takip edilen 39 konumun dışındadır.')],
+  sources: [{ title: 'PowerPyx · Gang operations', url: 'https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/' }],
+}

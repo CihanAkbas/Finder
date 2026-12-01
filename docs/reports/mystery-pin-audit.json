@@ -1,8 +1,8 @@
 {
   "reviewedAt": "2026-11-30",
   "scope": "Automatic scan of encounter, easter-egg and missing-tourist records; named guide families reviewed against linked sources. This is not an in-game validation of every coordinate.",
-  "scanned": 626,
-  "enriched": 85,
+  "scanned": 635,
+  "enriched": 94,
   "families": {
     "alien": 3,
     "missing-persons": 12,
@@ -10,10 +10,10 @@
     "final-flush": 12,
     "crab-lab": 4,
     "haunted-hotel": 1,
-    "november-30": 39
+    "november-30": 48
   },
   "counts": {
-    "source-reviewed-guide": 68,
+    "source-reviewed-guide": 77,
     "needs-source-review": 526,
     "existing-detail": 15,
     "quest-context-added-position-pending": 17
@@ -3050,6 +3050,30 @@
       "status": "source-reviewed-guide"
     },
     {
+      "id": "gta6-loc-1091094",
+      "title": "Pegassi Residences Garage",
+      "category": "mg-29063",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-loc-1091095",
+      "title": "Thompson Court Garage",
+      "category": "mg-29063",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-loc-1091096",
+      "title": "NE 15th Street Garage",
+      "category": "mg-29063",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-loc-1091097",
+      "title": "Port Gellhorn Station Garage",
+      "category": "mg-29063",
+      "status": "source-reviewed-guide"
+    },
+    {
       "id": "gta6-loc-1091640",
       "title": "Anti Sugar Residence",
       "category": "mg-29066",
@@ -3104,6 +3128,30 @@
       "status": "source-reviewed-guide"
     },
     {
+      "id": "gta6-loc-1091975",
+      "title": "Illegal Goods Store",
+      "category": "mg-29139",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-loc-1096672",
+      "title": "Domestic Timbers",
+      "category": "mg-29062",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-loc-1096674",
+      "title": "Paradise Garage",
+      "category": "mg-29062",
+      "status": "source-reviewed-guide"
+    },
+    {
+      "id": "gta6-loc-1096676",
+      "title": "Shore Court Garage",
+      "category": "mg-29062",
+      "status": "source-reviewed-guide"
+    },
+    {
       "id": "gta6-loc-1096679",
       "title": "Southside Storage",
       "category": "mg-29062",
@@ -3138,6 +3186,12 @@
       "title": "Tommy Vercetti? (vineyard)",
       "category": "community-easter-egg",
       "status": "needs-source-review"
+    },
+    {
+      "id": "gta6-community-garage-019",
+      "title": "Caledonia Boulevard Garage (GTA+)",
+      "category": "mg-29062",
+      "status": "source-reviewed-guide"
     },
     {
       "id": "gta6-community-magazine-040",

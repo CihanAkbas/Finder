@@ -10,7 +10,8 @@
   {
     "id": "gta6-optional-all",
     "title": "Optional missions",
-    "detail": "Guide weight 6%. Target: every optional mission. Tick when the in-game 100% line matches.",
+    "detail": "Complete 100 optional tasks. Check the Optional Tasks counter in the game.",
+    "detailTr": "100 isteğe bağlı işi tamamla. Oyun içindeki isteğe bağlı işler sayacını kontrol et.",
     "group": "strangers",
     "requiredFor100": true,
     "share": 6
@@ -18,7 +19,8 @@
   {
     "id": "gta6-illegal",
     "title": "Illegal operations",
-    "detail": "Guide weight 3%. Target: 39 illegal operations. Tick when the in-game 100% line matches.",
+    "detailTr": "Takip edilen 39 operasyonda önemli ganimetleri al. Illegal Goods Store, Ultimate Edition bonusudur.",
+    "detail": "Loot the key valuables in each of the 39 tracked operations. Illegal Goods Store is an Ultimate Edition bonus.",
     "group": "misc",
     "requiredFor100": true,
     "share": 3
@@ -50,7 +52,8 @@
   {
     "id": "gta6-stickups",
     "title": "Stick ups",
-    "detail": "Guide weight 2%. Target: 100 stick ups. Tick when the in-game 100% line matches.",
+    "detail": "Fully complete 50 of the 91 stick ups.",
+    "detailTr": "91 silahlı soygundan 50 tanesini eksiksiz tamamla.",
     "group": "misc",
     "requiredFor100": true,
     "share": 2
@@ -74,7 +77,8 @@
   {
     "id": "gta6-bills",
     "title": "Marked bills fenced",
-    "detail": "Guide weight 2%. Target: $100,000 marked bills fenced. Tick when the in-game 100% line matches.",
+    "detail": "Sell $250,000 worth of marked bills to contacts.",
+    "detailTr": "Bağlantılara toplam $250.000 değerinde işaretli para sat.",
     "group": "misc",
     "requiredFor100": true,
     "share": 2
@@ -130,7 +134,8 @@
   {
     "id": "gta6-magazines",
     "title": "Magazines",
-    "detail": "Guide weight 1%. Target: 30 magazines. Tick when the in-game 100% line matches.",
+    "detail": "Log 30 of the 34 publications and book swaps.",
+    "detailTr": "34 yayın ve kitap değişimi hedefinden 30 tanesini kaydet.",
     "group": "hobbies",
     "requiredFor100": true,
     "share": 1
@@ -194,7 +199,8 @@
   {
     "id": "gta6-arcade",
     "title": "Arcade games",
-    "detail": "Guide weight 1%. Target: 4 arcade games. Tick when the in-game 100% line matches.",
+    "detail": "Play all four distinct video games, including the JoySystem titles.",
+    "detailTr": "JoySystem oyunları dahil dört farklı video oyununun hepsini oyna.",
     "group": "hobbies",
     "requiredFor100": true,
     "share": 1
@@ -258,7 +264,8 @@
   {
     "id": "gta6-vehicles-found",
     "title": "Vehicles discovered",
-    "detail": "Guide weight 1%. Target: 200 vehicles discovered. Tick when the in-game 100% line matches.",
+    "detail": "Scan 200 base vehicle models with WAiNK.",
+    "detailTr": "WAiNK ile 200 temel araç modeli tara.",
     "group": "hobbies",
     "requiredFor100": true,
     "share": 1
@@ -266,7 +273,8 @@
   {
     "id": "gta6-weapons-found",
     "title": "Weapons discovered",
-    "detail": "Guide weight 1%. Target: 50 weapons discovered. Tick when the in-game 100% line matches.",
+    "detail": "Discover 50 standard issue weapons.",
+    "detailTr": "50 standart silah keşfet.",
     "group": "hobbies",
     "requiredFor100": true,
     "share": 1
@@ -274,9 +282,11 @@
   {
     "id": "gta6-animals",
     "title": "Animals discovered",
-    "detail": "Animals discovered. The public guide lists a target of 100 and does not show a weight, so this box stays off the score.",
+    "detail": "Study 100 animals using binoculars.",
+    "detailTr": "Dürbünle 100 hayvan incele.",
     "group": "beyond",
-    "requiredFor100": false
+    "requiredFor100": true,
+    "share": 1
   },
   {
     "id": "gta6-optional-take-out-kitty-litter",
