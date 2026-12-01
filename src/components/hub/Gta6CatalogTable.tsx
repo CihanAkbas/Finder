@@ -16,20 +16,20 @@ export type TableRow = {
   entry?: Vehicle | (Partial<Weapon> & Pick<Weapon, 'class'> & { clipSize?: number })
 }
 
-const ratings: Record<string, [string, string, number, number, number]> = {
+export const ratings: Record<string, [string, string, number, number, number]> = {
   'truffadeandrewnodesthrax': ['Truffade', 'Bugatti Divo / Italdesign Zerouno', 9.2, 292, 847],
   'truffadethrax': ['Truffade', 'Bugatti Divo / Italdesign Zerouno', 8.7, 286, 824],
   'progenseasprayemerus': ['Progen', 'McLaren Senna', 8.9, 213, 863],
   'progenhoneycombemerus': ['Progen', 'McLaren Senna', 8.9, 213, 862],
   'progenblackwidowemerus': ['Progen', 'McLaren Senna', 8.9, 212, 863],
 }
-const weaponSpecs: Record<string, [number, number]> = {
+export const weaponSpecs: Record<string, [number, number]> = {
   hawklittle38: [2.5, 1075],
   duke556assaultrifle: [5, 1450],
   dukearms556assaultrifle: [5, 1450],
   scorpioakulus: [7, 3000],
 }
-type Kind = 'vehicles' | 'weapons' | 'animals'
+export type Kind = 'vehicles' | 'weapons' | 'animals'
 const key = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, '')
 
 export function Gta6CatalogTable({ rows, kind, locale }: { rows: TableRow[]; kind: Kind; locale: 'en' | 'tr' }) {
