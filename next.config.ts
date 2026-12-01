@@ -8,6 +8,8 @@ const nextConfig: NextConfig = {
       { protocol: 'https', hostname: 'www.gtabase.com', port: '', pathname: '/images/gta-6/weapons/**', search: '' },
       { protocol: 'https', hostname: 'www.gtabase.com', port: '', pathname: '/images/gta-6/animals/**', search: '' },
       { protocol: 'https', hostname: 'www.gtabase.com', port: '', pathname: '/images/gta-6/gangs/**', search: '' },
+      { protocol: 'https', hostname: 'www.gtabase.com', port: '', pathname: '/images/gta-6/characters/**', search: '' },
+      { protocol: 'https', hostname: 'www.gtabase.com', port: '', pathname: '/igallery/gta-6-screens/real-dimez-0[13]-468.jpg', search: '' },
       { protocol: 'https', hostname: 'www.gtabase.com', port: '', pathname: '/images/gta-5/vehicles/emergency/main/resized/police-bike_320x180.jpg', search: '' },
       { protocol: 'https', hostname: 'www.gtabase.com', port: '', pathname: '/images/jch-optimize/ng/*', search: '' },
       { protocol: 'https', hostname: 'www.rockstargames.com', port: '', pathname: '/VI/_next/static/media/*.jpg', search: '' },

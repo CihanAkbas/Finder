@@ -20,6 +20,7 @@ import { MarkerGlyph } from '@/components/map/MarkerGlyph'
 import { markerTitle } from '@/i18n/markerText'
 
 const sections = [
+  { id: 'characters', en: 'Characters', tr: 'Karakterler', categories: [], entries: [] },
   { id: 'vehicles', en: 'Vehicles', tr: 'Araçlar', categories: ['mg-29095', 'community-vehicle-spawn'], entries: vehicles },
   { id: 'weapons', en: 'Weapons', tr: 'Silahlar', categories: ['community-unique-weapon', 'community-weapon-spawn'], entries: weapons },
   { id: 'gangs', en: 'Gangs', tr: 'Çeteler', categories: [...gangLayers, 'community-gang-compound'], entries: [] },
@@ -140,8 +141,9 @@ function catalogSortValue(value: CatalogValues[string], field: string) {
 
 export function Gta6CatalogBoard() {
   const params = useSearchParams()
-  const section = params.get('kind') === 'weapon' ? sections[1] : sections[0]
-  if (params.get('kind') === 'characters') return <Gta6CharacterBoard />
+  const requestedKind = params.get('kind')
+  const section = sections.find(item => item.id === (requestedKind === 'weapon' ? 'weapons' : requestedKind))
+    ?? sections.find(item => item.id === 'vehicles')!
   const itemId = params.get('id')
   const initialQuery = section.entries.find(item => item.id === itemId)?.name ?? ''
   return <Catalog key={section.id + ':' + (itemId ?? '')} initialSection={section.id} initialQuery={initialQuery} />
@@ -234,13 +236,13 @@ function Catalog({ initialSection, initialQuery }: {
 
   return <ModuleFrame hideHeading kicker="GTA VI" title={tr ? 'Leonida kataloğu' : 'Leonida catalog'}>
     <div className="mb-4 flex flex-wrap gap-2">
-      <Link href="/gta6/database?kind=characters" className="rounded-lg border border-white/15 px-4 py-2">{tr ? 'Karakterler' : 'Characters'}</Link>
       {sections.map(item => <button key={item.id} type="button" aria-pressed={sectionId === item.id}
         className="rounded-lg border border-white/15 px-4 py-2 aria-pressed:border-emerald-300 aria-pressed:text-emerald-300"
         onClick={() => { setSection(item.id); setQuery(''); setPage(0); setFilters({}); setSort('name'); setDescending(false); setFinderRecords(false) }}>
         {tr ? item.tr : item.en}
       </button>)}
     </div>
+    {sectionId === 'characters' ? <Gta6CharacterBoard /> : <>
     <div className="my-4 grid gap-3 rounded-xl border border-white/10 bg-slate-950/55 p-3 sm:grid-cols-2 xl:grid-cols-4">
       <label className="grid gap-1 text-sm">
         {tr ? 'Ada göre ara' : 'Search by name'}
@@ -314,5 +316,6 @@ function Catalog({ initialSection, initialQuery }: {
       <span>{page + 1} / {pages}</span>
       <button type="button" disabled={page + 1 >= pages} className="px-2 py-1 disabled:opacity-40" onClick={() => setPage(page + 1)}>{tr ? 'Sonraki' : 'Next'}</button>
     </nav> : null}
+    </>}
   </ModuleFrame>
 }
