@@ -5,7 +5,7 @@ import Image from 'next/image'
 import { useSearchParams } from 'next/navigation'
 import { useEffect, useState } from 'react'
 import { ModuleFrame } from '@/components/layout/CompanionShell'
-import { Gta6CatalogTable, type TableRow } from './Gta6CatalogTable'
+import { Gta6CatalogTable, type CatalogValues, type Kind, type TableRow } from './Gta6CatalogTable'
 import { Gta6CatalogPhoto } from './Gta6CatalogPhoto'
 import { catalogValues, filterFields, sortFields, weaponMake } from './gta6CatalogFilters'
 import { Gta6CharacterBoard } from './Gta6CharacterBoard'
@@ -31,6 +31,8 @@ const normalize = (name: string) => name.toLowerCase().replace(/[^\p{L}\p{N}]/gu
 const pageSize = 48
 type CatalogRow = Omit<TableRow, 'title'> & { name: string; aliases: string[] }
 type PhotoIndex = Partial<Record<(typeof sections)[number]['id'], Record<string, NonNullable<TableRow['photo']>>>>
+type ReferenceItem = { id: number; name: string; image: string; source: string; values: CatalogValues }
+type ReferenceCatalog = Record<Kind, ReferenceItem[]>
 const vehicleMakes = [...new Set(vehicles.flatMap(vehicle => 'manufacturer' in vehicle && vehicle.manufacturer ? [vehicle.manufacturer] : []))]
   .sort((a, b) => b.length - a.length)
 const controlClass = 'min-w-0 rounded-lg border border-white/15 bg-slate-900 px-3 py-2 text-slate-100 [color-scheme:dark]'
@@ -90,6 +92,52 @@ function catalogKey(name: string) {
   return key === 'albanymanana77' ? 'albany77manana' : key
 }
 
+function referenceRows(items: ReferenceItem[], local: CatalogRow[], photos: PhotoIndex, kind: Kind): CatalogRow[] {
+  const index = new Map<string, ReferenceItem | null>()
+  for (const item of items) {
+    const maker = typeof item.values.maker === 'string' ? item.values.maker + ' ' : ''
+    const slug = new URL(item.source).pathname.split('/').filter(Boolean).at(-1) ?? ''
+    for (const alias of new Set([item.name, maker + item.name, slug].map(catalogKey))) {
+      index.set(alias, index.has(alias) ? null : item)
+    }
+  }
+  const matches = new Map<number, CatalogRow[]>()
+  for (const row of local) {
+    const name = kind === 'animals' ? row.name.replace(/^(?:Hotspot\s*-\s*|Unique\s+)/i, '') : row.name
+    const photo = catalogPhoto(row, photos, kind)
+    const slug = photo ? new URL(photo.source).pathname.split('/').filter(Boolean).at(-1) ?? '' : ''
+    const item = [name, ...row.aliases, slug].map(catalogKey).map(key => index.get(key)).find(Boolean)
+    if (item) {
+      const rows = matches.get(item.id) ?? []
+      rows.push(row)
+      matches.set(item.id, rows)
+    }
+  }
+  return items.map(item => {
+    const localMatches = matches.get(item.id) ?? []
+    return {
+      id: 'reference-' + item.id, name: item.name, metadata: item.values,
+      photo: { image: item.image, source: item.source },
+      aliases: [
+        ...(typeof item.values.maker === 'string' ? [item.values.maker + ' ' + item.name] : []),
+        ...localMatches.flatMap(row => [row.name, ...row.aliases]),
+      ],
+      pins: localMatches.flatMap(row => row.pins),
+      entry: localMatches.find(row => row.entry)?.entry,
+    }
+  })
+}
+
+function filterValues(value: CatalogValues[string]) {
+  return Array.isArray(value) ? value : value === undefined ? [] : [value]
+}
+
+function catalogSortValue(value: CatalogValues[string], field: string) {
+  if (field !== 'registrationCost' || typeof value !== 'string') return value
+  const amount = value.match(/^\$?([\d,]+)/)?.[1]
+  return amount ? Number(amount.replace(/,/g, '')) : undefined
+}
+
 export function Gta6CatalogBoard() {
   const params = useSearchParams()
   const section = params.get('kind') === 'weapon' ? sections[1] : sections[0]
@@ -111,12 +159,18 @@ function Catalog({ initialSection, initialQuery }: {
   const [filters, setFilters] = useState<Record<string, string>>({})
   const [sort, setSort] = useState('name')
   const [descending, setDescending] = useState(false)
+  const [finderRecords, setFinderRecords] = useState(Boolean(initialQuery))
   const [photos, setPhotos] = useState<PhotoIndex>({})
+  const [reference, setReference] = useState<ReferenceCatalog>()
   useEffect(() => {
     const controller = new AbortController()
     fetch('/catalog-photos.local.json', { signal: controller.signal })
       .then(response => response.ok ? response.json() : undefined)
       .then(data => { if (data) setPhotos(data) })
+      .catch(() => {})
+    fetch('/gta6-catalog.json', { signal: controller.signal })
+      .then(response => response.ok ? response.json() : undefined)
+      .then(data => { if (data) setReference(data) })
       .catch(() => {})
     return () => controller.abort()
   }, [])
@@ -125,23 +179,24 @@ function Catalog({ initialSection, initialQuery }: {
   const fields = kind ? filterFields[kind] : []
   const ordering = kind ? sortFields[kind] : []
   const search = query.trim().toLocaleLowerCase(locale)
-  const entries = catalogRows(section)
+  const local = catalogRows(section)
+  const entries = (kind && reference && !finderRecords ? referenceRows(reference[kind], local, photos, kind) : local)
     .map(row => {
       const item = { ...row, title: markerTitle(locale, row.name) }
       return { ...item, values: kind ? catalogValues(item, kind, locale) : {} }
     })
     .filter(row => [row.title, row.name, ...row.aliases].some(name => name.toLocaleLowerCase(locale).includes(search)))
   const matches = entries.filter(row => fields.every(([id, , , input]) => !filters[id] ||
-    (input ? String(row.values[id] ?? '').toLocaleLowerCase(locale).includes(filters[id].trim().toLocaleLowerCase(locale))
-      : String(row.values[id] ?? '') === filters[id])))
+    filterValues(row.values[id]).some(value => input
+      ? String(value).toLocaleLowerCase(locale).includes(filters[id].trim().toLocaleLowerCase(locale))
+      : String(value) === filters[id])))
   const categories = new Map<string, number>()
   for (const row of matches) {
-    const category = row.values.category
-    if (typeof category === 'string') categories.set(category, (categories.get(category) ?? 0) + 1)
+    for (const category of filterValues(row.values.category).map(String)) categories.set(category, (categories.get(category) ?? 0) + 1)
   }
-  const rows = matches.filter(row => !filters.categoryChip || row.values.category === filters.categoryChip).sort((a, b) => {
-    const left = sort === 'name' ? a.title : a.values[sort]
-    const right = sort === 'name' ? b.title : b.values[sort]
+  const rows = matches.filter(row => !filters.categoryChip || filterValues(row.values.category).includes(filters.categoryChip)).sort((a, b) => {
+    const left = sort === 'name' ? a.title : catalogSortValue(a.values[sort], sort)
+    const right = sort === 'name' ? b.title : catalogSortValue(b.values[sort], sort)
     if (left === undefined) return right === undefined ? a.title.localeCompare(b.title, locale) : 1
     if (right === undefined) return -1
     const order = typeof left === 'number' && typeof right === 'number' ? left - right : String(left).localeCompare(String(right), locale)
@@ -182,7 +237,7 @@ function Catalog({ initialSection, initialQuery }: {
       <Link href="/gta6/database?kind=characters" className="rounded-lg border border-white/15 px-4 py-2">{tr ? 'Karakterler' : 'Characters'}</Link>
       {sections.map(item => <button key={item.id} type="button" aria-pressed={sectionId === item.id}
         className="rounded-lg border border-white/15 px-4 py-2 aria-pressed:border-emerald-300 aria-pressed:text-emerald-300"
-        onClick={() => { setSection(item.id); setQuery(''); setPage(0); setFilters({}); setSort('name'); setDescending(false) }}>
+        onClick={() => { setSection(item.id); setQuery(''); setPage(0); setFilters({}); setSort('name'); setDescending(false); setFinderRecords(false) }}>
         {tr ? item.tr : item.en}
       </button>)}
     </div>
@@ -192,7 +247,7 @@ function Catalog({ initialSection, initialQuery }: {
         <input type="search" value={query} onChange={event => { setQuery(event.target.value); setPage(0) }} className={controlClass} />
       </label>
       {fields.map(([id, turkish, english, input]) => {
-        const options = [...new Set(entries.map(row => row.values[id]).filter(value => value !== undefined))]
+        const options = [...new Set(entries.flatMap(row => filterValues(row.values[id])))]
           .sort((a, b) => String(a).localeCompare(String(b), locale, { numeric: true }))
         return <label key={id} className="grid gap-1 text-sm">
           {tr ? turkish : english}
@@ -222,8 +277,12 @@ function Catalog({ initialSection, initialQuery }: {
         </button>
         {query || Object.values(filters).some(Boolean) ? <button type="button" onClick={() => { setQuery(''); setFilters({}); setPage(0) }}
           className="text-sm text-emerald-200 underline">{tr ? 'Filtreleri temizle' : 'Clear filters'}</button> : null}
+        <label className="flex items-center gap-2 text-sm">
+          <input type="checkbox" checked={finderRecords} onChange={event => { setFinderRecords(event.target.checked); setFilters({}); setPage(0) }} />
+          {tr ? 'Finder kayıtları' : 'Finder records'}
+        </label>
       </> : null}
-      <span className="text-sm text-white/70" aria-live="polite">{rows.length} {sectionId === 'animals' ? (tr ? 'hayvan ve av noktası' : 'wildlife and fishing locations') : (tr ? 'Finder kaydı' : 'Finder entries')}</span>
+      <span className="text-sm text-white/70" aria-live="polite">{rows.length} {tr ? 'kayıt' : 'entries'}</span>
     </div>
     {sectionId === 'gangs' ? <a href="https://www.gtabase.com/gta-6/gangs/" target="_blank" rel="noreferrer" className="mb-4 inline-block text-sm text-emerald-200 underline">GTABase</a> : null}
     {rows.length ? sectionId === 'gangs' ? (
@@ -247,7 +306,7 @@ function Catalog({ initialSection, initialQuery }: {
       </div>
     ) : sectionId === 'vehicles' || sectionId === 'weapons' || sectionId === 'animals' ? (
       <Gta6CatalogTable key={sectionId} kind={sectionId} locale={locale} rows={rows.slice(page * pageSize, (page + 1) * pageSize).map(row => ({
-        ...row, photo: catalogPhoto(row, photos, sectionId),
+        ...row, photo: row.photo ?? catalogPhoto(row, photos, sectionId),
       }))} />
     ) : renderGrid(rows.slice(page * pageSize, (page + 1) * pageSize)) : <p>{tr ? 'Eşleşen kayıt bulunamadı.' : 'No matching entries.'}</p>}
     {sectionId !== 'gangs' && pages > 1 ? <nav aria-label={tr ? 'Sayfalar' : 'Pages'} className="mt-4 flex items-center gap-4">
