@@ -17,6 +17,7 @@ import { WeeklyBoard } from '@/components/hub/WeeklyBoard'
 import { GamePage } from '@/components/GamePage'
 import { modulesFor } from '@/components/layout/modules'
 
+const Gta6CatalogBoard = dynamic(() => import('@/components/hub/Gta6CatalogBoard').then(module => module.Gta6CatalogBoard))
 const StyleBoard = dynamic(() => import('@/components/hub/StyleBoard').then(module => module.StyleBoard))
 
 function useSlug() {
@@ -52,7 +53,7 @@ export function DailyRoute() {
 export function DatabaseRoute() {
   const gameSlug = useSlug()
   storyOnly(gameSlug, '/database')
-  return <DatabaseBoard gameSlug={gameSlug} />
+  return gameSlug === 'gta6' ? <Gta6CatalogBoard /> : <DatabaseBoard gameSlug={gameSlug} />
 }
 export function GarageRoute() {
   const gameSlug = useSlug()

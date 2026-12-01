@@ -8,8 +8,8 @@ export const MODULES: ModuleLink[] = [
   { href: '/map', label: 'Map', short: 'Map', icon: Map },
   { href: '/checklist', label: '100%', short: '100%', icon: ListChecks },
   { href: '/daily', label: 'Daily', short: 'Daily', icon: CalendarClock },
-  { href: '/database', label: 'Database', short: 'Cars', icon: Car },
   { href: '/style', label: 'Style', short: 'Style', icon: Shirt },
+  { href: '/database', label: 'Database', short: 'Cars', icon: Car },
   { href: '/compare', label: 'Compare', short: 'Compare', icon: Columns2 },
   { href: '/garage', label: 'Garage', short: 'Garage', icon: Warehouse },
   { href: '/empire', label: 'Empire', short: 'Empire', icon: Landmark },
@@ -43,7 +43,7 @@ export const ONLINE_PATHS = new Set([
 
 export function modulesFor(slug: string) {
   if (slug !== 'gta6') return MODULES.filter(item => item.href !== '/style')
-  return MODULES.filter((item) => !ONLINE_PATHS.has(item.href) && !['/database', '/compare', '/reference'].includes(item.href))
+  return MODULES.filter((item) => !ONLINE_PATHS.has(item.href) && !['/compare', '/reference'].includes(item.href))
 }
 
 export function groupsFor(slug: string) {

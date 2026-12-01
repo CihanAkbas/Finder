@@ -481,7 +481,7 @@ test('offline navigation stays in the selected game', async () => {
 import { modulesFor } from '../components/layout/modules'
 import missionSnapshot from '../config/games/gta6/storyMissions.json'
 test('GTA VI exposes only supported modules and all published story chapters', () => {
- assert.deepEqual(modulesFor('gta6').map(row => row.href), ['', '/map', '/checklist', '/style'])
+ assert.deepEqual(modulesFor('gta6').map(row => row.href), ['', '/map', '/checklist', '/style', '/database'])
  for (const path of ['/database', '/compare', '/reference']) assert.ok(modulesFor('gta5').some(row => row.href === path))
  const story = storyProgress(gta6Checklist as ChecklistItem[], [])
  assert.equal(story.chapters.length, 6)
