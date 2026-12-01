@@ -21,12 +21,6 @@ const ratings: Record<string, [string, string, number, number, number]> = {
   'progenhoneycombemerus': ['Progen', 'McLaren Senna', 8.9, 213, 862],
   'progenblackwidowemerus': ['Progen', 'McLaren Senna', 8.9, 212, 863],
 }
-const wildlife: Record<string, [string, string, string]> = {
-  'Mountain lion': ['mountain-lion', 'https://commons.wikimedia.org/wiki/File:P-22-Mountain-Lion.jpg', 'National Park Service'],
-  'Unique Black Bear': ['black-bear', 'https://commons.wikimedia.org/wiki/File:American_black_bear_-_FWS.jpg', 'Steve Maslowski / USFWS'],
-  'Hotspot - Bluegill': ['bluegill', 'https://commons.wikimedia.org/wiki/File:Bluegill_fish_underwater.jpg', 'Eric Engbretson / USFWS'],
-  'Hotspot - Atlantic Tarpon': ['atlantic-tarpon', 'https://commons.wikimedia.org/wiki/File:Atlantic_tarpon.jpg', 'NOAA'],
-}
 const weaponSpecs: Record<string, [number, number]> = {
   hawklittle38: [2.5, 1075],
   duke556assaultrifle: [5, 1450],
@@ -59,9 +53,9 @@ export function Gta6CatalogTable({ rows, kind, locale }: { rows: TableRow[]; kin
         const weapon = entry && !('topSpeedKmh' in entry) ? entry : undefined
         const stats = ratings[key(row.title)]
         const spec = weaponSpecs[key(row.title)]
-        const animalPhoto = kind === 'animals' ? wildlife[pin?.title ?? ''] : undefined
-        const image = animalPhoto ? '/catalog/wildlife/' + animalPhoto[0] + '.webp'
-          : row.pins.find(item => item.image?.startsWith('https://media.mapgenie.io/storage/media/'))?.image
+        const thrax = kind === 'vehicles' && key(row.title) === 'truffadeandrewnodesthrax'
+        const image = thrax ? 'https://www.gtabase.com/images/gta-6/vehicles/standouts/andrew-nodes-thrax.jpg' : undefined
+        const source = 'https://www.gtabase.com/gta-6/' + (thrax ? 'vehicles/andrew-nodes-thrax' : kind + '/')
         const taggedRegion = pin?.description.split('\n')[0].split(' · ')[1]
         const type = pin?.category === 'mg-29099' ? (tr ? 'Balık avı' : 'Fishing')
           : pin?.category === 'community-hunting' ? (tr ? 'Avlanma alanı' : 'Hunting area') : (tr ? 'Özel hayvan' : 'Unique animal')
@@ -76,7 +70,7 @@ export function Gta6CatalogTable({ rows, kind, locale }: { rows: TableRow[]; kin
         return <tbody key={row.id} className="border-t border-white/10">
           <tr className="bg-white/[0.02] transition-colors hover:bg-white/5">
             <td className="px-3 py-2">
-              {image ? <Image src={image} alt={row.title} width={96} height={56} className="h-14 w-24 rounded-md bg-slate-900 object-contain" />
+              {image ? <a href={source} target="_blank" rel="noreferrer" title="GTABase"><Image unoptimized src={image} alt={row.title} width={96} height={56} className="h-14 w-24 rounded-md bg-slate-900 object-contain" /></a>
                 : <span className="flex h-14 w-24 items-center justify-center rounded-md bg-slate-900 text-xs text-slate-400">{tr ? 'Görsel yok' : 'No image'}</span>}
             </td>
             {fields.map((field, index) => <td key={labels[index]} className={`px-3 py-2 ${index === nameColumn ? 'min-w-44 font-semibold' : 'text-slate-300'}`}>{field ?? '—'}</td>)}
@@ -94,10 +88,7 @@ export function Gta6CatalogTable({ rows, kind, locale }: { rows: TableRow[]; kin
               {row.pins.map((item, index) => <Link key={item.id} className="mr-3 inline-block text-emerald-200 underline" href={'/gta6/map?pin=' + encodeURIComponent(item.id)}>
                 {tr ? 'Haritada aç' : 'Open on map'}{row.pins.length > 1 ? ' ' + (index + 1) : ''}
               </Link>)}
-              {animalPhoto ? <a href={animalPhoto[1]} className="block text-xs text-slate-400 underline" target="_blank" rel="noreferrer">
-                {tr ? 'Gerçek tür fotoğrafı' : 'Real species photograph'} · {animalPhoto[2]}
-              </a> : null}
-              {!entry && !guide && !animalPhoto ? <p>{tr ? 'Ayrıntı kaydı yok.' : 'No further details.'}</p> : null}
+              <a href={source} className="block text-xs text-slate-400 underline" target="_blank" rel="noreferrer">GTABase</a>
             </div>
           </td></tr> : null}
         </tbody>

@@ -98,7 +98,9 @@ function Catalog({ initialSection, initialQuery }: {
 
   const renderGrid = (items: typeof rows) => <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
       {items.map(row => {
-        const photo = row.pins.find(pin => pin.image?.startsWith('https://media.mapgenie.io/storage/media/'))?.image
+        const photo = sectionId === 'properties'
+          ? row.pins.find(pin => pin.image?.startsWith('https://media.mapgenie.io/storage/media/'))?.image
+          : undefined
         return <li key={row.id} className="overflow-hidden rounded-lg border border-white/10">
           {photo ? <Image src={photo} alt={row.title} width={640} height={360}
             sizes="(min-width: 1024px) 30vw, (min-width: 640px) 50vw, 100vw"
@@ -134,6 +136,7 @@ function Catalog({ initialSection, initialQuery }: {
         className="w-full max-w-md rounded-lg border border-white/15 bg-black/20 px-3 py-2" />
       <span className="text-sm text-white/70" aria-live="polite">{rows.length} {sectionId === 'animals' ? (tr ? 'hayvan ve av noktası' : 'wildlife and fishing locations') : (tr ? 'Finder kaydı' : 'Finder entries')}</span>
     </div>
+    {sectionId === 'gangs' ? <a href="https://www.gtabase.com/gta-6/gangs/" target="_blank" rel="noreferrer" className="mb-4 inline-block text-sm text-emerald-200 underline">GTABase</a> : null}
     {rows.length ? sectionId === 'gangs' ? (
       <div className="space-y-5">
         {section.categories.map(category => {
