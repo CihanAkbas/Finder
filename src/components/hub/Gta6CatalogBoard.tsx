@@ -2,10 +2,10 @@
 
 import Link from 'next/link'
 import Image from 'next/image'
-import type { GameMarker } from '@/types/game'
 import { useSearchParams } from 'next/navigation'
 import { useState } from 'react'
 import { ModuleFrame } from '@/components/layout/CompanionShell'
+import { Gta6CatalogTable, type TableRow } from './Gta6CatalogTable'
 import { Gta6CharacterBoard } from './Gta6CharacterBoard'
 import { gangLayers, propertyLayers } from '@/config/games/gta6/referenceIndex'
 import { gta6 } from '@/config/games/gta6/config'
@@ -27,7 +27,7 @@ const sections = [
 
 const normalize = (name: string) => name.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '')
 const pageSize = 48
-type CatalogRow = { id: string; name: string; pins: GameMarker[]; aliases: string[] }
+type CatalogRow = Omit<TableRow, 'title'> & { name: string; aliases: string[] }
 
 function catalogRows(section: (typeof sections)[number]) {
   const categories = new Set<string>(section.categories)
@@ -56,8 +56,11 @@ function catalogRows(section: (typeof sections)[number]) {
   for (const item of section.entries) {
     const key = catalogKey(item.name)
     const row = byName.get(key)
-    if (row) row.aliases.push(item.name)
-    else byName.set(key, { id: item.id, name: item.name, pins: [], aliases: [] })
+    if (row) {
+      row.aliases.push(item.name)
+      row.entry ??= item
+    }
+    else byName.set(key, { id: item.id, name: item.name, pins: [], aliases: [], entry: item })
   }
   return [...byName.values()]
 }
@@ -148,6 +151,8 @@ function Catalog({ initialSection, initialQuery }: {
           </section>
         })}
       </div>
+    ) : sectionId === 'vehicles' || sectionId === 'weapons' || sectionId === 'animals' ? (
+      <Gta6CatalogTable key={sectionId} kind={sectionId} locale={locale} rows={rows.slice(page * pageSize, (page + 1) * pageSize)} />
     ) : renderGrid(rows.slice(page * pageSize, (page + 1) * pageSize)) : <p>{tr ? 'Eşleşen kayıt bulunamadı.' : 'No matching entries.'}</p>}
     {sectionId !== 'gangs' && pages > 1 ? <nav aria-label={tr ? 'Sayfalar' : 'Pages'} className="mt-4 flex items-center gap-4">
       <button type="button" disabled={page === 0} className="px-2 py-1 disabled:opacity-40" onClick={() => setPage(page - 1)}>{tr ? 'Önceki' : 'Previous'}</button>
