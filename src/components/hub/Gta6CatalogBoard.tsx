@@ -12,6 +12,9 @@ import { gta6 } from '@/config/games/gta6/config'
 import vehicles from '@/config/games/gta6/vehicles.json'
 import weapons from '@/config/games/gta6/weapons.json'
 import { useI18n } from '@/i18n/provider'
+import { localizeCategory } from '@/i18n/categories'
+import { gta6CategoryIcons } from '@/config/games/gta6/markerIcons'
+import { MarkerGlyph } from '@/components/map/MarkerGlyph'
 import { markerTitle } from '@/i18n/markerText'
 
 const sections = [
@@ -90,24 +93,8 @@ function Catalog({ initialSection, initialQuery }: {
     .sort((a, b) => a.title.localeCompare(b.title, locale))
   const pages = Math.max(1, Math.ceil(rows.length / pageSize))
 
-  return <ModuleFrame hideHeading kicker="GTA VI" title={tr ? 'Leonida kataloğu' : 'Leonida catalog'}>
-    <div className="mb-4 flex flex-wrap gap-2">
-      <Link href="/gta6/database?kind=characters" className="rounded-lg border border-white/15 px-4 py-2">{tr ? 'Karakterler' : 'Characters'}</Link>
-      {sections.map(item => <button key={item.id} type="button" aria-pressed={sectionId === item.id}
-        className="rounded-lg border border-white/15 px-4 py-2 aria-pressed:border-emerald-300 aria-pressed:text-emerald-300"
-        onClick={() => { setSection(item.id); setQuery(''); setPage(0) }}>
-        {tr ? item.tr : item.en}
-      </button>)}
-    </div>
-    <div className="my-4 flex flex-wrap items-center gap-3">
-      <input type="search" value={query} onChange={event => { setQuery(event.target.value); setPage(0) }}
-        aria-label={tr ? 'Finder kayıtlarında ara' : 'Search Finder entries'}
-        placeholder={tr ? 'Finder kayıtlarında ara' : 'Search Finder entries'}
-        className="w-full max-w-md rounded-lg border border-white/15 bg-black/20 px-3 py-2" />
-      <span className="text-sm text-white/70" aria-live="polite">{rows.length} {sectionId === 'animals' ? (tr ? 'hayvan ve av noktası' : 'wildlife and fishing locations') : (tr ? 'Finder kaydı' : 'Finder entries')}</span>
-    </div>
-    {rows.length ? <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-      {rows.slice(page * pageSize, (page + 1) * pageSize).map(row => {
+  const renderGrid = (items: typeof rows) => <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+      {items.map(row => {
         const photo = row.pins.find(pin => pin.image?.startsWith('https://media.mapgenie.io/storage/media/'))?.image
         return <li key={row.id} className="overflow-hidden rounded-lg border border-white/10">
           {photo ? <Image src={photo} alt={row.title} width={640} height={360}
@@ -126,8 +113,43 @@ function Catalog({ initialSection, initialQuery }: {
           </div>
         </li>
       })}
-    </ul> : <p>{tr ? 'Eşleşen kayıt bulunamadı.' : 'No matching entries.'}</p>}
-    {pages > 1 ? <nav aria-label={tr ? 'Sayfalar' : 'Pages'} className="mt-4 flex items-center gap-4">
+    </ul>
+
+  return <ModuleFrame hideHeading kicker="GTA VI" title={tr ? 'Leonida kataloğu' : 'Leonida catalog'}>
+    <div className="mb-4 flex flex-wrap gap-2">
+      <Link href="/gta6/database?kind=characters" className="rounded-lg border border-white/15 px-4 py-2">{tr ? 'Karakterler' : 'Characters'}</Link>
+      {sections.map(item => <button key={item.id} type="button" aria-pressed={sectionId === item.id}
+        className="rounded-lg border border-white/15 px-4 py-2 aria-pressed:border-emerald-300 aria-pressed:text-emerald-300"
+        onClick={() => { setSection(item.id); setQuery(''); setPage(0) }}>
+        {tr ? item.tr : item.en}
+      </button>)}
+    </div>
+    <div className="my-4 flex flex-wrap items-center gap-3">
+      <input type="search" value={query} onChange={event => { setQuery(event.target.value); setPage(0) }}
+        aria-label={tr ? 'Finder kayıtlarında ara' : 'Search Finder entries'}
+        placeholder={tr ? 'Finder kayıtlarında ara' : 'Search Finder entries'}
+        className="w-full max-w-md rounded-lg border border-white/15 bg-black/20 px-3 py-2" />
+      <span className="text-sm text-white/70" aria-live="polite">{rows.length} {sectionId === 'animals' ? (tr ? 'hayvan ve av noktası' : 'wildlife and fishing locations') : (tr ? 'Finder kaydı' : 'Finder entries')}</span>
+    </div>
+    {rows.length ? sectionId === 'gangs' ? (
+      <div className="space-y-5">
+        {section.categories.map(category => {
+          const matches = rows.filter(row => row.pins[0]?.category === category)
+          if (!matches.length) return null
+          const node = gta6.categories.flatMap(group => group.children ?? [group]).find(item => item.id === category)
+          const sprite = gta6CategoryIcons[category]
+          return <section key={category} className="rounded-xl border border-white/10 p-4">
+            <h2 className="mb-3 flex items-center gap-2 font-semibold">
+              {sprite ? <MarkerGlyph sprite={sprite} size={22} /> : null}
+              {localizeCategory(node, locale)?.name ?? category}
+              <span className="text-sm text-slate-400">({matches.length})</span>
+            </h2>
+            {renderGrid(matches)}
+          </section>
+        })}
+      </div>
+    ) : renderGrid(rows.slice(page * pageSize, (page + 1) * pageSize)) : <p>{tr ? 'Eşleşen kayıt bulunamadı.' : 'No matching entries.'}</p>}
+    {sectionId !== 'gangs' && pages > 1 ? <nav aria-label={tr ? 'Sayfalar' : 'Pages'} className="mt-4 flex items-center gap-4">
       <button type="button" disabled={page === 0} className="px-2 py-1 disabled:opacity-40" onClick={() => setPage(page - 1)}>{tr ? 'Önceki' : 'Previous'}</button>
       <span>{page + 1} / {pages}</span>
       <button type="button" disabled={page + 1 >= pages} className="px-2 py-1 disabled:opacity-40" onClick={() => setPage(page + 1)}>{tr ? 'Sonraki' : 'Next'}</button>
