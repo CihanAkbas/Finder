@@ -1,6 +1,8 @@
 'use client'
 
 import Link from 'next/link'
+import Image from 'next/image'
+import type { GameMarker } from '@/types/game'
 import { useSearchParams } from 'next/navigation'
 import { useState } from 'react'
 import { ModuleFrame } from '@/components/layout/CompanionShell'
@@ -22,6 +24,45 @@ const sections = [
 
 const normalize = (name: string) => name.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '')
 const pageSize = 48
+type CatalogRow = { id: string; name: string; pins: GameMarker[]; aliases: string[] }
+
+function catalogRows(section: (typeof sections)[number]) {
+  const categories = new Set<string>(section.categories)
+  const byName = new Map<string, CatalogRow>()
+  const mergeNames = section.id === 'vehicles' || section.id === 'weapons'
+  const weaponNames = new Set<string>()
+  if (section.id === 'weapons') {
+    for (const item of section.entries) weaponNames.add(catalogKey(item.name))
+    for (const pin of gta6.markers) {
+      if (pin.category === 'community-unique-weapon') weaponNames.add(catalogKey(pin.title))
+    }
+  }
+  for (const pin of gta6.markers) {
+    if (!categories.has(pin.category)) continue
+    // Generic pickup labels and multi-weapon caches are locations, not weapon entries.
+    if (pin.category === 'community-weapon-spawn' && !weaponNames.has(catalogKey(pin.title))) continue
+    const key = mergeNames ? catalogKey(pin.title) : pin.id
+    const row = byName.get(key)
+    if (row) {
+      row.pins.push(pin)
+      row.aliases.push(pin.title)
+    } else {
+      byName.set(key, { id: pin.id, name: pin.title, pins: [pin], aliases: [] })
+    }
+  }
+  for (const item of section.entries) {
+    const key = catalogKey(item.name)
+    const row = byName.get(key)
+    if (row) row.aliases.push(item.name)
+    else byName.set(key, { id: item.id, name: item.name, pins: [], aliases: [] })
+  }
+  return [...byName.values()]
+}
+
+function catalogKey(name: string) {
+  const key = normalize(name)
+  return key === 'albanymanana77' ? 'albany77manana' : key
+}
 
 export function Gta6CatalogBoard() {
   const params = useSearchParams()
@@ -42,18 +83,14 @@ function Catalog({ initialSection, initialQuery }: {
   const [query, setQuery] = useState(initialQuery)
   const [page, setPage] = useState(0)
   const section = sections.find(item => item.id === sectionId)!
-  const categories = new Set<string>(section.categories)
-  const pins = gta6.markers.filter(pin => categories.has(pin.category))
-  const pinNames = new Set(pins.map(pin => normalize(pin.title)))
-  const rows = [
-    ...pins.map(pin => ({ id: pin.id, title: markerTitle(locale, pin.title), original: pin.title, pin: true })),
-    ...section.entries.filter(item => !pinNames.has(normalize(item.name))).map(item => ({ id: item.id, title: item.name, original: item.name, pin: false })),
-  ]
-    .filter(row => (row.title + ' ' + row.original).toLocaleLowerCase(locale).includes(query.trim().toLocaleLowerCase(locale)))
+  const search = query.trim().toLocaleLowerCase(locale)
+  const rows = catalogRows(section)
+    .map(row => ({ ...row, title: markerTitle(locale, row.name) }))
+    .filter(row => [row.title, row.name, ...row.aliases].some(name => name.toLocaleLowerCase(locale).includes(search)))
     .sort((a, b) => a.title.localeCompare(b.title, locale))
   const pages = Math.max(1, Math.ceil(rows.length / pageSize))
 
-  return <ModuleFrame kicker="GTA VI" title={tr ? 'Leonida kataloğu' : 'Leonida catalog'}>
+  return <ModuleFrame hideHeading kicker="GTA VI" title={tr ? 'Leonida kataloğu' : 'Leonida catalog'}>
     <div className="mb-4 flex flex-wrap gap-2">
       <Link href="/gta6/database?kind=characters" className="rounded-lg border border-white/15 px-4 py-2">{tr ? 'Karakterler' : 'Characters'}</Link>
       {sections.map(item => <button key={item.id} type="button" aria-pressed={sectionId === item.id}
@@ -62,20 +99,33 @@ function Catalog({ initialSection, initialQuery }: {
         {tr ? item.tr : item.en}
       </button>)}
     </div>
-    <a className="text-emerald-300 underline" href={'https://www.gtabase.com/gta-6/' + sectionId + '/'} target="_blank" rel="noreferrer">
-      {tr ? 'GTABase’de tam listeyi aç ↗' : 'Open full list on GTABase ↗'}
-    </a>
     <div className="my-4 flex flex-wrap items-center gap-3">
       <input type="search" value={query} onChange={event => { setQuery(event.target.value); setPage(0) }}
         aria-label={tr ? 'Finder kayıtlarında ara' : 'Search Finder entries'}
         placeholder={tr ? 'Finder kayıtlarında ara' : 'Search Finder entries'}
         className="w-full max-w-md rounded-lg border border-white/15 bg-black/20 px-3 py-2" />
-      <span className="text-sm text-white/70" aria-live="polite">{rows.length} {tr ? 'Finder kaydı' : 'Finder entries'}</span>
+      <span className="text-sm text-white/70" aria-live="polite">{rows.length} {sectionId === 'animals' ? (tr ? 'hayvan ve av noktası' : 'wildlife and fishing locations') : (tr ? 'Finder kaydı' : 'Finder entries')}</span>
     </div>
     {rows.length ? <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-      {rows.slice(page * pageSize, (page + 1) * pageSize).map(row => <li key={row.id} className="rounded-lg border border-white/10 p-3">
-        {row.pin ? <Link className="text-emerald-200 underline" href={'/gta6/map?pin=' + encodeURIComponent(row.id)}>{row.title}</Link> : row.title}
-      </li>)}
+      {rows.slice(page * pageSize, (page + 1) * pageSize).map(row => {
+        const photo = row.pins.find(pin => pin.image?.startsWith('https://media.mapgenie.io/storage/media/'))?.image
+        return <li key={row.id} className="overflow-hidden rounded-lg border border-white/10">
+          {photo ? <Image src={photo} alt={row.title} width={640} height={360}
+            sizes="(min-width: 1024px) 30vw, (min-width: 640px) 50vw, 100vw"
+            className="aspect-video w-full bg-black/20 object-contain" /> : null}
+          <div className="p-3">
+            {row.pins.length === 1 ? <Link className="text-emerald-200 underline" href={'/gta6/map?pin=' + encodeURIComponent(row.pins[0].id)}>{row.title}</Link> : row.title}
+            {row.pins.length > 1 ? <details className="mt-1 text-sm text-emerald-200">
+              <summary className="cursor-pointer">{row.pins.length} {tr ? 'harita noktası' : 'map locations'}</summary>
+              <ul className="mt-1 space-y-1">{row.pins.map((pin, index) => <li key={pin.id}>
+                <Link className="underline" href={'/gta6/map?pin=' + encodeURIComponent(pin.id)}>
+                  {tr ? 'Konum' : 'Location'} {index + 1}
+                </Link>
+              </li>)}</ul>
+            </details> : null}
+          </div>
+        </li>
+      })}
     </ul> : <p>{tr ? 'Eşleşen kayıt bulunamadı.' : 'No matching entries.'}</p>}
     {pages > 1 ? <nav aria-label={tr ? 'Sayfalar' : 'Pages'} className="mt-4 flex items-center gap-4">
       <button type="button" disabled={page === 0} className="px-2 py-1 disabled:opacity-40" onClick={() => setPage(page - 1)}>{tr ? 'Önceki' : 'Previous'}</button>

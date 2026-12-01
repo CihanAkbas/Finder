@@ -78,22 +78,26 @@ export function CompanionShell({
 export function ModuleFrame({
   title,
   kicker,
+  hideHeading,
   children,
 }: {
   title: string
   kicker: string
+  hideHeading?: boolean
   children: React.ReactNode
 }) {
   return (
     <div className="module-scroll h-full overflow-y-auto">
       <div className="module-content mx-auto max-w-[1440px] px-4 py-6 sm:px-8 sm:py-8">
+        {hideHeading ? <h1 className="sr-only">{title}</h1> : <>
         <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#10B981]">
           {kicker}
         </p>
         <h1 className="mt-1 font-display text-4xl font-semibold tracking-tight sm:text-5xl">
           {title}
         </h1>
-        <div className="module-body mt-6 space-y-5 pb-8">{children}</div>
+        </>}
+        <div className={`module-body space-y-5 pb-8 ${hideHeading ? '' : 'mt-6'}`}>{children}</div>
       </div>
     </div>
   )
