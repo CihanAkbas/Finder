@@ -1,5 +1,5 @@
 import { Suspense } from 'react'
-import { notFound } from 'next/navigation'
+import { notFound, redirect } from 'next/navigation'
 import { CompanionShell } from '@/components/layout/CompanionShell'
 import { gameList, getGame } from '@/config/games'
 
@@ -31,6 +31,7 @@ async function ResolvedGame({
   params: Promise<{ gameSlug: string }>
 }) {
   const { gameSlug } = await params
+  if (gameSlug === 'gta5') redirect('/gta6')
   if (!getGame(gameSlug)) notFound()
   return <CompanionShell gameSlug={gameSlug}>{children}</CompanionShell>
 }

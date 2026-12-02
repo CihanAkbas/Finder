@@ -6,6 +6,8 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import gta5Checklist from '../config/games/gta5/checklist.json'
+import { gta6Achievements } from '../config/games/gta6/achievements'
+import { gta6Characters } from '../config/games/gta6/characters'
 import gta6Checklist from '../config/games/gta6/checklist.json'
 import { markerDescription, markerTitle } from '../i18n/markerText'
 import { weightedCompletion } from './checklist'
@@ -225,6 +227,13 @@ test('the weekly archive repeats every four Thursday resets', () => {
 test('the catalog revision is a date, not a claim of live data', () => {
   assert.match(CATALOG_REVISION, /^\d{4}-\d{2}-\d{2}$/)
   assert.ok(!Number.isNaN(Date.parse(`${CATALOG_REVISION}T00:00:00Z`)))
+})
+
+test('GTA VI trophies and characters keep the published counts', () => {
+  assert.equal(gta6Achievements.length, 55)
+  assert.equal(gta6Achievements.reduce((sum, item) => sum + item.score, 0), 1000)
+  assert.equal(gta6Achievements.filter(item => item.hidden).length, 28)
+  assert.equal(new Set(gta6Characters.map(item => item.name)).size, gta6Characters.length)
 })
 
 test('GTA VI checklist uses the published weights and leaves the GTA V formula alone', () => {
@@ -457,8 +466,8 @@ test('style store links use many calibration anchors and reject far or ambiguous
  })
 
 import { runInNewContext } from 'node:vm'
-test('offline navigation stays in the selected game', async () => {
- for (const slug of ['gta5', 'gta6']) {
+test('offline navigation stays on GTA VI', async () => {
+ for (const slug of ['gta6']) {
   const listeners: Record<string, (event: unknown) => void> = {}
   const lookups: string[] = []
   runInNewContext(readFileSync('public/sw.js', 'utf8'), {

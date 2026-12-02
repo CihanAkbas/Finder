@@ -3,5 +3,5 @@ import { redirect } from 'next/navigation'
 export const instant = false
 
 export default function Home() {
-  redirect('/gta5')
+  redirect('/gta6')
 }

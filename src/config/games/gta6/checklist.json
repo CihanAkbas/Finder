@@ -2,16 +2,17 @@
   {
     "id": "gta6-main-story",
     "title": "Main story",
-    "detail": "Guide weight 50%. Target: the whole main story. Tick when the in-game 100% line matches.",
+    "detail": "Finish every main mission through the credits. This line is 50% of the in-game checklist.",
     "group": "story",
     "requiredFor100": true,
-    "share": 50
+    "share": 50,
+    "detailTr": "Jeneriğe kadar bütün ana görevleri bitir. Bu satır oyun içi listenin %50’sidir."
   },
   {
     "id": "gta6-optional-all",
     "title": "Optional missions",
-    "detail": "Complete 100 optional tasks. Check the Optional Tasks counter in the game.",
-    "detailTr": "100 isteğe bağlı işi tamamla. Oyun içindeki isteğe bağlı işler sayacını kontrol et.",
+    "detail": "Complete 100 optional tasks. The in-game counter is the source of truth.",
+    "detailTr": "100 isteğe bağlı işi tamamla. Sayacı oyun içinden kontrol et.",
     "group": "strangers",
     "requiredFor100": true,
     "share": 6
@@ -19,8 +20,8 @@
   {
     "id": "gta6-illegal",
     "title": "Illegal operations",
-    "detailTr": "Takip edilen 39 operasyonda önemli ganimetleri al. Illegal Goods Store, Ultimate Edition bonusudur.",
-    "detail": "Loot the key valuables in each of the 39 tracked operations. Illegal Goods Store is an Ultimate Edition bonus.",
+    "detailTr": "39 çete operasyonunun 39’unu da temizle. Illegal Goods Store bir Ultimate Edition bonusudur ve bu sayının dışındadır.",
+    "detail": "Clear all 39 of 39 gang operations. Illegal Goods Store is an Ultimate Edition bonus and sits outside this count.",
     "group": "misc",
     "requiredFor100": true,
     "share": 3
@@ -28,32 +29,35 @@
   {
     "id": "gta6-banks",
     "title": "Bank robberies",
-    "detail": "Guide weight 2%. Target: 22 bank robberies. Tick when the in-game 100% line matches.",
+    "detail": "Fully complete all 22 of 22 bank jobs.",
     "group": "misc",
     "requiredFor100": true,
-    "share": 2
+    "share": 2,
+    "detailTr": "22 banka işinin 22’sini de eksiksiz bitir."
   },
   {
     "id": "gta6-payday",
     "title": "Payday loan jobs",
-    "detail": "Guide weight 2%. Target: 7 payday loan jobs. Tick when the in-game 100% line matches.",
+    "detail": "Fully complete all 7 of 7 payday loan jobs.",
     "group": "misc",
     "requiredFor100": true,
-    "share": 2
+    "share": 2,
+    "detailTr": "7 kredi ofisi işinin 7’sini de eksiksiz bitir."
   },
   {
     "id": "gta6-smash",
     "title": "Smash and grabs",
-    "detail": "Guide weight 2%. Target: 34 smash and grabs. Tick when the in-game 100% line matches.",
+    "detail": "Fully complete 34 of 35 smash and grabs.",
     "group": "misc",
     "requiredFor100": true,
-    "share": 2
+    "share": 2,
+    "detailTr": "35 vitrin soygunundan 34’ünü eksiksiz bitir."
   },
   {
     "id": "gta6-stickups",
     "title": "Stick ups",
-    "detail": "Fully complete 50 of the 91 stick ups.",
-    "detailTr": "91 silahlı soygundan 50 tanesini eksiksiz tamamla.",
+    "detail": "Fully complete 50 of 91 stick ups.",
+    "detailTr": "91 silahlı soygundan 50’sini eksiksiz bitir.",
     "group": "misc",
     "requiredFor100": true,
     "share": 2
@@ -61,24 +65,26 @@
   {
     "id": "gta6-narcotics",
     "title": "Narcotics fenced",
-    "detail": "Guide weight 2%. Target: $100,000 narcotics fenced. Tick when the in-game 100% line matches.",
+    "detail": "Fence $100,000 in narcotics.",
     "group": "misc",
     "requiredFor100": true,
-    "share": 2
+    "share": 2,
+    "detailTr": "100.000 $ değerinde uyuşturucu sat."
   },
   {
     "id": "gta6-jewelry",
     "title": "Jewelry fenced",
-    "detail": "Guide weight 2%. Target: $100,000 jewelry fenced. Tick when the in-game 100% line matches.",
+    "detail": "Fence $100,000 in jewelry.",
     "group": "misc",
     "requiredFor100": true,
-    "share": 2
+    "share": 2,
+    "detailTr": "100.000 $ değerinde mücevher sat."
   },
   {
     "id": "gta6-bills",
     "title": "Marked bills fenced",
-    "detail": "Sell $250,000 worth of marked bills to contacts.",
-    "detailTr": "Bağlantılara toplam $250.000 değerinde işaretli para sat.",
+    "detail": "Fence $250,000 in marked bills.",
+    "detailTr": "250.000 $ değerinde işaretli para sat.",
     "group": "misc",
     "requiredFor100": true,
     "share": 2
@@ -86,56 +92,62 @@
   {
     "id": "gta6-vaults",
     "title": "Vaults hit",
-    "detail": "Guide weight 2%. Target: 8 vaults. Tick when the in-game 100% line matches.",
+    "detail": "Hit all 8 of 8 bank vaults.",
     "group": "misc",
     "requiredFor100": true,
-    "share": 2
+    "share": 2,
+    "detailTr": "8 banka kasasının 8’ini de soy."
   },
   {
     "id": "gta6-fenced-cars",
     "title": "Vehicles fenced",
-    "detail": "Guide weight 2%. Target: $200,000 vehicles fenced. Tick when the in-game 100% line matches.",
+    "detail": "Fence $200,000 in vehicles.",
     "group": "misc",
     "requiredFor100": true,
-    "share": 2
+    "share": 2,
+    "detailTr": "200.000 $ değerinde araç sat."
   },
   {
     "id": "gta6-kenton",
     "title": "Kenton sets",
-    "detail": "Guide weight 1%. Target: 5 Kenton sets. Tick when the in-game 100% line matches.",
+    "detail": "Complete 5 of 7 Kenton treasure sets.",
     "group": "hobbies",
     "requiredFor100": true,
-    "share": 1
+    "share": 1,
+    "detailTr": "7 Kenton hazine setinden 5’ini tamamla."
   },
   {
     "id": "gta6-cards",
     "title": "Collectible card sets",
-    "detail": "Guide weight 1%. Target: 15 collectible card sets. Tick when the in-game 100% line matches.",
+    "detail": "Finish 15 of 18 collectible card sets.",
     "group": "hobbies",
     "requiredFor100": true,
-    "share": 1
+    "share": 1,
+    "detailTr": "18 koleksiyon kartı setinden 15’ini bitir."
   },
   {
     "id": "gta6-waink",
     "title": "WAiNK scans",
-    "detail": "Guide weight 1%. Target: 100 WAiNK scans. Tick when the in-game 100% line matches.",
+    "detail": "Scan 100 WAiNK locations.",
     "group": "hobbies",
     "requiredFor100": true,
-    "share": 1
+    "share": 1,
+    "detailTr": "100 WAiNK konumunu tara."
   },
   {
     "id": "gta6-underwater",
     "title": "Underwater discoveries",
-    "detail": "Guide weight 1%. Target: 33 underwater discoveries. Tick when the in-game 100% line matches.",
+    "detail": "Find all 33 of 33 underwater discoveries.",
     "group": "hobbies",
     "requiredFor100": true,
-    "share": 1
+    "share": 1,
+    "detailTr": "33 su altı keşfinin 33’ünü de bul."
   },
   {
     "id": "gta6-magazines",
     "title": "Magazines",
-    "detail": "Log 30 of the 34 publications and book swaps.",
-    "detailTr": "34 yayın ve kitap değişimi hedefinden 30 tanesini kaydet.",
+    "detail": "Log 30 of 34 magazines, books and comics.",
+    "detailTr": "34 dergi, kitap ve çizgi romandan 30’unu kaydet.",
     "group": "hobbies",
     "requiredFor100": true,
     "share": 1
@@ -143,64 +155,71 @@
   {
     "id": "gta6-meditation",
     "title": "Meditation spots",
-    "detail": "Guide weight 1%. Target: 15 meditation spots. Tick when the in-game 100% line matches.",
+    "detail": "Complete 15 of 18 meditation spots.",
     "group": "hobbies",
     "requiredFor100": true,
-    "share": 1
+    "share": 1,
+    "detailTr": "18 meditasyon noktasından 15’ini tamamla."
   },
   {
     "id": "gta6-flamingos",
     "title": "Cocaine flamingos",
-    "detail": "Guide weight 1%. Target: 100 cocaine flamingos. Tick when the in-game 100% line matches.",
+    "detail": "Destroy 100 of 125 cocaine flamingos.",
     "group": "hobbies",
     "requiredFor100": true,
-    "share": 1
+    "share": 1,
+    "detailTr": "125 kokain flamingosundan 100’ünü yok et."
   },
   {
     "id": "gta6-playlists",
     "title": "Unique playlists",
-    "detail": "Guide weight 1%. Target: 2 unique playlists. Tick when the in-game 100% line matches.",
+    "detail": "Complete both unique playlists.",
     "group": "hobbies",
     "requiredFor100": true,
-    "share": 1
+    "share": 1,
+    "detailTr": "2 özel çalma listesinin ikisini de tamamla."
   },
   {
     "id": "gta6-styles",
     "title": "Discovered styles",
-    "detail": "Guide weight 1%. Target: 70 discovered styles. Tick when the in-game 100% line matches.",
+    "detail": "Discover 70 of 79 styles.",
     "group": "hobbies",
     "requiredFor100": true,
-    "share": 1
+    "share": 1,
+    "detailTr": "79 stilden 70’ini keşfet."
   },
   {
     "id": "gta6-races",
     "title": "Unique races won",
-    "detail": "Guide weight 1%. Target: 30 unique races won. Tick when the in-game 100% line matches.",
+    "detail": "Win 30 of 40 unique races.",
     "group": "hobbies",
     "requiredFor100": true,
-    "share": 1
+    "share": 1,
+    "detailTr": "40 farklı yarıştan 30’unu kazan."
   },
   {
     "id": "gta6-race-gold",
     "title": "Race challenge golds",
-    "detail": "Guide weight 1%. Target: 10 race challenge golds. Tick when the in-game 100% line matches.",
+    "detail": "Earn 10 of 13 race challenge gold medals.",
     "group": "hobbies",
     "requiredFor100": true,
-    "share": 1
+    "share": 1,
+    "detailTr": "13 yarış mücadelesinden 10’unda altın madalya al."
   },
   {
     "id": "gta6-range-gold",
     "title": "Shooting range golds",
-    "detail": "Guide weight 1%. Target: 42 shooting range golds. Tick when the in-game 100% line matches.",
+    "detail": "Earn all 42 of 42 shooting range gold medals.",
     "group": "hobbies",
     "requiredFor100": true,
-    "share": 1
+    "share": 1,
+    "detailTr": "42 atış poligonu altınının 42’sini de al."
   },
   {
     "id": "gta6-arcade",
     "title": "Arcade games",
-    "detail": "Play all four distinct video games, including the JoySystem titles.",
-    "detailTr": "JoySystem oyunları dahil dört farklı video oyununun hepsini oyna.",
+    "detail": "Play all 4 of 4 video games, including the home console titles.",
+    "detailTr": "Ev konsolu oyunları dahil 4 video oyununun 4’ünü de oyna.",
     "group": "hobbies",
     "requiredFor100": true,
     "share": 1
@@ -208,64 +227,71 @@
   {
     "id": "gta6-pool",
     "title": "Pool opponents",
-    "detail": "Guide weight 1%. Target: 5 pool opponents. Tick when the in-game 100% line matches.",
+    "detail": "Beat 5 of 7 pool opponents.",
     "group": "hobbies",
     "requiredFor100": true,
-    "share": 1
+    "share": 1,
+    "detailTr": "7 bilardo rakibinden 5’ini yen."
   },
   {
     "id": "gta6-golf",
     "title": "Golf locations",
-    "detail": "Guide weight 1%. Target: 2 golf locations. Tick when the in-game 100% line matches.",
+    "detail": "Play 2 of 3 mini-golf locations.",
     "group": "hobbies",
     "requiredFor100": true,
-    "share": 1
+    "share": 1,
+    "detailTr": "3 mini golf sahasından 2’sinde oyna."
   },
   {
     "id": "gta6-hoops",
     "title": "Basketball hoops",
-    "detail": "Guide weight 1%. Target: 90 basketball hoops. Tick when the in-game 100% line matches.",
+    "detail": "Sink shots at 90 of 100 basketball hoops.",
     "group": "hobbies",
     "requiredFor100": true,
-    "share": 1
+    "share": 1,
+    "detailTr": "100 basketbol potasından 90’ında sayı bul."
   },
   {
     "id": "gta6-drones",
     "title": "Drone time trials",
-    "detail": "Guide weight 1%. Target: 42 drone time trials. Tick when the in-game 100% line matches.",
+    "detail": "Finish all 42 of 42 drone time trials.",
     "group": "hobbies",
     "requiredFor100": true,
-    "share": 1
+    "share": 1,
+    "detailTr": "42 drone zaman denemesinin 42’sini de bitir."
   },
   {
     "id": "gta6-stunts",
     "title": "Stunts",
-    "detail": "Guide weight 1%. Target: 300 stunts. Tick when the in-game 100% line matches.",
+    "detail": "Complete 300 of 397 stunts.",
     "group": "hobbies",
     "requiredFor100": true,
-    "share": 1
+    "share": 1,
+    "detailTr": "397 akrobasi hareketinden 300’ünü tamamla."
   },
   {
     "id": "gta6-challenges",
     "title": "Challenges",
-    "detail": "Guide weight 1%. Target: 70 challenges. Tick when the in-game 100% line matches.",
+    "detail": "Complete 70 of 80 challenges.",
     "group": "hobbies",
     "requiredFor100": true,
-    "share": 1
+    "share": 1,
+    "detailTr": "80 meydan okumadan 70’ini tamamla."
   },
   {
     "id": "gta6-bret",
     "title": "Bret's target decks",
-    "detail": "Guide weight 1%. Target: 15 Bret's target decks. Tick when the in-game 100% line matches.",
+    "detail": "Finish all 15 of 15 Bret target decks.",
     "group": "hobbies",
     "requiredFor100": true,
-    "share": 1
+    "share": 1,
+    "detailTr": "15 Bret hedef destesinin 15’ini de bitir."
   },
   {
     "id": "gta6-vehicles-found",
     "title": "Vehicles discovered",
-    "detail": "Scan 200 base vehicle models with WAiNK.",
-    "detailTr": "WAiNK ile 200 temel araç modeli tara.",
+    "detail": "Scan 200 of 277 base vehicle models with WAiNK.",
+    "detailTr": "WAiNK ile 277 temel araç modelinden 200’ünü tara.",
     "group": "hobbies",
     "requiredFor100": true,
     "share": 1
@@ -273,8 +299,8 @@
   {
     "id": "gta6-weapons-found",
     "title": "Weapons discovered",
-    "detail": "Discover 50 standard issue weapons.",
-    "detailTr": "50 standart silah keşfet.",
+    "detail": "Find 50 of 66 standard-issue weapons.",
+    "detailTr": "66 standart silahtan 50’sini bul.",
     "group": "hobbies",
     "requiredFor100": true,
     "share": 1
@@ -282,8 +308,8 @@
   {
     "id": "gta6-animals",
     "title": "Animals discovered",
-    "detail": "Study 100 animals using binoculars.",
-    "detailTr": "Dürbünle 100 hayvan incele.",
+    "detail": "Study 100 of 255 animals with binoculars.",
+    "detailTr": "Dürbünle 255 hayvandan 100’ünü incele.",
     "group": "beyond",
     "requiredFor100": true,
     "share": 1

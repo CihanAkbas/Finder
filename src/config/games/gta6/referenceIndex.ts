@@ -22,28 +22,3 @@ export const completionLayers: Record<string, string[]> = {
   'vehicles-found': ['mg-29095', 'community-vehicle-spawn'], 'weapons-found': ['mg-29041', 'community-weapon-spawn'],
   animals: ['community-unique-animals', 'community-hunting', 'mg-29099'],
 }
-
-export const characterProfiles = [
-  ['Jason Duval', 'A former soldier who works for Brian Heder in the Keys.', 'Keys’te Brian Heder için çalışan eski asker.', ['gone-fishing', 'feng-shui'], 'gta6-community-safehouse-001'],
-  ['Lucia Caminos', 'Jason’s partner and one of the two playable leads.', 'Jason’ın partneri ve oynanabilir iki başkarakterden biri.', ['prologue', 'car-service'], 'gta6-community-safehouse-003'],
-  ['Cal Hampton', 'Jason’s friend in the Keys, interested in fishing and radio chatter.', 'Jason’ın Keys’teki arkadaşı. Balıkçılık ve telsiz konuşmalarıyla ilgilenir.', ['gone-fishing', 'feng-shui']],
-  ['Brian Heder', 'A veteran Keys smuggler who runs a boatyard with Lori.', 'Lori ile tekne tersanesi işleten deneyimli bir Keys kaçakçısı.', ['gone-fishing', 'hey-arnold', 'meet-the-heders']],
-  ['Boobie Ike', 'Vice City businessman associated with Jack of Hearts and Only Raw Records.', 'Jack of Hearts ve Only Raw Records ile bağlantılı Vice City iş insanı.', ['welcome-to-vice-city', 'boobie-time'], 'gta6-loc-1089606'],
-  ['Dre’Quan Priest', 'A music producer building the roster at Only Raw Records.', 'Only Raw Records’un sanatçı kadrosunu geliştiren müzik yapımcısı.', ['dealer-s-choice', 'top-billing']],
-  ['Raul Bautista', 'An experienced robber who recruits Jason and Lucia for larger jobs.', 'Jason ve Lucia’yı daha büyük işlere dahil eden deneyimli soyguncu.', ['car-service', 'first-impressions', 'the-cartel-heist']],
-  ['Bae-Luxe', 'One half of the Vice City rap duo Real Dimez.', 'Vice City’li rap ikilisi Real Dimez’in üyelerinden.', ['top-billing']],
-  ['Roxy', 'Performs with Bae-Luxe as Real Dimez.', 'Bae-Luxe ile Real Dimez adıyla sahne alır.', ['top-billing']],
-  ['Billy', 'Thrillbillies rider and contact for dirt-bike jobs.', 'Thrillbillies sürücüsü ve motosiklet işlerinin bağlantısı.', ['thrillbillies', 'twist-wrist-smash-grab'], 'gta6-community-landmark-022'],
-  ['Donnie', 'Pilot who helps Brian with shipments in the Keys.', 'Keys’te Brian’ın sevkiyatlarına yardım eden pilot.', ['clean-up-after-donnie', 'donnie-s-lost-drugs']],
-  ['Arnold', 'Broker who handles business for Brian Heder.', 'Brian Heder’ın işlerine aracılık eden bağlantı.', ['hey-arnold']],
-  ['Benedict Halifax', 'Antiques dealer Jason and Lucia meet in Capri.', 'Jason ve Lucia’nın Capri’de tanıştığı antikacı.', ['dubious-provenance']],
-  ['Evelyn Andrews', 'Runs the antiques shop in Capri.', 'Capri’deki antika dükkânını işletir.', ['dubious-provenance']],
-  ['Dunk', 'Port Gellhorn contact introduced through Vicki.', 'Vicki aracılığıyla tanışılan Port Gellhorn bağlantısı.', ['slam-dunk'], 'gta6-community-strangers-008'],
-  ['Moses', 'Vehicle fence in Port Gellhorn.', 'Port Gellhorn’da araç alıcısı.', ['daily-driver'], 'gta6-loc-1090285'],
-  ['Randy', 'Vice City contact for high-end vehicle requests.', 'Vice City’de üst sınıf araç taleplerini veren bağlantı.', [], 'gta6-loc-1090284', 'Randy’s Wish List'],
-  ['Yasmani', 'Vice City contact who offers jewelry jobs.', 'Vice City’de mücevher işleri veren bağlantı.', ['yasmani-s-jewelry-jobs'], 'gta6-loc-1090286'],
-  ['Kenton', 'Key Lento diving contact connected to underwater treasure.', 'Su altı hazineleriyle bağlantılı Key Lento dalış rehberi.', ['island-dreams'], 'gta6-loc-1090289'],
-  ['Tyrone', 'Contact who points the player toward the Kitty Litter labs.', 'Oyuncuyu Kitty Litter laboratuvarlarına yönlendiren bağlantı.', ['tyrone'], 'gta6-loc-1090287', 'Kitty Litter'],
-  ['Dr. Merle', 'Contact for the Final Flush investigation.', 'The Final Flush soruşturmasının bağlantısı.', [], 'gta6-community-strangers-001', 'The Final Flush'],
-  ['Kirk', 'Hunter who asks the player to look for signs of the Skunk Ape.', 'Oyuncudan Skunk Ape izlerini araştırmasını isteyen avcı.', [], 'gta6-loc-1089607', 'Skunk Ape'],
-] as const

@@ -13,6 +13,7 @@ export function TopNavbar({ gameSlug }: { gameSlug: string }) {
   const game = getGame(gameSlug)
   const setSearchOpen = useCompanionStore((state) => state.setSearchOpen)
   const { t } = useI18n()
+  const visibleGames = gameList.filter((entry) => entry.slug !== 'gta5')
   if (!game) return null
   return (
     <header className="app-header z-40 flex h-16 shrink-0 items-center gap-2 border-b border-white/[0.07] px-2 sm:gap-4 sm:px-6">
@@ -25,8 +26,8 @@ export function TopNavbar({ gameSlug }: { gameSlug: string }) {
       >
         FINDER
       </Link>
-      <div className="flex items-center gap-1 rounded-lg border border-white/[0.07] bg-black/20 p-1">
-        {gameList.map((entry) => (
+      {visibleGames.length > 1 ? <div className="flex items-center gap-1 rounded-lg border border-white/[0.07] bg-black/20 p-1">
+        {visibleGames.map((entry) => (
           <Link
             key={entry.slug}
             href={`/${entry.slug}`}
@@ -36,7 +37,7 @@ export function TopNavbar({ gameSlug }: { gameSlug: string }) {
             {entry.shortTitle}
           </Link>
         ))}
-      </div>
+      </div> : null}
       <button
         type="button"
         aria-label={t.searchLabel}

@@ -10,7 +10,7 @@ export default function NotFound() {
       <div>
         <p className="font-display text-xs tracking-[0.42em] text-[#10B981]">FINDER</p>
         <h1 className="mt-3 font-display text-4xl">{t.notFoundTitle}</h1>
-        <Link href="/gta5" className="mt-6 inline-flex h-11 items-center bg-[#10B981] px-5 font-semibold text-[#04140e]">
+        <Link href="/gta6" className="mt-6 inline-flex h-11 items-center bg-[#10B981] px-5 font-semibold text-[#04140e]">
           {t.notFoundAction}
         </Link>
       </div>

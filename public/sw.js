@@ -56,7 +56,7 @@ self.addEventListener('fetch', (event) => {
           return response
         })
         .catch(async () => {
-          const home = url.pathname.split('/')[1] === 'gta6' ? '/gta6' : '/gta5'
+          const home = '/gta6'
           return (await caches.match(request)) || (await caches.match(home)) || Response.error()
         }),
     )
