@@ -9,7 +9,7 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "test": "node --import tsx --test src/lib/progress.test.ts",
+    "test": "node --import tsx --test src/lib/progress.test.ts src/lib/outfitRoute.test.ts",
     "audit:map": "node --import tsx scripts/player-map-audit.mjs",
     "icons:generate": "tsx scripts/generate-marker-atlas.mts",
     "maps:generate": "tsx src/scripts/generate-placeholder-maps.ts",
