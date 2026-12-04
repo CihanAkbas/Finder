@@ -1,0 +1,291 @@
+{
+  "Feng Shui": [
+    {
+      "q": "Is the coffee table in the right place?",
+      "qTr": "Sehpa yerinde mi?",
+      "options": [
+        {"label": "Say it's fine", "labelTr": "Yerinde de", "effect": "Cal slides it around and puts it back where you first set it.", "effectTr": "Cal sehpayı oynatır ve senin ilk koyduğun yere geri getirir."},
+        {"label": "Move it again", "labelTr": "Bir daha kaydır", "effect": "Same result. The table ends where you first placed it.", "effectTr": "Sonuç aynı. Sehpa yine ilk koyduğun yerde kalır."}
+      ]
+    }
+  ],
+  "Hey Arnold!": [
+    {
+      "q": "What happens to Arnold?",
+      "qTr": "Arnold’a ne olur?",
+      "options": [
+        {"label": "Kill him", "labelTr": "Öldür", "effect": "Arnold dies and Jason’s profile shifts toward Hardened. The mission continues either way.", "effectTr": "Arnold ölür, Jason’ın profili Hardened tarafına kayar. Görev iki türlü de sürer."},
+        {"label": "Let him go", "labelTr": "Bırak", "effect": "Arnold leaves for good. Jason stays cleaner, and Brian later sends $10,000.", "effectTr": "Arnold bir daha görünmez. Jason’ın profili daha temiz kalır; Brian sonra 10.000 $ yollar."}
+      ]
+    }
+  ],
+  "Island Dreams": [
+    {
+      "q": "Do you save Dobbs from the shark?",
+      "qTr": "Dobbs’u köpekbalığından kurtarır mısın?",
+      "options": [
+        {"label": "Shoot the shark", "labelTr": "Köpekbalığını vur", "effect": "Two harpoon hits drive it off. Dobbs lives, and the last scene changes a little.", "effectTr": "İki zıpkın vuruşu balığı kaçırır. Dobbs yaşar, son sahne biraz değişir."},
+        {"label": "Let the shark attack", "labelTr": "Saldırmasına izin ver", "effect": "The shark kills Dobbs. There is no other penalty.", "effectTr": "Köpekbalığı Dobbs’u yer. Başka bir ceza yok."}
+      ]
+    }
+  ],
+  "Buy Flowers": [
+    {
+      "q": "Which flowers do you buy?",
+      "qTr": "Hangi çiçeği alırsın?",
+      "options": [
+        {"label": "Large bouquet", "labelTr": "Büyük buket", "effect": "Costs $10. Lucia is happy with it, and it is delivered to the house later.", "effectTr": "10 $. Lucia memnun kalır, çiçekler sonra eve gelir."},
+        {"label": "Roses", "labelTr": "Güller", "effect": "Costs $25. Lucia is happy, and the seller comments on the choice.", "effectTr": "25 $. Lucia memnun kalır, satıcı bu seçime bir şey söyler."}
+      ]
+    }
+  ],
+  "Coming Home": [
+    {
+      "q": "Who do you talk to at the bar?",
+      "qTr": "Barda kiminle konuşursun?",
+      "options": [
+        {"label": "Help Cal", "labelTr": "Cal’a yardım et", "effect": "You swipe through his dating app with him. It does not change the mission.", "effectTr": "Onunla flört uygulamasına bakarsın. Görevi değiştirmez."},
+        {"label": "Join Donnie", "labelTr": "Donnie’ye katıl", "effect": "He offers cocaine in the bathroom. Refusing or accepting does not change the mission.", "effectTr": "Banyoda kokain teklif eder. Kabul de ret de görevi değiştirmez."}
+      ]
+    }
+  ],
+  "Buck Me": [
+    {
+      "q": "Do you tell Lucia about the savings?",
+      "qTr": "Birikimi Lucia’ya söyler misin?",
+      "options": [
+        {"label": "Saved cash", "labelTr": "Birikimi söyle", "effect": "The relationship with Lucia improves.", "effectTr": "Lucia ile ilişkin iyileşir."},
+        {"label": "Say nothing", "labelTr": "Hiçbir şey söyleme", "effect": "The relationship with Lucia gets worse.", "effectTr": "Lucia ile ilişkin bozulur."}
+      ]
+    }
+  ],
+  "Ring the Bell!": [
+    {
+      "q": "Do you drink with Cal?",
+      "qTr": "Cal ile içer misin?",
+      "options": [
+        {"label": "Take the shots", "labelTr": "Shotları iç", "effect": "Jason gets drunk. The drive home is blurry and harder to steer.", "effectTr": "Jason sarhoş olur. Eve dönüş bulanık ve daha zor sürülür."},
+        {"label": "Refuse", "labelTr": "Reddet", "effect": "Cal keeps drinking. Jason stays sober for the drive.", "effectTr": "Cal içmeye devam eder. Jason ayık kalır."}
+      ]
+    },
+    {
+      "q": "Do you drive Cal home?",
+      "qTr": "Cal’ı eve bırakır mısın?",
+      "options": [
+        {"label": "Give ride home", "labelTr": "Eve bırak", "effect": "The mission continues and you can collect the bar prize later.", "effectTr": "Görev sürer; bar ödülünü sonra alabilirsin."},
+        {"label": "Give it a minute", "labelTr": "Bir dakika bekle", "effect": "You get one more chance to agree. Refusing again ends the mission with no reward.", "effectTr": "Bir kez daha evet diyebilirsin. Yine reddedersen görev ödülsüz biter."}
+      ]
+    }
+  ],
+  "Coffee Break": [
+    {
+      "q": "Which plan do you pick with Lucia?",
+      "qTr": "Lucia ile hangi planı seçersin?",
+      "options": [
+        {"label": "Any plan", "labelTr": "Hangisi olursa", "effect": "The follow-up jobs all appear on the map. The line you pick does not lock the order.", "effectTr": "Sonraki işlerin hepsi haritada açılır. Seçtiğin replik sırayı kilitlemez."}
+      ]
+    }
+  ],
+  "Afternoon Delight": [
+    {
+      "q": "Does Jason join the dance?",
+      "qTr": "Jason dansa katılır mı?",
+      "options": [
+        {"label": "Help", "labelTr": "Katıl", "effect": "Jason dances, then has to pull Lucia out of the office. Afterwards you buy him new clothes.", "effectTr": "Jason dans eder, sonra Lucia’yı ofisten çıkarmak zorunda kalır. Ardından ona kıyafet alırsın."},
+        {"label": "Don't help", "labelTr": "Katılma", "effect": "The robbery starts immediately and the bikers chase harder.", "effectTr": "Soygun hemen başlar, motorcular daha sert kovalar."}
+      ]
+    }
+  ],
+  "Welcome to Vice City": [
+    {
+      "q": "Do you take Dre'Quan's cash for the dancers?",
+      "qTr": "Dre’Quan’ın dansçılara atılacak parasını alır mısın?",
+      "options": [
+        {"label": "Accept", "labelTr": "Al", "effect": "Throw the cash at a dancer, then go back to Dre'Quan.", "effectTr": "Parayı bir dansçıya at, sonra Dre’Quan’a dön."},
+        {"label": "Refuse", "labelTr": "Reddet", "effect": "The club scene is shorter. Lucia takes the cash and Jason goes upstairs.", "effectTr": "Kulüp sahnesi kısalır. Parayı Lucia alır, Jason üst kata çıkar."}
+      ]
+    }
+  ],
+  "Dealer's Choice": [
+    {
+      "q": "Which hook does Jason like?",
+      "qTr": "Jason hangi nakaratı beğenir?",
+      "options": [
+        {"label": "Any answer", "labelTr": "Herhangi bir cevap", "effect": "Dre'Quan accepts it. Asking to see Boobie instead skips this talk.", "effectTr": "Dre’Quan kabul eder. Onun yerine Boobie’yi görmek istersen bu konuşma atlanır."}
+      ]
+    },
+    {
+      "q": "Cut product or pure?",
+      "qTr": "Katıksız mı, kesilmiş mi?",
+      "options": [
+        {"label": "Cut", "labelTr": "Kesilmiş", "effect": "The buyers notice and draw on you.", "effectTr": "Alıcılar fark eder ve silah çeker."},
+        {"label": "Pure", "labelTr": "Katıksız", "effect": "The deal stays calm.", "effectTr": "Anlaşma sakin biter."}
+      ]
+    },
+    {
+      "q": "The buyers noticed the cut product. What do you say?",
+      "qTr": "Alıcılar kesilmiş malı fark etti. Ne dersin?",
+      "options": [
+        {"label": "Half price", "labelTr": "Yarı fiyat", "effect": "They accept and the meeting ends without a fight.", "effectTr": "Kabul ederler, kavga çıkmaz."},
+        {"label": "Take it or leave it", "labelTr": "Al ya da bırak", "effect": "This is also the default if you wait. A shootout starts.", "effectTr": "Beklersen de bu seçilir. Silahlı çatışma başlar."}
+      ]
+    }
+  ],
+  "Dubious Provenance": [
+    {
+      "q": "Do you leave the statue with Halifax?",
+      "qTr": "Heykeli Halifax’ta bırakır mısın?",
+      "options": [
+        {"label": "Accept", "labelTr": "Kabul et", "effect": "You get the Crowex Octane “Bobby Ambrose”, and the later parts still play.", "effectTr": "Crowex Octane “Bobby Ambrose” saatini alırsın, sonraki kısımlar yine oynanır."},
+        {"label": "Decline", "labelTr": "Reddet", "effect": "The watch is only offered this once. The story still continues.", "effectTr": "Saat yalnız bu sefer teklif edilir. Hikâye yine sürer."}
+      ]
+    },
+    {
+      "q": "After you catch Halifax, what do you do?",
+      "qTr": "Halifax’ı yakalayınca ne yaparsın?",
+      "options": [
+        {"label": "Shoot him", "labelTr": "Vur", "effect": "Only Jason’s criminal profile changes.", "effectTr": "Yalnızca Jason’ın suç profili değişir."},
+        {"label": "Spare him", "labelTr": "Bırak", "effect": "Only Jason’s criminal profile changes.", "effectTr": "Yalnızca Jason’ın suç profili değişir."}
+      ]
+    }
+  ],
+  "Here, Kitty Kitty": [
+    {
+      "q": "How do you learn where Charles went?",
+      "qTr": "Charles’ın nereye gittiğini nasıl öğrenirsin?",
+      "options": [
+        {"label": "Bribe the neighbour", "labelTr": "Komşuya rüşvet ver", "effect": "You pay for the address.", "effectTr": "Adres için para verirsin."},
+        {"label": "Break in", "labelTr": "İçeri gir", "effect": "You search the place for clues instead of paying.", "effectTr": "Para vermezsin, ipucu için evi ararsın."}
+      ]
+    }
+  ],
+  "Top Billing": [
+    {
+      "q": "A man at Peewees asks for food or money.",
+      "qTr": "Peewees’te bir adam yemek ya da para ister.",
+      "options": [
+        {"label": "Fries", "labelTr": "Patates kızartması", "effect": "Only his lines change.", "effectTr": "Yalnızca konuşması değişir."},
+        {"label": "Cash", "labelTr": "Para", "effect": "Only his lines change.", "effectTr": "Yalnızca konuşması değişir."},
+        {"label": "Nothing", "labelTr": "Hiçbir şey", "effect": "Only his lines change.", "effectTr": "Yalnızca konuşması değişir."}
+      ]
+    }
+  ],
+  "Safe Word": [
+    {
+      "q": "Does Lucia stay in the scene?",
+      "qTr": "Lucia sahnede kalır mı?",
+      "options": [
+        {"label": "Participate", "labelTr": "Katıl", "effect": "Lucia is unhappy about it.", "effectTr": "Lucia buna bozulur."},
+        {"label": "Don't participate", "labelTr": "Katılma", "effect": "You skip the extra scene and Lucia stays calm.", "effectTr": "Ek sahneyi geçersin, Lucia sinirlenmez."}
+      ]
+    }
+  ],
+  "Pick Up Shayna": [
+    {
+      "q": "Shayna pulls a gun on Raph. What do you say?",
+      "qTr": "Shayna, Raph’a silah çeker. Ne dersin?",
+      "options": [
+        {"label": "Talk her down", "labelTr": "Yatıştırmaya çalış", "effect": "The argument continues and a gang shows up.", "effectTr": "Tartışma sürer, bir çete gelir."},
+        {"label": "Tell her to shoot", "labelTr": "Sıkmasını söyle", "effect": "You lose the chance to talk it out.", "effectTr": "Konuşarak çözme şansı kalmaz."}
+      ]
+    }
+  ],
+  "The Cartel Heist": [
+    {
+      "q": "Did you bag all 10 stacks before the alarm?",
+      "qTr": "Alarmdan önce 10 desteyi de aldın mı?",
+      "options": [
+        {"label": "Yes", "labelTr": "Evet", "effect": "The first payment is $150,000. Felipe arrives and you skip the police fight.", "effectTr": "İlk ödeme 150.000 $. Felipe gelir, polis çatışması olmaz."},
+        {"label": "No", "labelTr": "Hayır", "effect": "The first payment is $100,000. Felipe does not show and the escape is a long fight.", "effectTr": "İlk ödeme 100.000 $. Felipe gelmez, kaçış uzun bir çatışmaya döner."}
+      ]
+    }
+  ],
+  "Pool Day": [
+    {
+      "q": "Eddie Acosta invites you to a party.",
+      "qTr": "Eddie Acosta partiye çağırır.",
+      "options": [
+        {"label": "Accept", "labelTr": "Kabul et", "effect": "The invite stands either way. Attend Eddie Acosta's Party is added to the map.", "effectTr": "İki türlü de davetlisin. Attend Eddie Acosta's Party haritaya eklenir."},
+        {"label": "Decline", "labelTr": "Reddet", "effect": "He still invites you. The same optional mission appears.", "effectTr": "Yine de davet eder. Aynı isteğe bağlı görev açılır."}
+      ]
+    }
+  ],
+  "Attend Eddie Acosta's Party": [
+    {
+      "q": "Eddie wants $50,000 on the roof.",
+      "qTr": "Eddie çatıda 50.000 $ ister.",
+      "options": [
+        {"label": "Pay", "labelTr": "Öde", "effect": "You lose $50,000 and he sends a worthless NFT to your phone.", "effectTr": "50.000 $ gider, telefonuna değersiz bir NFT yollar."},
+        {"label": "Refuse", "labelTr": "Reddet", "effect": "You pay nothing. Jump the bike across the solar panels to the next roof.", "effectTr": "Para vermezsin. Bisikletle güneş panellerinden yan çatıya atlarsın."}
+      ]
+    }
+  ],
+  "Bad Driver!": [
+    {
+      "q": "What do you do with Felipe?",
+      "qTr": "Felipe’ye ne yaparsın?",
+      "options": [
+        {"label": "Kill Felipe", "labelTr": "Felipe’yi öldür", "effect": "Andrea pays $20,000.", "effectTr": "Andrea 20.000 $ verir."},
+        {"label": "Spare Felipe", "labelTr": "Felipe’yi bırak", "effect": "He calls later and Collect Felipe's Gift opens, with the car he left you.", "effectTr": "Sonra arar. Collect Felipe's Gift açılır; bıraktığı arabayı alırsın."}
+      ]
+    }
+  ],
+  "Making Gainz": [
+    {
+      "q": "Nate offers steroids.",
+      "qTr": "Nate steroid teklif eder.",
+      "options": [
+        {"label": "Decline", "labelTr": "Reddet", "effect": "Lucia’s body stays the same.", "effectTr": "Lucia’nın vücudu aynı kalır."},
+        {"label": "Accept", "labelTr": "Kabul et", "effect": "Lucia’s physique changes for the rest of the game.", "effectTr": "Lucia’nın fiziği oyunun sonuna kadar değişir."}
+      ]
+    },
+    {
+      "q": "Does Lucia shave Nate’s back?",
+      "qTr": "Lucia, Nate’in sırtını tıraş eder mi?",
+      "options": [
+        {"label": "Accept", "labelTr": "Et", "effect": "The scene plays out and nothing else changes.", "effectTr": "Sahne oynanır, başka bir şey değişmez."},
+        {"label": "Decline", "labelTr": "Etme", "effect": "Lucia goes on to bicep curls instead.", "effectTr": "Lucia onun yerine pazı çalışmasına geçer."}
+      ]
+    }
+  ],
+  "Adventures in Babysitting": [
+    {
+      "q": "Andrés offers drugs.",
+      "qTr": "Andrés uyuşturucu teklif eder.",
+      "options": [
+        {"label": "Accept", "labelTr": "Al", "effect": "Nothing lasting changes.", "effectTr": "Kalıcı bir fark olmaz."},
+        {"label": "Decline", "labelTr": "Alma", "effect": "Andrés spikes the drink later anyway.", "effectTr": "Andrés içkine sonra yine bir şey katar."}
+      ]
+    }
+  ],
+  "VC Baby": [
+    {
+      "q": "Do you take Mattia to the hospital?",
+      "qTr": "Mattia’yı hastaneye götürür müsün?",
+      "options": [
+        {"label": "Help him", "labelTr": "Yardım et", "effect": "He arrives in time for his son’s birth, and he and Jason can make peace.", "effectTr": "Oğlunun doğumuna yetişir. Jason ile barışabilirler."},
+        {"label": "Refuse", "labelTr": "Reddet", "effect": "There is no payoff, and the reconciliation scene does not play.", "effectTr": "Ödül yok, barışma sahnesi de oynamaz."}
+      ]
+    }
+  ],
+  "Protective Custody": [
+    {
+      "q": "Méndez is on the ground. What do you do?",
+      "qTr": "Méndez yerde. Ne yaparsın?",
+      "options": [
+        {"label": "Shoot", "labelTr": "Vur", "effect": "The story continues into The End of the Road and the bridge endings. A bad relationship can end at the tower instead.", "effectTr": "Hikâye The End of the Road ve köprü sonlarına gider. İlişki bozuksa kulede bitebilir."},
+        {"label": "Take deal", "labelTr": "Anlaşmayı kabul et", "effect": "Wait about a minute for this prompt. It leads to the Méndez's Deal ending and skips the bridge.", "effectTr": "Bu seçenek yaklaşık bir dakika sonra çıkar. Méndez's Deal sonuna gider, köprüyü atlar."}
+      ]
+    }
+  ],
+  "The End of the Road": [
+    {
+      "q": "On the bridge, what do you tell Lucia?",
+      "qTr": "Köprüde Lucia’ya ne dersin?",
+      "options": [
+        {"label": "Swim for it", "labelTr": "Yüzerek kaç", "effect": "A violent profile and a missed exit prompt ends in Failed Escape. Hot Together with a clean profile ends in Jason Takes the Fall, or Two Years Later if $2,000,000 is saved.", "effectTr": "Şiddetli profil ve kaçışı kaçırmak Failed Escape olur. Hot Together ve temiz profil Jason Takes the Fall; 2.000.000 $ birikmişse Two Years Later olur."},
+        {"label": "No surrender", "labelTr": "Teslim olma", "effect": "The story ends on the No Surrender ending.", "effectTr": "Hikâye No Surrender sonunda biter."}
+      ]
+    }
+  ]
+}

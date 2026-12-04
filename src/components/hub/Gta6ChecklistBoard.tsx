@@ -14,6 +14,7 @@ import { useI18n } from '@/i18n/provider'
 import { checklistDetail } from '@/i18n/checklistText'
 import { missionStepTr } from '@/i18n/missionStepTr'
 import missionFacts from '@/config/games/gta6/missionFacts.json'
+import missionTalks from '@/config/games/gta6/missionTalks.json'
 import { storyProgress } from '@/lib/storyProgress'
 import { isChecklistComplete, weightedCompletion } from '@/lib/checklist'
 import type { ChecklistItem } from '@/store/slice'
@@ -39,6 +40,7 @@ type ProgressTab = (typeof tabs)[number]
 
 function MissionBrief({ title, tr, summary }: { title: string; tr: boolean; summary: string }) {
   const fact = missionFacts[title as keyof typeof missionFacts]
+  const talks = missionTalks[title as keyof typeof missionTalks]
   if (!fact) return <p className="pt-1">{summary}</p>
   const people = [
     fact.giver.length ? `${tr ? 'Veren' : 'Giver'}: ${fact.giver.join(', ')}` : '',
@@ -51,6 +53,15 @@ function MissionBrief({ title, tr, summary }: { title: string; tr: boolean; summ
     <ol className="list-decimal space-y-1 pl-4">
       {fact.steps.map((step) => <li key={step}>{tr ? missionStepTr(step) : step}</li>)}
     </ol>
+    {talks?.length ? <div className="space-y-2">
+      <p className="text-slate-300">{tr ? 'Konuşmalar' : 'Conversations'}</p>
+      {talks.map((talk) => <div key={talk.q}>
+        <p>{tr ? talk.qTr : talk.q}</p>
+        <ul className="list-disc space-y-1 pl-4">
+          {talk.options.map((option) => <li key={option.label}><span className="text-slate-200">{tr ? option.labelTr : option.label}.</span> {tr ? option.effectTr : option.effect}</li>)}
+        </ul>
+      </div>)}
+    </div> : null}
   </div>
 }
 

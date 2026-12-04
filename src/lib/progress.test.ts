@@ -244,6 +244,21 @@ test('every GTA VI story mission keeps a sourced objective list', async () => {
   assert.match(missionStepTr('Follow the Plane and Collect the Packages'), /takip/)
 })
 
+test('story missions with a spoken choice list that choice in both languages', async () => {
+  const facts = (await import('../config/games/gta6/missionFacts.json')).default as Record<string, unknown>
+  const talks = (await import('../config/games/gta6/missionTalks.json')).default as Record<string, Array<{ q: string; qTr: string; options: Array<{ label: string; labelTr: string; effect: string; effectTr: string }> }>>
+  assert.ok(talks['Hey Arnold!'] && talks['The End of the Road'] && talks["Dealer's Choice"].length >= 3)
+  for (const [title, rows] of Object.entries(talks)) {
+    assert.ok(facts[title], title)
+    assert.ok(rows.length, title)
+    for (const row of rows) {
+      assert.ok(row.q.trim() && row.qTr.trim(), title)
+      assert.ok(row.options.length, title)
+      for (const option of row.options) assert.ok(option.label.trim() && option.labelTr.trim() && option.effect.trim() && option.effectTr.trim(), `${title} ${option.label}`)
+    }
+  }
+})
+
 test('GTA VI trophies and characters keep the published counts', () => {
   assert.equal(gta6Achievements.length, 55)
   assert.equal(gta6Achievements.reduce((sum, item) => sum + item.score, 0), 1000)
