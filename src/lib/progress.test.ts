@@ -229,6 +229,21 @@ test('the catalog revision is a date, not a claim of live data', () => {
   assert.ok(!Number.isNaN(Date.parse(`${CATALOG_REVISION}T00:00:00Z`)))
 })
 
+test('every GTA VI story mission keeps a sourced objective list', async () => {
+  const { missionStepTr } = await import('../i18n/missionStepTr')
+  const { GTA6_CHAPTERS } = await import('./gta6Chapters')
+  const facts = (await import('../config/games/gta6/missionFacts.json')).default as Record<string, { steps: string[]; sourceUrl: string }>
+  const titles = GTA6_CHAPTERS.flatMap((chapter) => [...chapter.missions, ...chapter.optionalMissions])
+  assert.equal(titles.length, 135)
+  for (const title of titles) {
+    const fact = facts[title]
+    assert.ok(fact?.steps.length, title)
+    assert.equal(new URL(fact.sourceUrl).protocol, 'https:')
+    for (const step of fact.steps) assert.ok(missionStepTr(step).trim(), step)
+  }
+  assert.match(missionStepTr('Follow the Plane and Collect the Packages'), /takip/)
+})
+
 test('GTA VI trophies and characters keep the published counts', () => {
   assert.equal(gta6Achievements.length, 55)
   assert.equal(gta6Achievements.reduce((sum, item) => sum + item.score, 0), 1000)
