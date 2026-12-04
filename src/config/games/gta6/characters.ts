@@ -69,7 +69,7 @@ export const gta6Characters: CharacterProfile[] = [
   { name: 'Jose Bermudez', group: 'stranger', en: 'Old man who drinks by the Friends of Freedom memorial in downtown Vice City.', tr: 'Downtown Vice City’deki Friends of Freedom anıtının yanında içen yaşlı adam.' },
   { name: 'Papa Audacity', group: 'stranger', actor: 'Brian Furey', en: 'Stuntman and the public face of the AudaCity brand.', tr: 'AudaCity markasının yüzü olan dublör.' },
   { name: 'Scarlet Sun', group: 'stranger', en: 'Runs an aura-reading stand beside a main road.', tr: 'Ana yol kenarında aura okuma standı işletir.' },
-  { name: 'Yvonne', group: 'stranger', actor: 'Kit Flanagan', en: 'Leader of the animal-rights group Dodos Rising.', tr: 'Hayvan hakları grubu Dodos Rising’in lideri.' },
+  { name: 'Yvonne', group: 'stranger', actor: 'Kit Flanagan', en: 'Leader of the animal-rights group Dodos Rising.', tr: 'Hayvan hakları grubu Dodos Rising’in lideri.', sideQuest: 'Dodos Rising' },
   { name: 'Noah', group: 'minor', actor: 'Zane Pais', en: 'Dodos Rising protester, usually with a megaphone.', tr: 'Genelde megafonlu Dodos Rising protestocusu.' },
   { name: 'Rosebud', group: 'minor', actor: 'Alexandra Zellerbach', en: 'Dodos Rising member focused on marine animals.', tr: 'Deniz hayvanlarına odaklanan Dodos Rising üyesi.' },
   { name: 'Tyler', group: 'minor', actor: 'Niguel Quinn', en: 'Dodos Rising member campaigning against fracking, alongside Steve.', tr: 'Steve ile birlikte kaya gazı karşıtı kampanya yürüten Dodos Rising üyesi.' },

@@ -6,10 +6,17 @@ import { gta6 } from '@/config/games/gta6/config'
 import { characterGroups, gta6Characters, type CharacterGroup } from '@/config/games/gta6/characters'
 import portraits from '@/config/games/gta6/characterPortraits.json'
 import story from '@/config/games/gta6/storyMissions.json'
+import missionNarration from '@/config/games/gta6/missionNarration.json'
 import { Gta6CatalogPhoto } from './Gta6CatalogPhoto'
 import { useI18n } from '@/i18n/provider'
 
 const portraitOf = portraits as Record<string, string>
+const sideNarrationKey: Record<string, keyof typeof missionNarration> = {
+  'Kitty Litter': 'Take Out Kitty Litter',
+  'Skunk Ape': 'Skunk Apeology 101',
+  'Dodos Rising': 'Dodos Rising',
+  'The Final Flush': 'The Final Flush',
+}
 const missions = new Map(story.chapters.flatMap(chapter => chapter.missions.map(mission => [mission.id, mission.title] as const)))
 const order: CharacterGroup[] = ['lead', 'major', 'support', 'stranger', 'minor']
 
@@ -57,6 +64,9 @@ export function Gta6CharacterBoard() {
                   })}
                   {person.sideQuest ? <li>{person.sideQuest}</li> : null}
                 </ul>
+                {tr && person.sideQuest && sideNarrationKey[person.sideQuest] ? <div className="mt-3 space-y-2 text-sm leading-6 text-slate-400">
+                  {missionNarration[sideNarrationKey[person.sideQuest]].map((scene) => <p key={scene.scene}><span className="text-slate-300">{scene.scene}. </span>{scene.text}</p>)}
+                </div> : null}
                 {pin ? <Link className="mt-3 inline-block text-sm text-sky-300" href={'/gta6/map?pin=' + encodeURIComponent(pin.id)}>{tr ? 'İlgili konumu aç' : 'Open related location'} ↗</Link> : null}
               </div>
             </li>

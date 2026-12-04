@@ -14,6 +14,7 @@ import { useI18n } from '@/i18n/provider'
 import { checklistDetail } from '@/i18n/checklistText'
 import { missionStepTr } from '@/i18n/missionStepTr'
 import missionFacts from '@/config/games/gta6/missionFacts.json'
+import missionNarration from '@/config/games/gta6/missionNarration.json'
 import missionTalks from '@/config/games/gta6/missionTalks.json'
 import { storyProgress } from '@/lib/storyProgress'
 import { isChecklistComplete, weightedCompletion } from '@/lib/checklist'
@@ -41,7 +42,15 @@ type ProgressTab = (typeof tabs)[number]
 function MissionBrief({ title, tr, summary }: { title: string; tr: boolean; summary: string }) {
   const fact = missionFacts[title as keyof typeof missionFacts]
   const talks = missionTalks[title as keyof typeof missionTalks]
-  if (!fact) return <p className="pt-1">{summary}</p>
+  const narration = missionNarration[title as keyof typeof missionNarration]
+  const narrationBlock = tr && narration?.length ? <div className="space-y-2">
+    <p className="text-slate-300">Anlatım</p>
+    {narration.map((scene) => <div key={scene.scene}>
+      <p className="text-slate-300">{scene.scene}</p>
+      <p>{scene.text}</p>
+    </div>)}
+  </div> : null
+  if (!fact) return <div className="space-y-2 pt-1"><p>{summary}</p>{narrationBlock}</div>
   const people = [
     fact.giver.length ? `${tr ? 'Veren' : 'Giver'}: ${fact.giver.join(', ')}` : '',
     fact.playable.length ? `${tr ? 'Oynanan' : 'Playable'}: ${fact.playable.join(', ')}` : '',
@@ -53,6 +62,7 @@ function MissionBrief({ title, tr, summary }: { title: string; tr: boolean; summ
     <ol className="list-decimal space-y-1 pl-4">
       {fact.steps.map((step) => <li key={step}>{tr ? missionStepTr(step) : step}</li>)}
     </ol>
+    {narrationBlock}
     {talks?.length ? <div className="space-y-2">
       <p className="text-slate-300">{tr ? 'Konuşmalar' : 'Conversations'}</p>
       {talks.map((talk) => <div key={talk.q}>
@@ -115,7 +125,7 @@ function Checklist({ mission, initialTab }: { mission: string; initialTab: Progr
           <input type="checkbox" className="mt-1 size-5 shrink-0 accent-emerald-400" aria-label={`${label(item)} · ${tr ? 'tamamlandı' : 'completed'}`} checked={done} disabled={Boolean(item.collect)} onChange={() => useCompanionStore.getState().toggleChecklist('gta6', item.id, item.markerId)} />
           <div className="min-w-0 flex-1">
             <div className="flex flex-wrap items-center gap-2"><h3 className={`text-sm font-semibold ${done ? 'text-slate-500' : 'text-slate-100'}`}>{index != null ? <span className="mr-2 font-mono text-xs text-slate-500">{String(index + 1).padStart(2, '0')}</span> : null}{label(item)}</h3>{item.storyOptional ? <span className="rounded bg-white/5 px-2 py-0.5 text-[10px] text-slate-400">{tr ? 'İSTEĞE BAĞLI' : 'OPTIONAL'}</span> : null}{item.missable ? <span className="rounded bg-amber-400/10 px-2 py-0.5 text-[10px] text-amber-300">{tr ? 'KAÇIRILABİLİR' : 'MISSABLE'}</span> : null}{next ? <span className="rounded bg-emerald-400/10 px-2 py-0.5 text-[10px] text-emerald-300">{tr ? 'SIRADAKİ' : 'NEXT'}</span> : null}</div>
-            {item.pointOfNoReturn ? <p className="mt-2 text-xs text-amber-300">{tr ? 'Bölümde ilerlemeden önce bekleyen yan işleri kontrol et.' : 'Check pending side activities before advancing.'}</p> : null}{tab === 'story' ? <details className="mt-1 text-xs leading-5 text-slate-400"><summary className="cursor-pointer">{tr ? 'Görev ayrıntısı' : 'Mission details'}</summary><MissionBrief title={item.title} tr={tr} summary={detail(item)} /></details> : <p className="mt-1 text-xs leading-5 text-slate-400">{detail(item)}</p>}
+            {item.pointOfNoReturn ? <p className="mt-2 text-xs text-amber-300">{tr ? 'Bölümde ilerlemeden önce bekleyen yan işleri kontrol et.' : 'Check pending side activities before advancing.'}</p> : null}{tab === 'story' || missionNarration[item.title as keyof typeof missionNarration] ? <details className="mt-1 text-xs leading-5 text-slate-400"><summary className="cursor-pointer">{tr ? 'Görev ayrıntısı' : 'Mission details'}</summary><MissionBrief title={item.title} tr={tr} summary={detail(item)} /></details> : <p className="mt-1 text-xs leading-5 text-slate-400">{detail(item)}</p>}
             {tab === 'completion' && item.share ? <p className="mt-1 text-xs text-emerald-300">{item.share}%</p> : null}
             {tab === 'completion' && mapCoverage[item.id] ? (() => {
               const coverage = mapCoverage[item.id]

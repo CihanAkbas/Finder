@@ -244,6 +244,31 @@ test('every GTA VI story mission keeps a sourced objective list', async () => {
   assert.match(missionStepTr('Follow the Plane and Collect the Packages'), /takip/)
 })
 
+test('story missions with recorded dialogue keep a Turkish scene narration', async () => {
+  const narration = (await import('../config/games/gta6/missionNarration.json')).default as Record<string, Array<{ scene: string; text: string }>>
+  const facts = (await import('../config/games/gta6/missionFacts.json')).default as Record<string, unknown>
+  const shown = new Set<string>([
+    ...Object.keys(facts),
+    ...gta6Checklist.map((item) => item.title),
+    ...gta6Characters.flatMap((person) => person.sideQuest ? [person.sideQuest] : []),
+  ])
+  assert.ok(Object.keys(narration).length >= 80)
+  for (const [title, scenes] of Object.entries(narration)) {
+    assert.ok(shown.has(title), title)
+    assert.ok(scenes.length, title)
+    const names = new Set<string>()
+    for (const scene of scenes) {
+      assert.ok(scene.scene.trim() && scene.text.trim(), title)
+      assert.ok(!names.has(scene.scene), `${title} ${scene.scene}`)
+      names.add(scene.scene)
+    }
+  }
+  const fishing = narration['Gone Fishing'].map((scene) => scene.text).join(' ')
+  assert.match(fishing, /Donnie/)
+  assert.match(fishing, /Lucia/)
+  assert.match(narration['The Cartel Heist'].map((scene) => scene.text).join(' '), /Nicole/)
+})
+
 test('story missions with a spoken choice list that choice in both languages', async () => {
   const facts = (await import('../config/games/gta6/missionFacts.json')).default as Record<string, unknown>
   const talks = (await import('../config/games/gta6/missionTalks.json')).default as Record<string, Array<{ q: string; qTr: string; options: Array<{ label: string; labelTr: string; effect: string; effectTr: string }> }>>

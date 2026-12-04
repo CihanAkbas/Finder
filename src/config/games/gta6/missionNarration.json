@@ -1,0 +1,928 @@
+{
+  "Prologue": [
+    {
+      "scene": "Kahve",
+      "text": "Lucia’nın arkadaşı kahveyi över, başka yere gitmek istemez. İki kahve ve menü ister. Garson bir buzlu su daha getirir. Sonra patronunun hesabı kapatmalarını söylediğini, masayı tutmalarının sorun olmadığını ama ödemeleri gerektiğini söyler. Lucia “Anlıyorum, sorun değil” der."
+    },
+    {
+      "scene": "Görüşme",
+      "text": "Danışman Stefanie, Lucia’ya adıyla hitap edip edemeyeceğini sorar. Lucia “Lucia olur” der. Stefanie neden burada olduğunu sorar. Lucia “Kötü şans” der. Stefanie formun erken çıkış için değil, denetimli salıverme denemesi için olduğunu anlatır. Lucia “Sadece para için” der. Flashback’te kahve dükkânında “Bu bir soygun. Eller yukarı” diye bağırılır."
+    },
+    {
+      "scene": "Kaçış",
+      "text": "Lucia kaçtığını anlatır. Vice City’de her yer sudur, o an iyi fikir gibi gelmiştir, oradan uzaklaşması gerektiğini bilmiştir. Kayda göre kurtulmuş ama geri dönmüştür; her yer polistir. Soygun arkadaşı haberlere çıkacaklarını sanır, sonra “Polisi buraya çağırın” der."
+    },
+    {
+      "scene": "Dışarı",
+      "text": "Lucia kahve dükkânına dönmek için yalvarır, bir şey bırakmıştır. Stefanie bunu ikisi için bir uyarı sayar. İyi hal, bir daha aptallık yok. Oğlunun velayeti ayrı bir iştir; bunlar doğru yönde adımlardır."
+    }
+  ],
+  "Gone Fishing": [
+    {
+      "scene": "Köprü altı",
+      "text": "Jason ve Cal, Donnie’nin uçağını beklerken teknedeler. Cal bira ister, vazgeçer, sonra yine ister. Yatların limanda seyir defteri bıraktığını anlatır: politikacılar, oyuncular, milyarderler, Dad Mom’daki şişman komedyen, herkes bu işin içindeymiş. Biraz ünlenince sokakta adını bağırırlar, yat daveti gelir ve hemen onların “ucube kulübüne” girersin. Daveti IAA, FIB, CC ve Globopol’ün verdiğini söyler. Andrew Node’un atık tesisinde dışkısından DNA çaldığına inandığını ekler ama hayatını buna bırakmayacağını söyler: soğuk bira, gece, balık. “Takım elbiseliler seni susturana kadar yaşa.” VPN kullandığı için kimsenin onu tanımadığını iddia eder. Yol tabelalarının güvenlik değil kontrol olduğunu anlatırken Jason radarda uçağı görür: “Susar mısın? Radarda ne var?” Cal “O.” der. Radyoyu açarlar. Jason: “Donnie, orada mısın?” Donnie: “Manatee One, ben Flamingo Six, sıcak iniyorum!” Burnunu çeker, gömleğine bir şey döker. “En sevdiğim tişört.” Jason iyi olup olmadığını sorar. Donnie “Birazdan oradayız. Yakından takip edin.”"
+    },
+    {
+      "scene": "Bataklık kampı",
+      "text": "Kampa yaklaşınca Jason “Silah hâlâ arkada mı?” diye sorar. Cal küfreder. Jason “Donnie’yi ben alacağım. Tekneden çıkma.” Cal “Tekneden asla çıkmam.” Jason “Aynen öyle. Kusura bakma, Cal.” Cal “Onu alır almaz haber ver. Ve acele et.”"
+    },
+    {
+      "scene": "Dönüş uçuşu",
+      "text": "Uçak çok isabet almıştır. Jason bunu söyler. Donnie “Yok, sağlamız. Brian’a dön, bizi götürür.” Cal’a mesaj atmasını ister: yoldan çekilsin, ağzını kapasın. Sonra “Becerini göster. Bu yavru kuş ayaklarını ıslatsın.” İnişi sen yaparsın."
+    },
+    {
+      "scene": "Brian’ın marinası",
+      "text": "Donnie gömleğini düzeltir ve Jason’a “Beni takip et, konuşma. Kimin için çalıştığını unutma.” der. Jason “Beni Brian ödüyor.” Donnie “Ben söyleyince öder. Ellerimiz boş dönüyoruz, kimse sana para vermez.” Brian uçağa ne olduğunu sorar. Donnie Kingfishers’ı suçlar: normal bir teslimattı, sayıma kızdılar, kendisi zor kurtuldu, uçak sadece çizildi, sayım doğruydu, parayı yine aldılar. Jason’ın Cal ile köprü altında balık tuttuğunu, iş bozulunca telsiz çektiğini söyler. “Operasyonda bir askerimiz var. Tam bu işler için getirdim, Brian.” Brian bağırır: “Donnie, kapa çeneni.” Hikâyenin kendisi için iyi bitmesi gerektiğini söyler. Gün batımında Mudslide içemeyecekse bu iş sakin değildir. Donnie “Happy hour’ı ben bozmadım, Kingfishers bozdu. Hallederim.” Brian Jason’a döner. Jason: “Vardığımızda ortalık çoktan karışıktı. Ben sadece onu çıkardım.” Brian: “Donnie’ye sahip çıkmana sevindim. Ama o sonsuza kadar burada olmayacak. Ben olacağım. Bu gece düşün, yarın konuşuruz.” Lori’nin sangria için çağırdığını, hep Jason’ı sorduğunu ekler. Jason kısa cevap verir. Sonra Cal sorar: “Brian kızgın mı? O tuğlaları ayırmamalıydık.” Jason “Donnie bir şey söyleme dedi.” Cal “Bizi neye bulaştırdı? Umarım onların sorunudur. O nehir tipleri korkunç.” Kendisinin hedef olacağını, Jason’ın sıska olduğu için paçayı kurtaracağını söyler."
+    },
+    {
+      "scene": "Cal’ı eve bırakırken",
+      "text": "Cal “Ben bu işlere göre değilim.” Jason “Biliyorum. Kendine dikkat et.” Cal “Buralarda tanıdıklarımın içinde tek düzgün olan sensin.” Jason teşekkür eder. Cal “Yarın, dostum.”"
+    },
+    {
+      "scene": "Lucia arar",
+      "text": "Eve gidince Lucia hapishaneden arar. Jason yarın arayacağını sanır, belaya mı bulaştın der. Lucia “İnanmayacaksın. Bırakabilirler. Aşırı kalabalık, yeni bir program. Çıkıyorum.” Jason şaşırır. Lucia “Şaka değil. İnanabiliyor musun?” Jason “Hâlâ sindiriyorum.” Lucia evrakın sürdüğünü ama kadının bunun kesin olduğunu söylediğini anlatır. Yanındaki mahkûm telefon süresini ister ve küfreder. Lucia “Bugün o beni bozamaz.” Jason’da kalacak yer duruyor mu diye sorar. Jason “Var. Ne zaman?” Lucia “Söylemiyorlar ama yakında gibi.” Jason “Yakında… Vay.” Lucia “Pişman mı oluyorsun? Oluyorsan gidecek başka yerim var.” Jason “Hayır. Seni burada istiyorum. Süreyi anlamaya çalışıyorum. Seni bir kez kaybettim. Kendi haline kalınca neye bulaştığını ikimiz de biliyoruz.” Sonra şaka yaptığını, haberin güzel olduğunu söyler. “Küçük adam hakkında bir şey dediler mi?” Lucia “O ayrı mesele. Görüşünde anlatırım.” Lucia “Keys’i sever miyim?” Jason “Sevilmeyecek ne var? Hayat burada çoğu zaman kolay. Eğleneceğiz, Lu. Dışarıda görüşürüz.”"
+    },
+    {
+      "scene": "Çatıda Brian",
+      "text": "Jason çatıda sızıntı tamir ederken Brian seslenir. “Çok iyi tamir etme, yoksa kira almaya başlarım.” Jason “Evi kolluyorum, sen istedin.” Brian “Vaktin bol. Kira ödeyen kiracılarım var, senin ilgine ihtiyaçları var.” Jason “Nereye gideyim, söyle.” Brian sanat pazarının arkasındaki butiği verir: laboratuvar işletiyorlar, ödeme gecikmiş. Cal dün bir tahsilata gidecekti, gitmedi. Bugün geçitte balık tutuyor; ne olduğuna bak. Jason “Konuşmak istediğini söylemiştin. Onun için mi geldin?” Brian “Çeklerimi getir. Donnie gibi bir dert için daha erken.” Ayrılırken alayla “Seni seviyorum, Jason.”"
+    }
+  ],
+  "Gear Up": [
+    {
+      "scene": "Dükkân",
+      "text": "Andrew, Hawk & Little’ı, Mediator’ı ve pompalı Moreland 850’yi över; çoğu silah ORCAS’ın kullandığı cinstendir. Jason’ın haline bakar. “Sana ne oldu? Onu buraya sokma, delirdin mi?” Eski asker olduğunu, Marauder’ların kolay ölmediğini söyler. İndirimi tutacağını, Jason’ın arkasına bakmasını ister."
+    }
+  ],
+  "Lab Fees": [
+    {
+      "scene": "Butik",
+      "text": "Kapının arkasının temizlik malzemesi olduğu söylenir. Jason “Temizlik için bu kilit mi? Şifre ne?” der. Tezgâhtar 0420’yi söyler: asit onun, kira borcunu karşılar. Jason “İkinci kısım: defol. Hemen.” Brian’ın kirasını vermezlerse herkesi ters çevirip dükkânı altüst edeceğini söyler. “Bu asit yeter. Kaybol.”"
+    }
+  ],
+  "Just a Scratch": [
+    {
+      "scene": "Joey",
+      "text": "Joey motorun pes edip etmediğini sorar. “Hâlâ gidiyor.” Boyayı da ekleyeceğini söyler. “Big block selam söylüyor, Joey.” Joey “Selamımı ilet” der."
+    }
+  ],
+  "Hey Arnold!": [
+    {
+      "scene": "Radar",
+      "text": "Brian telefonda Arnold’u bulur. “Beni mi görmezden geliyorsun? Bir sistem var, neredeyse bozdun.” Arnold “Seksen topunu kimse oynatmaz, dinozor” diye bağırır, Brian hakkında laf yayacağını söyler. Brian “Yeter. Senin dediğin gibi yapalım.”"
+    },
+    {
+      "scene": "Arnold",
+      "text": "Brian “Git, çenesini kapa” der. Jason “Kapa çenesini derken sustur mu?” Brian “Ne gerekiyorsa onu yap.” Kapıda çocuk kilidi vardır; bir dahaki sefere."
+    },
+    {
+      "scene": "Sonrası",
+      "text": "Lori sangria teklif eder, rahatlama vaktidir. Brian “Önce onunla iki saniye konuşayım.” Ne kadar zengin olacaklarından bahseder, bir ele ihtiyacı vardır. Kenton Jason’ı dükkâna çağırır. “Temiz.”"
+    }
+  ],
+  "Island Dreams": [
+    {
+      "scene": "Tekne",
+      "text": "Kenton Jason’ı Juliana kasırgasından sonraki ilk turda karşılar. Kasırga hem kıyıyı hem dibi dağıtmıştır; batıkları ezbere bilsen de iş değişmiştir. Bekâr partisi soğutucuyu ve bir bira daha ister."
+    },
+    {
+      "scene": "Enkaz",
+      "text": "Biri enkazın içinden yüzerek çıkar, arkadaşını kaybetmiştir. “Köpekbalığı yedi.” Herkesi çıkarmalarını isterler. Karada “Kara, seni anlıyorum” diye rahatlarlar. Kenton eşyaları şimdilik kasaya koyacağını, söylediğini unutmamalarını söyler."
+    }
+  ],
+  "Feng Shui": [
+    {
+      "scene": "Ev",
+      "text": "Cal evi bitirmediklerini söyler. Lucia oyun seviyor mu, yoksa fazla oynarlarsa yine kapıyı çarpıp gider mi diye sorar. Ekranda Lucia Caminos, Hamlet Correctional yazar. Cal daha az “yüksek sanat” bir oyun ister. Street Trash’i seçer. “Bu oyun sert.”"
+    }
+  ],
+  "Buck Me": [
+    {
+      "scene": "Banka",
+      "text": "Jason kimlik uzatır. Lucia’nın da hesap açması gerekir; hapisten yeni çıkmıştır, salıverme programı. Hesapların üstüne kredi de bakacaklardır. Dokuz ay çabuk geçer. Seyahat açılır açılmaz Liberty State’e gideceklerdir."
+    }
+  ],
+  "Down to Earth": [
+    {
+      "scene": "Marina",
+      "text": "Brian tekneyi temizleyince bira hak ettiğini söyler. Jason istemez. Lucia gelir. Brian, Jason’ın akşama dönecek küçük bir işe gideceğini söyler. Uçakta konuşacaksa Brian konuşacak, Jason hiçbir şey yapmayacak. “Hiçbir şey yapmayı seviyorsun, değil mi?”"
+    },
+    {
+      "scene": "İniş",
+      "text": "İniş serttir. Karşı taraf İspanyolca parayı sorar, “para yok” cevabına küfreder, silahları indirmelerini ve diğerini vurmalarını bağırır. Jason “Gitmemiz lazım.” Parayı saklayıp eve girerler. Biri kulübeye çıkabilir. Jason paketi kulübeye koyup döneceğini söyler."
+    },
+    {
+      "scene": "Tomás",
+      "text": "Bir memur Tomás Caminos’u, bir yaşında, velayet umudunu okur. Bunun Çocuk ve Aile İşleri’ne bağlı olduğunu sanmayın der; iyi söz de kötü söz de söyleyebilir. Lucia Jason’ı yatağa götürür."
+    }
+  ],
+  "Day Release": [
+    {
+      "scene": "İskele",
+      "text": "Lucia suya göre giyinmemiştir ama iyi görünür. Kat otoyol kenarında bardak yediğini anlatır. Mattia “İyi vakit, yeni insanlar. Bence iyi arkadaş oluruz, Jason” der."
+    },
+    {
+      "scene": "Yat",
+      "text": "Yatta İtalyanca “Amore” diye karşılanırlar. Tekne Mattia’nın istediği zaman onundur. Jet ski’de Lucia’yı ölümcül bulurlar. “Polis seni nasıl yakaladı?” Lucia “Bir daha yakalayamazlar.” Şampanya atışlık değil, yudumluk. Mattia Lucia’yı dolabı göstermek için içeri çağırır."
+    },
+    {
+      "scene": "Gece",
+      "text": "Araba kovalamacasında gaz ve kızı atlatın diye bağırılır. Otelde çok kapı vardır, güvenlik kapıyı açın der, kaçarlar. Yolda cam iner, “favori kızım, ne getirdin?” Son gelen kulüpte içkileri öder. Sabah Mattia, iş istediğini hatırlar. “İş var tabii.” Brian’ın barında kahve yok, mudslide var."
+    }
+  ],
+  "Clear Skies": [
+    {
+      "scene": "Kalkış",
+      "text": "Brian bushwacker içer: kahve, krema, rom. Bean Machine’in çıkardığı her şeyden iyidir, der. Jason pek katılmaz. “Çıkmamız lazım. Uçağı çalıştır, Jason.”"
+    },
+    {
+      "scene": "Havada",
+      "text": "Jason “Donnie, bunu çevir, ben onları tutarım.” Donnie “Tamam asker çocuk. Ama ölmek için beklemem.” Dönüşte Jason yine Donnie’nin canını kurtardığını söyler. Donnie kapıyı çarpma der. Jason bir şey diyecek olur, sonra “Hiç” der."
+    }
+  ],
+  "Swamped": [
+    {
+      "scene": "Yola çıkış",
+      "text": "Kingfisher balık gezisi mi diye sorar. Brian’ın adı telefonda yanınca koşulacağını söyler. Lori Jason’ı çağırır. Brian “Öne sen geç, bacakların uzun. Geliyoruz diyeceğim.”"
+    },
+    {
+      "scene": "Kamp",
+      "text": "Donnie’yi domuzlara yedirdiklerini anlarlar. “Kurulmuş iş.” Lori kendini nişancı gibi koruyabileceğini söyler. Brian “O kadını seviyorum.” Sonra Lori’yi alırlar: malı geri verince karını alırsın. Brian “Geliyorum, Lori.”"
+    },
+    {
+      "scene": "Kaçış",
+      "text": "Hava botunda Lori’yi itelerler. Çok kalabalıktır, inilemez. Brian “Kurtulun onlardan. Karım kamyonda, benimle.” Takipte Jason Lori’yi kaybeder. Sonunda Lori iyidir. Donnie ölmüştür. Brian düzgün hayata geçeceğini, emekli olduğunu söyler. Avukat fikri kulağa iyi gelir. Başka iş de olacaktır."
+    }
+  ],
+  "Recalibration": [
+    {
+      "scene": "Cal",
+      "text": "Lucia aradığında Cal’ın kız kardeşi sanılır. Cal’la değildir. “O zaman onu almaya gidelim. Yarın götürürüz.”"
+    },
+    {
+      "scene": "Uğurlama",
+      "text": "Cal bira ister, sonra “Beni tanığın olmadığı yere çıkardınız, Donnie’yle birliktesiniz” diye şakalaşır. “Özgür uç. Leonida seni unutmaz.” Sonra balık."
+    },
+    {
+      "scene": "Eve",
+      "text": "Lucia Kat’a iş için yazar. Jason’ı işten mi alsın, evde mi buluşsunlar. Dönüşte “Hâlâ bir evimiz varken götür beni. Konuşmamız lazım, işsiz eğlence.” Jason “İyi olacak, Lu. Söz.”"
+    }
+  ],
+  "Tourist Trap": [
+    {
+      "scene": "İş",
+      "text": "Yarın geleceklerdir. Lucia fazla riskli mi diye sorar. Şu an her iş riskli, bari parasını verenini yapalım. Birlikte kalmak yeter. “İyi şanslar.”"
+    },
+    {
+      "scene": "Polis",
+      "text": "Kirli polisler kimin gönderdiğini sorar. Jason kız arkadaşıyla gezdiğini söyler. “Turist bunu mu taşır?” Altmış saniye, temizleyin, aynı silah. “Bu çok kötü. Yürüyün.”"
+    },
+    {
+      "scene": "Cal",
+      "text": "Cal yaralıdır, hastaneye gitmesi gerekir. “Bunu kim yaptı, bataklıkçılar mı?” Jason “O piç, biliyordum.” Cal henüz gelme der."
+    }
+  ],
+  "Home Sweet Home": [
+    {
+      "scene": "Çıkış",
+      "text": "Lucia “Kay. Nereye gittiğimi biliyorum.” Andy’nin ceketini ister, sonra geri verecektir. “Bana daha iyi oldu.” Andy “Onlar kim? Çıkın buradan. ‘Onlar’ lafını sevmedim.”"
+    }
+  ],
+  "Discharge Time": [
+    {
+      "scene": "Uyan",
+      "text": "Lucia Jason’ı uyandırır. Çanta bu mudur. Dikişler yine açılmıştır. “İyisin. Bunu tut. Buna da ihtiyacın olacak.” Sürüklerken canı yanar. Tekerlekli sandalyeyi bir daha devirme. “Söz veremem.”"
+    },
+    {
+      "scene": "Ambulans",
+      "text": "Lucia iki dakikalığına bir araç aramaya gider. Düşmanlar “Kıpırdama.” Önce pakete bak, sonra yak. Jason çantayı verebileceğini söyler. Lucia döndüğünde “Beş dakika yalnız bırakılmaz mısın? Yukarıda bekle dememiş miydim?” Jason “Ayağım kaşındı.” Polis kayıp ambulansı kovalar. Aynada kimse kalmayınca Jason “Ziyaret için teşekkürler, Lu” der. Lucia “Sana ben bakacağım.”"
+    }
+  ],
+  "What's in the Bag?": [
+    {
+      "scene": "Oda",
+      "text": "Lucia uyanır. Jason neredeyiz diye sorar. Gece müdürü kimlik sormadan odayı vermiştir; gündüz vardiyasındaki kadın zordur. Çantanın içinde önemli bir şey vardır. “Laptop var mı?” “Yok. Araba, yemek, kansız kıyafet de yok. Hiçbir şeyimiz yok.” Lucia yemek ve kıyafet almaya gider. Jason kapıya gelene ne diyeceğini bilir. Lucia resepsiyonu üzerlerinden almasını ister."
+    }
+  ],
+  "Play Nurse": [
+    {
+      "scene": "Kontrol",
+      "text": "Lucia ateşi olduğunu görür. Jason kimin orada olduğunu sorar. Karşı taraf elinden geldiğinde haber vereceğini, yemek, para ve kıyafet lazım mı diye sorar. “Tommy iyi. Mutlu.” “İyi. Teşekkürler.”"
+    }
+  ],
+  "Just Moved In": [
+    {
+      "scene": "Market",
+      "text": "Jason’ın hali kötüdür. Lucia gerçek ağrı kesici lazım der. “Bu çöplükte birinin uyuşturucusu vardır.” Jason “Bulursan alırım” der."
+    }
+  ],
+  "Girls' Trip": [
+    {
+      "scene": "Kulüp",
+      "text": "Frankie sahnede sayar. Lucia tavşanın ısırdığını söyler. Frankie dans edip etmediğini sorar. Lucia “Halk içinde denemem.” Vicki ofiste bir şey olduğunu söyler."
+    },
+    {
+      "scene": "Dunk",
+      "text": "Kovalamaca bitince Dunk hâlâ hayatta olduğuna şaşırır. Lucia birini öldürebileceğini söyler. Dunk polisi sandığını anlatır. Lucia kamyonu getirecek, önce işi bitirecektir. Karavanda haplar bir yerlerdedir. Şehre bırakabilir."
+    }
+  ],
+  "Moses": [
+    {
+      "scene": "Dükkân",
+      "text": "Lucia Vicki’nin arkadaşıdır, araç işi için gelmiştir. Moses Vicki’nin Delights’tan olduğunu sorar, haber verilmemiştir. Dışarıda birkaç araba vardır. Lucia ne yaptığını gösterirse, işe yararsa, bineceği araca sonra bakacaklardır."
+    }
+  ],
+  "Daily Driver": [
+    {
+      "scene": "Yolda",
+      "text": "Ron yola çıkmadan içmiştir. Timsah olarak önceki hayatından bahsederken iş bozulur. Çantadaki para istediklerinin dörtte biri kadardır. “Hakları bu.” Arada bir boşalmak fena değildir."
+    }
+  ],
+  "Behind on Payments": [
+    {
+      "scene": "Kira",
+      "text": "“Varsa ver.” Kira değilse konuşulacak bir şey yoktur. Lucia kiranın geleceğini söyler. Buradan, Jason ayağa kalkınca çıkacaklardır. “O zaman git, getir.” Şikâyet ederse polisin ona da soracağı çoktur. Kolyeyi geri ister. “İyi eğlenceler. Sessizliğin tadını çıkar.”"
+    }
+  ],
+  "Slam Dunk": [
+    {
+      "scene": "Eczacı",
+      "text": "Dunk Doktor Bill’i tanır. Bill inkâr eder, on dakika der. Köpek arkada, Dunk’ın yanındadır. Lucia bekler. Dunk saçını beğenmiştir, hap getirmiştir. Lucia “Tamam ama başka sapma yok. Seni eve bırakıyorum, o kadar.”"
+    }
+  ],
+  "Breakfast Run": [
+    {
+      "scene": "Motel",
+      "text": "Lucia waffle almaya gider. Jason ayaktadır ama iyi değildir. Lucia waffle ister. Jason aslında kahvaltı istememiştir. “Bunu yapacaksak, eller. Yoksa waffle’a diş tükürürsün.”"
+    },
+    {
+      "scene": "Soygun",
+      "text": "Arabayı boşaltırlar. Jason “Bu sefer yeri ben seçiyorum. Bu bir soygun.” Kasiyerden para ister, sapma ve tereddüt yok. Lucia’nın işin içinde olması gerekir. Biri vermem diye direnir. Sirenler çalar. “Sadece parayı alın.” Polisi kim aradı diye sorulur."
+    },
+    {
+      "scene": "Sonra",
+      "text": "Bunu ancak birlikte, takım olarak atlatırlar. “Güven?” “Güven.” İş aramada iyi şanslar. “O nerede çalışıyor?” “Görürsün.”"
+    }
+  ],
+  "Coffee Break": [
+    {
+      "scene": "Plan",
+      "text": "Vice’a dönmek gerekir. Hard drive’ı taşıyacak birini bulacaklardır. Yüzlerini pek kimse bilmez, Mattia hariç. Başka bir iş çıkarsa onu yaparlar. “Hadi, sen ve ben.” “Hep.”"
+    }
+  ],
+  "Thrillbillies": [
+    {
+      "scene": "Çamur pisti",
+      "text": "Kıyafet bir tercihtir. Kendi kıyafetini mahvetmek istemiyorsa sırası ondadır. “Bunda iyi duruyorum.” Evindesin. Sadece izlemeye gelmedilerse kiralık motorlar oradadır. “Hızlı git, ölme, sonuncu gelmemeye çalış.”"
+    },
+    {
+      "scene": "Pist kenarı",
+      "text": "Sürüşün beğenilir. İyi bir hat bulmak zordur; sıçramaların arkası çukurlaşmıştır. “Burada para kazanmaya mı çalışıyorsunuz?”"
+    }
+  ],
+  "Twist Wrist, Smash, Grab": [
+    {
+      "scene": "Pay",
+      "text": "İyiler. Çanta en az iki binlik. Woody’nin arkadaşı, EJ, ortada yoktur. “Tipik.” Çıkmaları gerekir."
+    }
+  ],
+  "Afternoon Delight": [
+    {
+      "scene": "Sahne",
+      "text": "Frankie bir yudum demişti. “Üzgün, amatördür, nefret ettim.” Lucia’yı grubuna almak istemez. Lucky asıl dansçıdır. Lucia onsuz yapmam der, ilham vermiştir. Sonra “Şimdi ne yapacağız?”"
+    },
+    {
+      "scene": "Soygun",
+      "text": "Jason’a kızının arkada belaya girdiği söylenir. Kasa soygundur. Vicki parayla kaçacaklarını sanmıştır. Kıyafet dükkânı şimdi, belki bir dahaki sefere. “Eğlenceliydi, yine yaparız.” “Bir daha striptiz kulübü yok.” “Asla deme.”"
+    }
+  ],
+  "Checking Out": [
+    {
+      "scene": "Çıkış",
+      "text": "Dre’Quan’dan haber var mı. Henüz yok, ulaşılamıyor. Yine de şehre gideceklerdir. Kulüple ilgisi var mı. “O değil.” Takip bitince plana sadık kalınır. Önce temiz bir araç. “Hazır.”"
+    }
+  ],
+  "Welcome to Vice City": [
+    {
+      "scene": "Kulüp",
+      "text": "Dre’Quan bir saat içinde iş bulabilecek birini arar. Evde kalacak arkadaşlar bunlardır. Kulübe gelmek isterlerse güvenlik haberli olsun, orası onun mekânıdır."
+    },
+    {
+      "scene": "Daire",
+      "text": "“İşte burası.” Işıklar zaten yanıyordur. “Vice City’deyiz galiba.” “Öyle görünüyor.” Biraz tur atıp bela mı açsınlar. “Sen ne yapacaksan yap. Mia’ya yazıyorum. Benden selam söyle.” “Tabii, söyle.”"
+    }
+  ],
+  "Dealer's Choice": [
+    {
+      "scene": "Stüdyo",
+      "text": "Dimez nakaratı kaydeder. Dinleyici kaybedilmez, para oradan gelir. Dizeler saçma bulunsa da parçada o his olmasın. Nakarattan alacaklardır."
+    },
+    {
+      "scene": "Ofis",
+      "text": "Dre’Quan Kübalı kızı sorar. Vakit dardı, bekleyebilirler. “O ufakları sevmem. Göğüs, kalça, uyuşturucu parası. Serseri parası kazanma.” Kulağa şarkı gibi gelir."
+    },
+    {
+      "scene": "Satış",
+      "text": "Alıcı kilo almıştır, “Twinkle Toes.” Evin sahibi odur, onlar misafirdir. Ağzına dikkat, malı yeme. Çatışmada Cal “Ateş etme, benim, ölmek istemiyorum” diye bağırır. Jason’ı sorar. Brian’la bir giriş ayarlasın. Bu adam ne isterse çalışırlar."
+    }
+  ],
+  "Meet the Heders": [
+    {
+      "scene": "Giyinme",
+      "text": "Lucia kendi kıyafetini alabilir ama bu kadar iyi durur mu. Brian kokteyl için bekler. “Ne giyeceğin belli mi? Üstündeki de fena değil. Geç kalmayalım.”"
+    },
+    {
+      "scene": "Liman",
+      "text": "Üniformayı giy, hareket. Adam Raul için çalışır. Guardia kardeşlerin limanda bir aracı vardır, tarama yapıyorlardır. Konteyner boştur, ortada gömülü olabilir. Takip cihazı hareket eder. Sahil güvenlik mi aldı. “Takip cihazı duruyor, peşlerinden.”"
+    }
+  ],
+  "Dubious Provenance": [
+    {
+      "scene": "Dükkân",
+      "text": "Kapalılar, üst kata çıkmak gerekir. Heykeli satmaya hazır mısın. “Karar senin, fikrin değişirse söyle.” “Gir bakalım, küçük hanım. Hoşça kal.”"
+    },
+    {
+      "scene": "Ev",
+      "text": "Burası özel mülk. “Evime yabancı erkek sokar mıyım sanıyorsun?” Halifax. Arka tarafa bakılır, sonra içeri girilir. Evelyn’in onları görmesini istemezler. İş karanlıktır. Maryam Ansari’nin etrafında dolaştığı görülmüştür, adresi yollanır."
+    },
+    {
+      "scene": "Kovalamaca",
+      "text": "Biri yemeğin içine düşer. “Bisikletim!” Halifax heykeli eline geçene kadar bırakılmaz. “Nerede olduğunu göster, yoksa beynini dağıtırım.” Böyle biri ilk fırsatta konuşurdu. Yapılması gereken buydu."
+    }
+  ],
+  "Mami Knows Best": [
+    {
+      "scene": "Anne",
+      "text": "Mia hapishanede iyi beslendiğini söyler. Aldığı arabaya ne olmuştur. Lucia satmak zorunda kalmıştır, bu da güzel gider. Çete evi dağıtır, her şeyi yerine koymasını, yoksa köpeklere yedireceğini bağırır. Mia dudağına kapatıcı ister. “Şişman kalçanın tatlı durması emek vermeyeceğin anlamına gelmez.” Kahveye çıkıyormuş gibi poz verir, terlemeden içeri alır."
+    }
+  ],
+  "Tyrone": [
+    {
+      "scene": "Kapı",
+      "text": "Yanlış kapı. “Jason. Ty içeride mi?” Tyrone “Ne haber, genç kan. Mesajını aldım. Herkes para kazanıyor.” Numarası ondadır, arayacaktır."
+    }
+  ],
+  "Here, Kitty Kitty": [
+    {
+      "scene": "Charles",
+      "text": "Bir arkadaş Charles’ın ayarlayabileceğini söylemiştir. Evde yoktur. Komşu dairesini gösterir, evde olmayabilir. Birinin nerede olduğunu bilmesi gerekir. Charles laboratuvarda onun için yaptıklarını söyler, gitmesi lazımdır. Jason “Bana bak, geri gel. Sadece gitmem lazım” der."
+    }
+  ],
+  "Top Billing": [
+    {
+      "scene": "Kulis",
+      "text": "Kızların suyu ve Bourgeoix’u var mı. Kalabalık, sahneye çıktıklarında olacak gibi değildir. Lucia Dimez’i bulacaktır. Dre soyunma odasına, arkaya gitmiştir. Şarkı kafadan çıkmaz. “Çok pistler.”"
+    }
+  ],
+  "Boobie Time": [
+    {
+      "scene": "Buluşma",
+      "text": "Boobie güvenilmez diye takılır, şakadır. “Amca!” Fazla iyi yaşam. “Sen değil, Sam.” Küçük pislikler. “Merak etme, bende.”"
+    }
+  ],
+  "First Impressions": [
+    {
+      "scene": "Garaj",
+      "text": "Adam yoldadır. “Kıçını buraya getir. Şunları tutman lazım.” Oynasın diye bir şey uzatılır. Ara sokağa geri geri girilir, bir dakika beklenir. Ortalık karışıktır. “Direksiyona geçeyim mi?” “İyi. Profesyonel lazım.” Adam onları da görmüştür."
+    },
+    {
+      "scene": "Sonra",
+      "text": "“Bir dahaki sefere haber versen?” “Takvime ne yazayım, cuma sabahı banka soygunu mu?” Daha iyi fikir yoktur. Bayside’a dönmüşlerdir. Etrafa bakılır."
+    }
+  ],
+  "Caught Slipping": [
+    {
+      "scene": "Kapı",
+      "text": "Kapı sıkışmıştır. Çocuk kaçar. “Çanta, sen onu kovala. Ben buna bakacağım.” Dairede çanta duruyordur. Asıl mesele sürücüdür. Onu artık dairede tutmamak gerekir. Depo yeri vardır. Lucia Jason’ı almaya gelir."
+    },
+    {
+      "scene": "Dolap",
+      "text": "“Tam da ihtiyacımız olan: bir kasa daha.” Şimdilik böylesi iyidir. Biri sana, biri bana. Daireye dönüp kapıya bakacaklardır. Kapı tamir olmuştur. “Külotlarımızı güvende tutalım.”"
+    }
+  ],
+  "Crosstown Traffic": [
+    {
+      "scene": "Tekne",
+      "text": "İçeride Rosita istenir. Hareket etmişlerdir. “Kaybetme.” Yükleniyorlar, Lucia’nın hamle vakti. Adam gözden kaybolur."
+    },
+    {
+      "scene": "Ev",
+      "text": "Arama yapılmıştır. Anahtarları isteyerek gir. Teslimatı almaya gelmiştir. Yine de söylesinler. Tekneyi kaybetme. Para teknesi alınmıştır. Lucia trenden insin. “Ananas’ı ne yapayım?” “Bırak ve çık.” Çocuklar ikisinin de canına okuyacaktır. Onu sağ tutmak gerekir."
+    },
+    {
+      "scene": "Sonra",
+      "text": "“Sana demiştim.” Telsizi dinle, sonraki hamleyi bilmek ister. Bu işi hızlandırır, çok kızacaklardır. Telefonlar açık kalsın. “Bu herif sinir.”"
+    }
+  ],
+  "Credit Check": [
+    {
+      "scene": "Ekip",
+      "text": "Felipe’ye mola. Su, viski ya da göğse kıl çıkaran diablo mescal. Lucia istemez. Söylenen yapılırsa kolaydır. Karim ve Andrea üst katta ekipmanı verecek."
+    },
+    {
+      "scene": "Sonra",
+      "text": "Polis mi. Hayır, bir kadın ve koruması. Kim olduğu bilinmez. “Tamamen karışık ama sıkıcı değil.” Lucia mutfaktadır."
+    }
+  ],
+  "Clonin' Keys, Makin' Gs": [
+    {
+      "scene": "Zorrusso",
+      "text": "Randy’nin istediği Zorrusso buralardadır. Çit atlanabilir ya da içeri sürülür. Otopark boştur, bir yerlerdedir. “Hızlı sür.” Görülürler."
+    }
+  ],
+  "Sinfrontera National Bank": [
+    {
+      "scene": "Banka",
+      "text": "“Hadi, gidelim.” “Hoş geldin.”"
+    }
+  ],
+  "Security Expert": [
+    {
+      "scene": "Ev",
+      "text": "Kapı çalmadan girilir. Nicole Park paket olarak görülmüştür. “Seni çıkarmaya geldim. Yürür müsün, taşıyayım mı?” Burada güvende değildir. Birisi onunla konuşmak ister."
+    },
+    {
+      "scene": "Plan",
+      "text": "Burası kayıtsız bir polis dizisi dekorudur. Andrea onu uyandırır. “Neredeyim?” Bar idare eder ama işe çabuk başlamak gerekir. Nicole’ü kaybetmek karşı tarafı kızdırır. “İş başına.”"
+    }
+  ],
+  "Ride or Die": [
+    {
+      "scene": "Video",
+      "text": "DWNPLY ekibiyle Eris mağazasına dayanmıştır. Vypertec-100 “Rage God” diye bağırır. Kimsenin umursamadığı bir kavga, DWNPLY’nin malı dağıtılıyordur. “Bu harika. Hadi.”"
+    },
+    {
+      "scene": "Kaçış",
+      "text": "“Nereye kaçıyorsun?” Adam malıyla kaçmıştır. “Yakala.” Sonra “Burada kimse beni bulamaz. Yakında bununla çıkacağız, o zaman lazımsın.” Araba patronun yağını değiştiriyormuş gibi. “Dimez’i tüm dünyanın görmesi lazım. Ara beni.”"
+    }
+  ],
+  "Company Property": [
+    {
+      "scene": "Pete",
+      "text": "Pilot Pete “Uçan Brian” diye seslenir. Tansiyonu eskisi gibi değildir. Lucia’yı kruvaziyerden hatırlar, Dolores sanır. Brian “Hayır, şimdi Lori’leyim.”"
+    },
+    {
+      "scene": "Pist",
+      "text": "Gökyüzü fazla sessizdir. Uçaklar, helikopterler nerede. Pisti bitiremeyeceklerdir, zaman kazanmak gerekir."
+    },
+    {
+      "scene": "Patlayıcı",
+      "text": "Raul üsttedir, işi başkası halledecektir. Anlaşmayı basmışlar, malın tamamıyla çıkmak şanstır. Brian’a malın DNA için yakılacağını, geçen hafta çalındı diye bildirmesini söylesin. Brian hayattadır ama henüz rahatlamaz. Sırtı sıcak banyo ister. Ayrılmak gerekir. O teçhizatla güzel para vardır."
+    }
+  ],
+  "The Missing Link": [
+    {
+      "scene": "Parti",
+      "text": "Andrea Lucia’yı kuzeni Izzy diye tanıtır, üstünü değiştirmesi gerekir. Erkekleri konuşkan yapan bir kokteyl ve tekila. Monty fotoğrafa yüz bin harcamıştır. Perros Malos onları küçük görüyordur. Üstlerini giysinler."
+    },
+    {
+      "scene": "Monty",
+      "text": "Üst raf tekila. Maria kareye girer. Monty “İçkime ne koydun?” Kolay düşer, doz iyidir. Arka kapı lazımdır. Ekskavatörü çalıştır, kaldır onu. Misafir yolda. “Emin misin?” “Evet, çabuk.”"
+    }
+  ],
+  "Safe Word": [
+    {
+      "scene": "Set",
+      "text": "Lucia yeni kızdır. Pastelito yerine silah dükkânına gitmiştir. Nicole ikisini de yapmasını ister. Kasa birinci kattadır, dışarıda kamyon vardır. Kapı açılmaz, dolanırlar."
+    },
+    {
+      "scene": "Havuz",
+      "text": "Havuz çocuğu rolü, makyaj, havuz kenarı. “Fazla mesaiye kalmayız.” Güneş kremi şakası. Çekim biter: havuz çocuğu Sasha’da, sonra Samantha’da. Beş dakika mola. Tuvalet evin bu tarafındadır."
+    },
+    {
+      "scene": "Kasa",
+      "text": "Güzel takım. Araba arkadadır, yüklenir. Adam yardım etmez. “Şimdi mi?” İstemezse Nicole her ihtimale bir emniyet kurar. “Matkap buraya.”"
+    }
+  ],
+  "Cooties": [
+    {
+      "scene": "Video",
+      "text": "Araba beklenenden büyüktür. Bir sonraki videoda helikopterden ateş etmek isterler. Hayran “taşaklarımı imzala” der. DWNPLY aranır. “Viral olacaksın. Bizimle uğraşma.” Lucia sopayı alsın, öyle durmasın. Sonra yazı vakti. Adamlar gelir. “Şimdi sıçtınız.”"
+    },
+    {
+      "scene": "Dönüş",
+      "text": "Araba tekler, mahvolmuştur, yolda kalmışlardır. Jordan’ın kuzeni kadrodadır, yine de gelir. “Siz fazlasınız. Gerçekten o kadınsın.”"
+    }
+  ],
+  "South Leonida Real Estate": [
+    {
+      "scene": "Kafes",
+      "text": "Mia Lucia’yı ölü sandığını söyler. Kafesteler. “O eve neden döndün?” Satış yürüyor mu belli değildir. Bahçe bu taraftır, bayılacaklardır. Arabalara binip her şeyi unutabilirler. Çocuk kaçar."
+    },
+    {
+      "scene": "Çıkış",
+      "text": "“Kızım ıskalamaz.” Mia iyidir. Unutulan adam da vardır. “Seni çok seviyorum. O beyaz çocuk sıçarsa kıçına tekmeyi ben basarım.” “Tamam anne, hoşça kal.”"
+    }
+  ],
+  "Hidden Charges": [
+    {
+      "scene": "Atölye",
+      "text": "Çok plastik vardır. Alıcı kapalıdır, sorun yok. Açık mı kapalı mı. “Açık.” Patlayıcılar spor çantalardadır. “Bunu göstereyim. Bence halledersin. İyi eğlenceler.”"
+    }
+  ],
+  "Bricked Up": [
+    {
+      "scene": "Daire",
+      "text": "Boobie’nin dairesidir. “Burada güvende miyiz?” Anlaşmanın parçası bu değildi. “Başka ne yapacağız?”"
+    },
+    {
+      "scene": "Baskın",
+      "text": "Raymond diye biri tanınmaz. Boobie için almaya gelmişlerdir. Ray’e haber verilir. “Olduğu gibi.” Yere yatın. Asansör birinci katta durur. “Bir avuç sokak satıcısını halledemez misin?” Onları görmüş olamaz."
+    },
+    {
+      "scene": "Sonra",
+      "text": "“Hey deyip geçme. Kimse peşinizden gelmedi, değil mi?” Aptal mı oynanıyor. Anahtarlar ondadır. “Ne yapalım?” “Bilmem ama bir şey yapalım. Hadi.”"
+    }
+  ],
+  "The Cartel Heist": [
+    {
+      "scene": "Başlangıç",
+      "text": "Hat kruvaziyer terminaline bağlanır. İlk oyuncu sahadadır, hazırdır. Lucia yoldadır. “Olumlu bakın, iyi bir gün.”"
+    },
+    {
+      "scene": "Banka",
+      "text": "Kimse kıpırdamasın, eller başın üstüne. Vice City’de yarısının silahı vardır. Karim içeridedir, giriş serbest. Kasadan sonra şoför yoktur. Çantalar asansöre. Girişi tutamıyorlar. Üstten ateş."
+    },
+    {
+      "scene": "Kaçış",
+      "text": "Yara temizdir, sarın. Direksiyonu al. Hız sabit, Lucia sarsın. Şoför yetişirse çantaları kadınlar alır. Otobüs binektir. Nicole de alınacak. Otobüsün arkası gider, balina botu vardır. Mermi azdır. Otobüsü bir yere bırakırlar."
+    },
+    {
+      "scene": "Son",
+      "text": "Her yer polisti, geç kalınmıştır. Nicole gitmiştir. “Başardık. Yaşıyoruz.” Mükemmel koşu bu olmalı. Kan fazladır. Nicole vurulmuştur, durum iyi değildir. Peşlerindedirler. Protein shake’e rom koyulmalı şakası. Çantaları al, eğil. Beş yıldızlı otel de bir fikirdir. “Hazır mısın? Hadi.”"
+    }
+  ],
+  "Ocean Beach": [
+    {
+      "scene": "Çıkış",
+      "text": "Çantalar yataktadır, yeniden toplamaya gerek kalmaz. “Ocean Beach, geliyoruz.” Bu yeri bir gram özlemeyeceklerdir."
+    },
+    {
+      "scene": "Otel",
+      "text": "Vale aracı alır, resepsiyona geçin, çantalara biri bakar. Onları oradan çıkarmak gerekmiştir. Raul insanına bakmayı bilmez; en iyileri Crosstown’da terliyordur. Santi, Bay ve Bayan Walker. “İşim bu.” Avukatlar. Lucia yeni yatağı denemek ister. Jason “Nasıl istersen, Bayan Walker.” Sonra her şey hâlâ tuhaftır, yatmaya gider. Jason yatağa bakar. “İyi geceler.”"
+    }
+  ],
+  "Another Life": [
+    {
+      "scene": "Telefon",
+      "text": "Otomatik hat. Devam için beş. İspanyolca için iki."
+    },
+    {
+      "scene": "Salıncak",
+      "text": "Telefon bacaklarının altında kalır. “Ben senin bacağının üstünde değilim, sen benimkinin üstündesin.” Hep tartışırlar. Saat geçtir. Uyanma. “Güzel şarkı.”"
+    }
+  ],
+  "Company Cars": [
+    {
+      "scene": "Yarış",
+      "text": "“Yetişebilir misin?” Pek endişeli değildir. Hoparlöre bağlansın. O bakış bilinir."
+    },
+    {
+      "scene": "Sonra",
+      "text": "Bayan Walker için arabalar önde duracak. Tamir de yapılır. Birkaç hafta alış, sonra rövanş. “Kaçmam lazım.” Bunlar onların olabilir. “Kurtulun bundan.”"
+    }
+  ],
+  "Lawyer Up": [
+    {
+      "scene": "Ofis",
+      "text": "Rainé Water. Şirketin yüzde onu ondadır, Gen Z bayılır. Geçen hafta iki yüz bin kasa, maliyeti yok. “Vice City benim. Değmediğim anlaşma olmaz. Pegassi Residences benim.” Valentina iş için arayacak, Megamundo sözleşmesini çok istiyor. “Takımdayız galiba.”"
+    }
+  ],
+  "Party Hard": [
+    {
+      "scene": "Uçak",
+      "text": "Uçuş saati beklenir. Çay, kahve, şampanya. Üç şampanya daha. Hafif bir kafa sadece yardım eder. İş Andrés de León’dur. Lucia “bir” partiye hazırdır, “bu” partiye değil."
+    },
+    {
+      "scene": "Saldırı",
+      "text": "Kızı babasının birkaç söz söylemesi gerektiğini söyler. Kutlama yarım kalır. “Hareket. Vakti geldi.” Asansörde telefon istenir. “Kimi arayacağım, aptal değilim.” Aşağıda durum sorulur. El bombası."
+    },
+    {
+      "scene": "Ofis",
+      "text": "Yüze değil. Para nerede. Yeni kurumsal hesaplar vardır. “O herifi öldür, üstte buluş.” J-Dog bütün kariyerinin gözünün önünden geçtiğini söyler: röportaj, gala, groupie. Aile de. “Size iyi davranmıyorum deme.” “Bir şey olabilir.”"
+    }
+  ],
+  "Heavy Lifting": [
+    {
+      "scene": "Disk",
+      "text": "Raul hard drive’a bakacaklarını söylemiştir. Üstünde değildir. “Neden o?” Bir sebebi vardır, gösterecektir. Diski burada bırakmak doğru olmuştur. Şanslarına hâlâ oradadır. Raul’la buluşmak en iyi şans. Orada görüşülür."
+    },
+    {
+      "scene": "Salon",
+      "text": "Fotoğraflara bak, emin değilsen. Telefonlarından birine tak, birkaç dakikada kopyalar. Lucia önce girer, Jason takip eder. “Yerde kal, buradalar.” Şüphe varsa şimdi söylensin. “Benden yok. Riske değer.” Andrea’yla plan, sonra burada. “Kaçırma.”"
+    }
+  ],
+  "Photo/Shoot": [
+    {
+      "scene": "Çekim",
+      "text": "Plak sözleşmesini boş ver, çantayı al. Silah ondadır, eşit paylaşım yok. Kıçlar helikoptere, pilot nerede. Sanatçılarını sigortalatmalıymış. “Kaldır.”"
+    },
+    {
+      "scene": "Araba",
+      "text": "Dışarıda kimse yoktur. Kızlar iyidir. Dre hâlâ arabada olabilir. Konuşmayı o halleder. “Bu herifleri bizim kadar tanımazsın.” Dre iyidir ama fazla iyiymiş. “Arabamdan in.” Hiçbir şey bilmiyormuş, söylememişler. “Silahlar şimdi mi sorun? Bin.” “Hayatını yeni kurtardık, unutma.”"
+    }
+  ],
+  "Making Gainz": [
+    {
+      "scene": "Salon",
+      "text": "Hiçbiri beğenilmez. Başka ne var. Sonra devam. Günün kadını. Üyelik. İhtiyacın olan orada, hazır olunca çalış. “Bu berbat emlakten biraz daha göster.”"
+    },
+    {
+      "scene": "Sonra",
+      "text": "“Yaptın, Juice.” Nasıl hissediyorsun. “İyi duruyorsun, seni içeri alırdım.” Nate. “Gitmen lazım. Sonra vakit buluruz.”"
+    }
+  ],
+  "Too Much Baggage": [
+    {
+      "scene": "Havalimanı",
+      "text": "Adam bir pisliktir. Fazla konuşma, kayıt yapılmıştır. Kulaklık var mı. Karim ne yapacağını söyleyecek. Ofis kullanılabilir, çekmecede kahve var. Rampada biri vardır. Mesai saatinde mesaj yok. Geçen hafta iki gece, fazla mesai hâlâ ödenmemiştir. “Tanıştığımıza memnun oldum.”"
+    }
+  ],
+  "Watch It": [
+    {
+      "scene": "Kulüp",
+      "text": "Şişe patlatılmıyor mu. “Yetmedi mi?” Dre ve ortağı. Tanıştıracağına söz vermiştir, zamanı iyidir. Dante’nin Pussy Palace’ına gidilir. “Konuşuruz.”"
+    }
+  ],
+  "Cash Injections": [
+    {
+      "scene": "Sipariş",
+      "text": "Çilekli milkshake bitmiştir. “Ne düşünüyorsun?” “Gerçekten pis bir şey. İğrenç.” “Salonda görüşürüz. Unutma.” “Yoldayım.”"
+    }
+  ],
+  "Amateur Hour": [
+    {
+      "scene": "Durak",
+      "text": "Aldıkları yer burasıdır, park et. Lucia otobüs durağında beklesin. “İşimi bozma. Otur, gelecekler.” Neden dediğini yapmıyor. “Bu senin bankın. Burada bekle.” “O pahalı, kardeşim.”"
+    }
+  ],
+  "Dirty Work": [
+    {
+      "scene": "Poz",
+      "text": "Bu poz tutmaz. “Defol.” Hırsız olduklarını sanıyordu, hâlâ öyleler. Fazla yaratıcı olma, kızın temiz kare alması lazım. Adres mesajla gelir. Andrea’ya haber. “Gülümse, Jay.” Perdeler kapalı, hiçbir şey görünmez."
+    },
+    {
+      "scene": "Oda",
+      "text": "“Çok insan tanırım ama sen tipik değilsin. Vaktin varsa kal.” “Vaktim yok. Biri bekliyor.” “Yeter, berbatsın.” Çıkış on bir. Rusça “amatör.”"
+    },
+    {
+      "scene": "Sonra",
+      "text": "Fotoğraf çektirilir. Birkaç güne taşınılır. “Seni yarı yolda bırakmam.” “Bırakırsan ölü kız olursun. Yeriz.”"
+    }
+  ],
+  "Fresh Evidence": [
+    {
+      "scene": "Gözetleme",
+      "text": "Her ihtimale üniforma. Dışarısı aydınlık, hava kararınca girilsin. Ortalık kalabalık. O mu. İçeride bir şeyler görülecek, tetikçi olma, mekanı taramaya gerek yok. Dante’yle şansını denemek isteyen denesin."
+    },
+    {
+      "scene": "Kasetler",
+      "text": "Çabuk gelmişlerdir. Royce’u fazla bekletmeyeceklerdi. “Neden burada olsun?” Kasetler alınmıştır. “Bu tamamen senin işin. Anlaşmayı biliyorsun. Konuşuruz. Sağ ol, D.”"
+    }
+  ],
+  "Power Play": [
+    {
+      "scene": "Sürücü",
+      "text": "“Sürpriz, bizi buldunuz.” Hazırlar. Sürücü gerekmiş, getirmiştir. Nate hâlâ ne yaptıklarını bilmez. “Kim bunlar?” “Sensin. Sen kullanacaksın.” Jason binanın dışındadır."
+    },
+    {
+      "scene": "Kaçış",
+      "text": "Artık koşulamaz. Tek çıkış aşağıdır. Otoyola. VCPD durun, silahları bırakın. “Yukarı çıkıyoruz.” Görünmek istemezler."
+    },
+    {
+      "scene": "Sonra",
+      "text": "Kan, kas, saf saldırganlık. Üst üste ceset, metal metale. “Sadece ben ve Juice.” Karim, Nate ve Cisco’yu Atlantic’teki otoparkın üstünden izliyordur, bir ele ihtiyacı olabilir. “Meşgul olmak güzel.”"
+    }
+  ],
+  "Child's Play": [
+    {
+      "scene": "Andrés",
+      "text": "Beklemişlerdir, içeride brifing vardır. Andrés kötü başlangıç için özür diler, bazen çabuk yargılıyormuş. Kalbi davul gibi. “Nefes al, panikleme.”"
+    },
+    {
+      "scene": "Rafa",
+      "text": "Çocuk odada kalırsa iyi olacağını sanır. “Beni incitmezler, para benim.” “Para yok.” Gustavo onlarla çalışıyordur. “O piçin peşinden git.” Çocuk iyidir, diz ağrır. “Sen git, bende.”"
+    },
+    {
+      "scene": "Pasaport",
+      "text": "Oğlunu kaçırmıştır, haklarında konuşmasın. Pasaportlar. “Buradan gerçekten çıkabiliriz.”"
+    }
+  ],
+  "Headliners": [
+    {
+      "scene": "Sahne",
+      "text": "İspanyolca: “Şanslıysan o şişman kıçın benim yaşımda bunu becerir.”"
+    }
+  ],
+  "Close Surveillance": [
+    {
+      "scene": "Takip",
+      "text": "Tam zamanında. Francisco hareket etmiştir, Nate’le birini göreceklerdir. Aranan şey bu olabilir. Hard drive’da ilerleme vardır ama önce bu iş. “Şunları tak.”"
+    },
+    {
+      "scene": "Böcekler",
+      "text": "Raul burada olmasını söylemiştir. Az kalsın ama olmuş. Böcekler kuruludur, sorun çıkmamalı. “İyi iş. Kaslıları işlemeye devam. Haberleşiriz.”"
+    }
+  ],
+  "Delivery Method": [
+    {
+      "scene": "Plan",
+      "text": "Bunu kimin yürüttüğü bilinir. Belli bir dağınıklığa alışmak gerekir. Dağınıklık dağınıklıktır, sorun değil. Kasaya sokma planı aptalcadır. Lucia şarap uzmanına hiç benzemez. “Onu gerçekten önemsiyorsun.” “Evet… sağ ol.” Alt katta bir bisiklet vardır. İşin doğru yapılması yeter."
+    }
+  ],
+  "Team Building": [
+    {
+      "scene": "Raul",
+      "text": "“Hepsi bu mu?” Saklanıyor sandım. “Kimden saklanacağım?” Az önce çıkıp gitmiştir. Adamın kafasının içinde o kadar vardır. “Bugün iyi iş çıkardık. Ara beni.”"
+    }
+  ],
+  "Fully Catered": [
+    {
+      "scene": "Kamyon",
+      "text": "Dükkâna gidiliyor. Yeni motor, plaka, her şey. Raul bunu kurşun geçirmez ister. Lise mezuniyeti, şehir planlama, diploması var, akıllı. Para spor çantalarda."
+    },
+    {
+      "scene": "Baba",
+      "text": "Ne kadar istese de içinde bir şey vardır. Bazı insanlar buna göre değildir. “Senin için daha iyi olur.” Diablo mezcal ile kutlanır. “Çocuklar. Manipülatif, Jay.” “Belki.” “İyi bir baba olacaksın.” “Kahve yapacağım.”"
+    }
+  ],
+  "VCIA Takedown": [
+    {
+      "scene": "Hazırlık",
+      "text": "Her şey hazır. İlk hamleyi onlar yapsın, beklenir. İçeride bir şey olmamalı. Bıçaklar, mermi kutuları, laptoplar. Çantaları boşalt, profesyonel dur. Yanağa sürülen şey iğrenç bulunur. “Hadi.”"
+    },
+    {
+      "scene": "Kargo",
+      "text": "İmza lazım mı. Önce içine bakılsın, onların mı. “Sorun yok, señorita.” Eşya ondadır, yol göster. Omar bagaj yolda, doğru uçağa binecekler. Omar gelmemiştir, bu herif kim. “Geç kaldın. Plana sadık kal. Plan battı, parayı çıkar.” Silah. “Para uçakta bile değil. Atla.”"
+    },
+    {
+      "scene": "Kamyon",
+      "text": "Karim kasada hareket görür. Lucia arkasına baksın. Telsiz denenir. Bu herif tanınmaz, şansa bırakılmaz. Parayı çıkar. Kamyonu almışlardır, para gitmiştir. Cisco, Omar’ı bulmuş olmalı. Andrea dayansın. Uçağa binilir, kamyon gözden kaçmasın."
+    },
+    {
+      "scene": "Sonra",
+      "text": "Dışarıda oldukları için şükür. Dünden beri. Aslında o kadar aç değildir. “Bunu bitirmeye hazırım.” “Ne demek istediğini biliyorum.”"
+    }
+  ],
+  "Sunset": [
+    {
+      "scene": "Mesaj",
+      "text": "Bayan Walker için bir mesaj vardır. Raul’un teknesi Ocean Beach Marina’dadır. Önce üst değiştirmek iyi fikir."
+    },
+    {
+      "scene": "Marina",
+      "text": "Jason onu bulur. Nefes alıyor, yaşıyor. Tüm birimler Güney Ocean Beach Marina. Silah dolabı. “Buna biz yürüdük.”"
+    },
+    {
+      "scene": "Tekne",
+      "text": "İlerideki mavnaların arasından sıkışıp atlanacak. Zamanlama tutarsa polis hâlâ bu teknedeyiz sanır. Gazı sıkıştır, dümdüz gider. “Örtün. Gizlen.”"
+    }
+  ],
+  "Starting From Zero": [
+    {
+      "scene": "Hesaplar",
+      "text": "Sinyal vardır. Bütün hesaplar dondurulmuştur. “Bunu yapabilirler mi?” “Yapmışlar.” “Bu noktada sana ne yapabilirim sanıyorsun?” Hard drive nerede. “Aqua Stadium. Şimdi. Çok beklemem.”"
+    },
+    {
+      "scene": "Andrea",
+      "text": "Vale hepsini sattı, herkes öldü, görmek istediği son insanlar bunlardır. Numarayı sil. “Özledin mi?” “O bile değildir.” Mattia Acai Dreams’in çatı barında eşyalarını getirirse yardım edecek. Seçenek kalmamıştır. Mattia’ya istediğini yapabilir, o kadar."
+    },
+    {
+      "scene": "Çatı",
+      "text": "Manzara güzeldir ama asıl Bilgeco tekneleri. Yorgunlar, bu bitene kadar burada kalacaklar. Dardan odayı gösterir. Kapı kilit. “İyi olacak mıyız?” Konuştuklarını hatırla. Üstünü değiştir, ders vakti. “Ne uyandırma.”"
+    },
+    {
+      "scene": "Heykel",
+      "text": "Bunu o getirmiştir, karşıdaki kadın. Üstünü aramak ister. İki bin yıllık, ne yaptıklarını biliyorlarmış. “Bunu senin için sağ salim tuttum ve buraya kadar getirdim diye şanslısın.”"
+    },
+    {
+      "scene": "Penthouse",
+      "text": "Yeni misafir. “Hediyeyle mi geldin? Söyleme, tahmin ediyorum.” Eve gidilir. Aç mısın. Yemek söylensin."
+    }
+  ],
+  "Bird in the Hand": [
+    {
+      "scene": "Eğitmenler",
+      "text": "Vinny ve Liz eski Navy ORCA eğitmenleridir. En iyiler. Kev ve o eski ORCA’dır, “Miss DEI” onlarla görev yapmıştır. ORCA’lar iş ortağıydı. Optik için iyiler ama asıl iş bu. “Nereye gittiğimi söyleyecek misin?” “Şu tarafa.”"
+    },
+    {
+      "scene": "Üs",
+      "text": "Gemisinden aldıkları malın tutulduğu yer burasıdır. Yirmi ton. Yüzüne vuruyorlar. Yürüyerek girilecek. Yardım edilebilir, hava bozulmasın. Aşağıda meraklılar var. Vakit doldu, köprüye."
+    },
+    {
+      "scene": "Su",
+      "text": "RP’ye gidiliyor. Jason kontrolü versin, arkada Vinny ve Lucia’yla binsin. “Senin için tek yön, kötü çocuk.” Hedef aşağıda. Penthouse’ta görüşülür. Motoru kes. Ekipman arkada. Hâlâ dummunition. “Korkak olma.” Saksağanların IQ’su düşük, küçük bir sarsıntı iyi gelir."
+    },
+    {
+      "scene": "Dönüş",
+      "text": "Kevin Crumbles. “Ben Valk Vinny. Delisin.” Temizler. Liz aranacak, eve sağ dönülecek. İkişer hat, sonra tanklar örtülür. Giorgio spa’da konuşmak ister."
+    }
+  ],
+  "Taking Liberties": [
+    {
+      "scene": "Ofis",
+      "text": "Ayaklar inecek. “Bak kim gelmiş. Uzun zaman oldu.” “Giorgio, taşaklarını kapat.” Niko Bellic, kardeşim. Haystack. “Bir şey düşüneceğim, hazır ol.” Vinny’nin mesajı görülür mü."
+    }
+  ],
+  "Doggie Bag": [
+    {
+      "scene": "Gemi",
+      "text": "Çevik kal. O İtalyan kız az kalsın indiriyordu. İkisiyle konuşulacak. Geçen geceden sonra iyi durumdaydılar sanmış. “Bunu ister misin?” “Yok, iyiyim.”"
+    },
+    {
+      "scene": "Köpek",
+      "text": "“Sana quinceañera veriyorum, L.” “Onun için yaşım geçti.” “Ünlü baş belama hoş geldin.” Köpek nereye. “Dardan, şu köpeği al. İyi olacak oğlum.” Havlama ve ağlama. Aklı gitmeden her şey hazır olsun. Çok yaklaşılmıştır, birkaç şey daha. “Konuşuruz, arrivederci.”"
+    }
+  ],
+  "VC Baby": [
+    {
+      "scene": "Hastane",
+      "text": "“Aşkım, buradayım.” “Siz baba mısınız?” Acil sezaryen için geri alacaklar, hazır olunca çağırırlar. Her şey yolunda mı. Anlatacak vakit yok. “İyi şanslar, amore.” “Bir daha böyle bir şey yaparsan seni kendim öldürürüm. Bin.”"
+    }
+  ],
+  "Operation Savage Glory": [
+    {
+      "scene": "Abe",
+      "text": "Abe’yi görmeye gelmişlerdir. Randevu var mı. Geleceklerini biliyor. Çıkın. “Sizi bir daha göreceğimi sanmazdım. Oturun, beş dakikam var.” “İyi avukatlık yap. Buna çok şey bağlı.”"
+    }
+  ],
+  "Protective Custody": [
+    {
+      "scene": "İmza",
+      "text": "Sandy randevuyu sorar. Gonzalez’in ofisine çıkılır. “Büyük gün. İmzalamaya hazır mısın? Geri dönüş yok.” BDSM, otoyolda ayı kurtaran protestocular, moteldeki ürkütücü adam. “Sadece yapmak zorunda olduğumuzu yaptık.”"
+    },
+    {
+      "scene": "Tereddüt",
+      "text": "Bu kadar mı. Bir yerde bitmesi gerekiyordu. Artık Abe’ye bağlı. “Bizimle gurur duyuyorum, Lu. Cehennemin içinden geçtik.” Başka bir şey var mı. Emin olmak için ertelenebilir."
+    },
+    {
+      "scene": "Çatı",
+      "text": "Eğlenceliydi ama bir gram özlenmez. “Eve geldim, özledim.” Sonunda o kadına istediği verilecek. Giorgio, Dardan’la bilardo oynuyor. Hazırlar. Vuruşun mükemmel olması gerekir. “Denerim.” Oldu. “Şimdi ara. Çıkabilirsiniz, hazırız.” “Don, pislik. Eller yukarı. Hoşça kal.”"
+    },
+    {
+      "scene": "İhanet",
+      "text": "“Hain.” Lucia karışıktır ama basittir: birinin ödemesi gerekir. Af nerede. “Maalesef hepsi palavra.” Şanslarını denerler. Herkes o dosyaları ister. Eyalet savcısı anlaşma keserdi. “Kaldır beni.”"
+    },
+    {
+      "scene": "Kaçış",
+      "text": "Kapıdan uzak, dışarıdalar. Kelepçeyi aç. “Olmaz.” “Söyledikleri kişi değilim. Méndez’in seni almasına izin vermeliydim.” Depoda arama. Lucia sesini duyunca rahatlar, Jason’ı hapiste sanıyordur. “Silahı bırak. Sizdenim.” “Değilsin.” Hamlet’te kaçak mahkûm: silahlı, ajite, Hispanik kadın. Giriş çıkış kapalı."
+    },
+    {
+      "scene": "Avukat",
+      "text": "Jason konuşamaz. Abe ne olduğunu sorunca “Daha açık söyle, tatlım. Bunu bütün gün duyuyorum.” Jason hapistedir. Abe vekilliği sürdüremez. Eski avukat olarak teslim olun der. “Siktir git.”"
+    }
+  ],
+  "The End of the Road": [
+    {
+      "scene": "Çatı",
+      "text": "“Ne yapıyor bu?” Gitmişler. Çok alçak. Silahları al. Geliyorlar. Giorgio helikoptere biniyor."
+    },
+    {
+      "scene": "Vinç",
+      "text": "Lucia garajdadır, sıkışmıştır. “Kıpırdama, geliyorum.” Asansör parçalanmış olmalı. Aşağı inmenin yolunu bulun. “Daha bitmedi.”"
+    },
+    {
+      "scene": "Kaçış",
+      "text": "Asansör iniyor, bekle. Sahanın gerisini arayın. Bir şeyler ters. “Onlar değildi.” Şüpheliler bölgede. “Yap şunu.”"
+    },
+    {
+      "scene": "Dosyalar",
+      "text": "“Kimi bulduk.” “Yolumdan çekil.” “Sonunda. Hadi.” “Hayır. Mümkün değil.”"
+    }
+  ],
+  "Get Shirley's Rum": [
+    {
+      "scene": "Tezgah",
+      "text": "Shirley Baker’ın parasını peşin ödediği paketi almaya gidersin. Tezgâhtar önce başkasının malı der. Paranın ödendiğini, senin sadece teslim aldığını söyleyince “Ne yapıyorsun, bırak şunu” diye bağırır. Arkaya geçme: orada sana ait bir şey yoktur."
+    }
+  ],
+  "Clean Up After Donnie": [
+    {
+      "scene": "Balıkçı noktası",
+      "text": "Bataklıkta beyaz bir timsah vardır; “şu mal kadar beyaz.” Şehirden uzak olduğun söylenir, çekip gitmen istenir. Paket senindir. Yaklaşanı timsah yer. “Yeterince naziktim. Bugün ölmek istiyor musun?”"
+    }
+  ],
+  "Take Out Kitty Litter": [
+    {
+      "scene": "Laboratuvar",
+      "text": "Tyrone içeridekilerle konuşup onları oyalayacak. Sen arkadan laboratuvarı ararsın, hattı açık tutarsın. İçerideki işçi sadece burada çalıştığını, ne olduğunu bilmediğini söyler. Yer Kitty Litter kokar. Adını hiç duymadığını iddia eder."
+    }
+  ],
+  "Dodos Rising": [
+    {
+      "scene": "Baskın",
+      "text": "Sokakta anons vardır: bölgede bir furry dolaşıyor, evde kalın, evcil hayvanınızın yerine başkası konmuş olabilir. Tilki yere yatırılır, pençeler havada, tutuklusun. Leonida’da furry’lik yasaktır; eyalet dışından gelen bunu bilmez. “Buradan arabayla çıkınca konuşuruz.”"
+    }
+  ],
+  "Skunk Apeology 101": [
+    {
+      "scene": "Gece baskını",
+      "text": "Kirk, Bay Mangrove’a gece baskını, gerekirse havadan saldırı planlar. “Kaçış yok. Bölgesini de hareketini de biliyorum.” Heykellerle elini belli etmiş, her yerde olmadığını göstermiştir. Bölgesi ancak öfkesi ve kokusu kadar uzağa gider."
+    }
+  ],
+  "The Final Flush": [
+    {
+      "scene": "Kanalizasyon",
+      "text": "Ocean Beach’te pankartlı uçağın yanında buluşursunuz. Merle, arıtma tesisindeki büyük hazneye girdiğini ve seni sifonu çekerek yolladığını söyler. Andrew Node’un evine düşüp düşmediğini sorar. Düşmediysen o iz bitmiştir."
+    }
+  ]
+}
