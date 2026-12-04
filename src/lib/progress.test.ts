@@ -10,6 +10,7 @@ import { gta6Achievements } from '../config/games/gta6/achievements'
 import { gta6Characters } from '../config/games/gta6/characters'
 import gta6Checklist from '../config/games/gta6/checklist.json'
 import { markerDescription, markerTitle } from '../i18n/markerText'
+import { narrationLines } from './narrationLines'
 import { weightedCompletion } from './checklist'
 import { parseBackup } from './backup'
 import { chooseProgressCopy } from './idbStorage'
@@ -259,6 +260,7 @@ test('story missions with recorded dialogue keep a Turkish scene narration', asy
     const names = new Set<string>()
     for (const scene of scenes) {
       assert.ok(scene.scene.trim() && scene.text.trim(), title)
+      assert.ok(narrationLines(scene.text).length, `${title} ${scene.scene}`)
       assert.ok(!names.has(scene.scene), `${title} ${scene.scene}`)
       names.add(scene.scene)
     }
@@ -266,6 +268,10 @@ test('story missions with recorded dialogue keep a Turkish scene narration', asy
   const fishing = narration['Gone Fishing'].map((scene) => scene.text).join(' ')
   assert.match(fishing, /Donnie/)
   assert.match(fishing, /Lucia/)
+  const spoken = narrationLines('Jason “Donnie, orada mısın?” Donnie “Manatee One.”')
+  assert.equal(spoken[0]?.who, 'Jason')
+  assert.equal(spoken[1]?.who, 'Donnie')
+  assert.equal(narrationLines(narration['Gone Fishing'][0].text).some((line) => line.who === 'Donnie'), true)
   assert.match(narration['The Cartel Heist'].map((scene) => scene.text).join(' '), /Nicole/)
 })
 

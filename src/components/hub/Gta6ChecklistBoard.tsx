@@ -13,6 +13,7 @@ import { useCompanionStore } from '@/store/useCompanionStore'
 import { useI18n } from '@/i18n/provider'
 import { checklistDetail } from '@/i18n/checklistText'
 import { missionStepTr } from '@/i18n/missionStepTr'
+import { NarrationLines } from './NarrationLines'
 import missionFacts from '@/config/games/gta6/missionFacts.json'
 import missionNarration from '@/config/games/gta6/missionNarration.json'
 import missionTalks from '@/config/games/gta6/missionTalks.json'
@@ -47,7 +48,7 @@ function MissionBrief({ title, tr, summary }: { title: string; tr: boolean; summ
     <p className="text-slate-300">Anlatım</p>
     {narration.map((scene) => <div key={scene.scene}>
       <p className="text-slate-300">{scene.scene}</p>
-      <p>{scene.text}</p>
+      <NarrationLines text={scene.text} />
     </div>)}
   </div> : null
   if (!fact) return <div className="space-y-2 pt-1"><p>{summary}</p>{narrationBlock}</div>
