@@ -10,6 +10,9 @@ import { communityCategories, communityMarkers } from './community'
 import { applyVehicleCorrections } from './vehicleCorrections'
 import { addReviewedDiscoveries } from './reviewedDiscoveries'
 import { applyCatalogRefresh } from './catalogRefresh'
+import { applyLootBoxDirections } from './lootBoxDirections'
+import { applyPlacementNotes } from './placementNotes'
+import { applyGtabaseSync } from './gtabaseSync'
 import { deduplicateGta6Pins } from './deduplication'
 import { addReviewedVariants } from './extraVariants'
 
@@ -40,7 +43,7 @@ export const gta6 = defineGame({
   maxZoom: 17,
   maxNativeZoom: 16,
   categories: [...GTA6_STORY_CATEGORIES, ...communityCategories, ...gta6Categories],
-  markers: applyMysteryGuides(deduplicateGta6Pins(gta6Catalog)),
+  markers: applyGtabaseSync(applyPlacementNotes(applyLootBoxDirections(applyMysteryGuides(deduplicateGta6Pins(gta6Catalog))))),
   geography: gta6Geography,
   styles: [
     {

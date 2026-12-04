@@ -1,0 +1,1728 @@
+{
+  "notes": {
+    "gta6-community-city-town-001": {
+      "en": "The main city of Leonida, inspired by Miami, from the art deco hotels of Ocean Beach through Little Cuba to the port.",
+      "tr": "Leonida'nın ana kenti. Miami örnek alınmış; Ocean Beach'in art deco otellerinden Little Cuba ve limana kadar uzanır.",
+      "sourceId": "city-town-001",
+      "feature": "city-town"
+    },
+    "gta6-community-city-town-002": {
+      "en": "A beach area in Vice-Dale County, next to Vice City.",
+      "tr": "Vice-Dale County'de bir plaj bölgesi. Vice City yanında.",
+      "sourceId": "city-town-002",
+      "feature": "city-town"
+    },
+    "gta6-community-city-town-003": {
+      "en": "A small island in Vice-Dale County.",
+      "tr": "Vice-Dale County'de bir küçük ada. Esin kaynağı: Miami'deki Virginia Key.",
+      "sourceId": "city-town-003",
+      "feature": "city-town"
+    },
+    "gta6-community-city-town-004": {
+      "en": "A town in Vice-Dale County.",
+      "tr": "Vice-Dale County'de bir kasaba. Homestead, Florida örnek alınmış.",
+      "sourceId": "city-town-004",
+      "feature": "city-town"
+    },
+    "gta6-community-city-town-005": {
+      "en": "A town in Mariana County.",
+      "tr": "Mariana County'de bir kasaba. Esin kaynağı: Naples ve Sebring.",
+      "sourceId": "city-town-005",
+      "feature": "city-town"
+    },
+    "gta6-community-city-town-006": {
+      "en": "A town in the Leonida Keys, inspired by Key Largo. Jason's stilt house is here.",
+      "tr": "Leonida Keys'te bir kasaba. Esin kaynağı: Key Largo. Jason'ın ayaklı evi burada.",
+      "sourceId": "city-town-006",
+      "feature": "city-town"
+    },
+    "gta6-community-city-town-007": {
+      "en": "A town in Mariana County.",
+      "tr": "Mariana County'de bir kasaba. Ultimate Edition'daki Paradise Garage burada. Esin kaynağı: Cedar Key.",
+      "sourceId": "city-town-007",
+      "feature": "city-town"
+    },
+    "gta6-community-city-town-010": {
+      "en": "A town in Leonard County, in the north east of Leonida.",
+      "tr": "Leonard County'de bir kasaba. Leonida'nın kuzeydoğusunda Esin kaynağı: Pembroke Pines ve Fort Lauderdale.",
+      "sourceId": "city-town-010",
+      "feature": "city-town"
+    },
+    "gta6-community-landmark-004": {
+      "en": "A race track near Port Gellhorn, inspired by Sebring International Raceway.",
+      "tr": "Port Gellhorn yakınında bir yarış pisti. Esin kaynağı: Sebring International Raceway.",
+      "sourceId": "landmark-004",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-005": {
+      "en": "The large lake in central Leonida, next to Ambrosia. It stands in for Lake Okeechobee.",
+      "tr": "Leonida'nın ortasında, Ambrosia'nın yanında büyük göl. Karşılığı Lake Okeechobee.",
+      "sourceId": "landmark-005",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-006": {
+      "en": "The prison where Lucia served time before the story begins.",
+      "tr": "Hikâye başlamadan önce Lucia'nın yattığı hapishane.",
+      "sourceId": "landmark-006",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-007": {
+      "en": "The hotel from GTA Vice City is back, on Shore Drive in Ocean Beach.",
+      "tr": "GTA Vice City'deki otel burada, Ocean Beach'te Shore Drive üzerinde.",
+      "sourceId": "landmark-007",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-009": {
+      "en": "Vice City port, based on PortMiami.",
+      "tr": "Vice City limanı. PortMiami örnek alınmış.",
+      "sourceId": "landmark-009",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-013": {
+      "en": "A shopping mall in Waning Sands, Leonard County.",
+      "tr": "Leonard County, Waning Sands'ta bir alışveriş merkezi.",
+      "sourceId": "landmark-013",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-021": {
+      "en": "A marine park in Catalan Key.",
+      "tr": "Catalan Key'de bir deniz parkı.",
+      "sourceId": "landmark-021",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-022": {
+      "en": "A muddy, off-road park.",
+      "tr": "Çamurlu arazi parkı. Esin kaynağı: Redneck Mud Park.",
+      "sourceId": "landmark-022",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-024": {
+      "en": "The lighthouse on Catalan Key.",
+      "tr": "Catalan Key'de deniz feneri.",
+      "sourceId": "landmark-024",
+      "feature": "landmark"
+    },
+    "gta6-community-marina-001": {
+      "en": "A marina club in Key Lento, Leonida Keys.",
+      "tr": "Leonida Keys, Key Lento'da bir marina kulübü.",
+      "sourceId": "marina-001",
+      "feature": "marinas"
+    },
+    "gta6-community-bar-001": {
+      "en": "A bar in Crosstown, Vice City.",
+      "tr": "Vice City, Crosstown'da bir bar.",
+      "sourceId": "bar-001",
+      "feature": "bar"
+    },
+    "gta6-community-police-station-001": {
+      "en": "Vice Beach police department, on Shorefront Avenue in Ocean Beach.",
+      "tr": "Vice Beach polis merkezi. Ocean Beach'te Shorefront Avenue üzerinde.",
+      "sourceId": "police-station-001",
+      "feature": "police-station"
+    },
+    "gta6-community-police-station-002": {
+      "en": "The police department of Ambrosia.",
+      "tr": "Ambrosia polis merkezi.",
+      "sourceId": "police-station-002",
+      "feature": "police-station"
+    },
+    "gta6-community-fire-station-001": {
+      "en": "A fire rescue station in Vice City.",
+      "tr": "Vice City'de bir itfaiye.",
+      "sourceId": "fire-station-001",
+      "feature": "fire-station"
+    },
+    "gta6-community-food-and-drink-003": {
+      "en": "A restaurant in La Perle, Vice City.",
+      "tr": "Vice City, La Perle'de bir restoran.",
+      "sourceId": "food-and-drink-003",
+      "feature": "food-and-drink"
+    },
+    "gta6-community-food-and-drink-004": {
+      "en": "A restaurant in Watson Bay.",
+      "tr": "Watson Bay'de bir restoran.",
+      "sourceId": "food-and-drink-004",
+      "feature": "food-and-drink"
+    },
+    "gta6-community-food-and-drink-005": {
+      "en": "A shrimp shack in Port Gellhorn.",
+      "tr": "Port Gellhorn'da bir karides barakası.",
+      "sourceId": "food-and-drink-005",
+      "feature": "food-and-drink"
+    },
+    "gta6-community-food-and-drink-006": {
+      "en": "A restaurant in Port Gellhorn.",
+      "tr": "Port Gellhorn'da bir restoran.",
+      "sourceId": "food-and-drink-006",
+      "feature": "food-and-drink"
+    },
+    "gta6-community-food-and-drink-007": {
+      "en": "A restaurant on Ocean Beach, Vice Beach.",
+      "tr": "Vice Beach, Ocean Beach'ta bir restoran.",
+      "sourceId": "food-and-drink-007",
+      "feature": "food-and-drink"
+    },
+    "gta6-community-food-and-drink-008": {
+      "en": "A seafood restaurant on Shore Drive, Ocean Beach.",
+      "tr": "Ocean Beach, Shore Drive'de bir deniz ürünleri restoranı.",
+      "sourceId": "food-and-drink-008",
+      "feature": "food-and-drink"
+    },
+    "gta6-community-food-and-drink-009": {
+      "en": "A restaurant on Shore Drive, Ocean Beach.",
+      "tr": "Ocean Beach, Shore Drive'de bir restoran.",
+      "sourceId": "food-and-drink-009",
+      "feature": "food-and-drink"
+    },
+    "gta6-community-landmark-027": {
+      "en": "A roadside stop in Key Lento.",
+      "tr": "Key Lento'da bir yol kenarı durağı.",
+      "sourceId": "landmark-027",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-028": {
+      "en": "A tower on Catalan Boulevard, Bayside, Vice City.",
+      "tr": "Vice City, Catalan Boulevard'da, Bayside'de bir kule.",
+      "sourceId": "landmark-028",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-029": {
+      "en": "An office tower in Downtown Vice City.",
+      "tr": "Downtown Vice City'de bir ofis kulesi.",
+      "sourceId": "landmark-029",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-030": {
+      "en": "An office tower on Catalan Boulevard, Downtown Vice City.",
+      "tr": "Downtown Vice City, Catalan Boulevard'da bir ofis kulesi.",
+      "sourceId": "landmark-030",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-031": {
+      "en": "An office tower in Downtown Vice City.",
+      "tr": "Downtown Vice City'de bir ofis kulesi.",
+      "sourceId": "landmark-031",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-032": {
+      "en": "The ballet and opera house on Catalan Boulevard, Bayside, Vice City.",
+      "tr": "Vice City, Catalan Boulevard'da, Bayside'de bir bale ve opera binası.",
+      "sourceId": "landmark-032",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-033": {
+      "en": "A building in Little Cuba, Vice City.",
+      "tr": "Vice City, Little Cuba'da bir bina.",
+      "sourceId": "landmark-033",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-035": {
+      "en": "A bridge in Port Gellhorn.",
+      "tr": "Port Gellhorn'da bir köprü.",
+      "sourceId": "landmark-035",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-036": {
+      "en": "The bridge to Star Island, Vice-Dale County.",
+      "tr": "Star Island, Vice-Dale County'a giden köprü.",
+      "sourceId": "landmark-036",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-037": {
+      "en": "A bridge on the Rialto Islands.",
+      "tr": "Rialto Islands'ta bir köprü.",
+      "sourceId": "landmark-037",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-038": {
+      "en": "The bridge of Catalan Boulevard, Vice City.",
+      "tr": "Catalan Boulevard, Vice City köprü.",
+      "sourceId": "landmark-038",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-039": {
+      "en": "The roadhouse sign in Port Gellhorn.",
+      "tr": "Port Gellhorn'da bir yol lokantası tabelası.",
+      "sourceId": "landmark-039",
+      "feature": "landmark"
+    },
+    "gta6-community-marina-002": {
+      "en": "The Ultimate Edition Shitzu Squalo is docked here.",
+      "tr": "Ultimate Edition'daki Shitzu Squalo burada bağlı.",
+      "sourceId": "marina-002",
+      "feature": "marinas"
+    },
+    "gta6-community-hospital-001": {
+      "en": "A hospital in Vice Beach.",
+      "tr": "Vice Beach'ta bir hastane.",
+      "sourceId": "hospital-001",
+      "feature": "hospital"
+    },
+    "gta6-community-safehouse-004": {
+      "en": "A hotel in Washington Beach, Vice Beach.",
+      "tr": "Vice Beach, Washington Beach'ta bir otel. İçine girilebiliyor.",
+      "sourceId": "safehouse-004",
+      "feature": "landmark"
+    },
+    "gta6-community-marina-003": {
+      "en": "A marina in Ocean Beach, Vice Beach.",
+      "tr": "Vice Beach, Ocean Beach'ta bir marina.",
+      "sourceId": "marina-003",
+      "feature": "marinas"
+    },
+    "gta6-community-public-transport-004": {
+      "en": "A metromover station in Salton, Vice City.",
+      "tr": "Vice City, Salton'da bir metromover istasyonu.",
+      "sourceId": "public-transport-004",
+      "feature": "public-transport"
+    },
+    "gta6-community-police-station-003": {
+      "en": "A police station in Port Gellhorn.",
+      "tr": "Port Gellhorn'da bir polis karakolu.",
+      "sourceId": "police-station-003",
+      "feature": "police-station"
+    },
+    "gta6-community-marina-004": {
+      "en": "A marina in Key Lento.",
+      "tr": "Key Lento'da bir marina.",
+      "sourceId": "marina-004",
+      "feature": "marinas"
+    },
+    "gta6-community-marina-005": {
+      "en": "A marina in Key Lento.",
+      "tr": "Key Lento'da bir marina.",
+      "sourceId": "marina-005",
+      "feature": "marinas"
+    },
+    "gta6-community-public-transport-005": {
+      "en": "Vice City's main airport (VCIA), at the control tower.",
+      "tr": "Vice City ana havalimanı (VCIA). Nokta kontrol kulesi.",
+      "sourceId": "public-transport-005",
+      "feature": "airports"
+    },
+    "gta6-community-marina-006": {
+      "en": "A marina in Shoreline, Vice City.",
+      "tr": "Vice City, Shoreline'de bir marina.",
+      "sourceId": "marina-006",
+      "feature": "marinas"
+    },
+    "gta6-community-public-transport-006": {
+      "en": "A train station in Ambrosia.",
+      "tr": "Ambrosia'da bir tren istasyonu. Oyun içi tam noktası henüz doğrulanmadı.",
+      "sourceId": "public-transport-006",
+      "feature": "public-transport"
+    },
+    "gta6-community-fence-003": {
+      "en": "A pawn shop in Salton, Vice City.",
+      "tr": "Vice City, Salton'da bir rehinci dükkânı.",
+      "sourceId": "fence-003",
+      "feature": "fence"
+    },
+    "gta6-community-marina-007": {
+      "en": "A marina in Bayside, Vice City.",
+      "tr": "Vice City, Bayside'de bir marina.",
+      "sourceId": "marina-007",
+      "feature": "marinas"
+    },
+    "gta6-community-public-transport-011": {
+      "en": "An airfield in Ambrosia.",
+      "tr": "Ambrosia'da bir havaalanı.",
+      "sourceId": "public-transport-011",
+      "feature": "airports"
+    },
+    "gta6-community-public-transport-012": {
+      "en": "An airfield in Kelly County.",
+      "tr": "Kelly County'de bir havaalanı.",
+      "sourceId": "public-transport-012",
+      "feature": "airports"
+    },
+    "gta6-community-public-transport-013": {
+      "en": "An airfield in Port Gellhorn.",
+      "tr": "Port Gellhorn'da bir havaalanı.",
+      "sourceId": "public-transport-013",
+      "feature": "airports"
+    },
+    "gta6-community-public-transport-014": {
+      "en": "An airfield in Lummox County.",
+      "tr": "Lummox County'de bir havaalanı.",
+      "sourceId": "public-transport-014",
+      "feature": "airports"
+    },
+    "gta6-community-public-transport-015": {
+      "en": "An airport in Watson Bay.",
+      "tr": "Watson Bay'de bir havalimanı.",
+      "sourceId": "public-transport-015",
+      "feature": "airports"
+    },
+    "gta6-community-public-transport-016": {
+      "en": "An airfield in Mariana County.",
+      "tr": "Mariana County'de bir havaalanı.",
+      "sourceId": "public-transport-016",
+      "feature": "airports"
+    },
+    "gta6-community-public-transport-017": {
+      "en": "An airfield in Leonard County.",
+      "tr": "Leonard County'de bir havaalanı.",
+      "sourceId": "public-transport-017",
+      "feature": "airports"
+    },
+    "gta6-community-public-transport-018": {
+      "en": "An airfield in Sundown, Waning Sands.",
+      "tr": "Waning Sands, Sundown'da bir havaalanı.",
+      "sourceId": "public-transport-018",
+      "feature": "airports"
+    },
+    "gta6-community-public-transport-019": {
+      "en": "An airfield in Mariana County.",
+      "tr": "Mariana County'de bir havaalanı.",
+      "sourceId": "public-transport-019",
+      "feature": "airports"
+    },
+    "gta6-community-hospital-002": {
+      "en": "A hospital in Southside, Vice City.",
+      "tr": "Vice City, Southside'de bir hastane.",
+      "sourceId": "hospital-002",
+      "feature": "hospital"
+    },
+    "gta6-community-marina-008": {
+      "en": "A marina in Buckskin.",
+      "tr": "Buckskin'de bir marina.",
+      "sourceId": "marina-008",
+      "feature": "marinas"
+    },
+    "gta6-community-public-transport-020": {
+      "en": "A train station in Capri.",
+      "tr": "Capri'de bir tren istasyonu.",
+      "sourceId": "public-transport-020",
+      "feature": "public-transport"
+    },
+    "gta6-community-public-transport-021": {
+      "en": "A train station in Waning Sands.",
+      "tr": "Waning Sands'ta bir tren istasyonu.",
+      "sourceId": "public-transport-021",
+      "feature": "public-transport"
+    },
+    "gta6-community-police-station-004": {
+      "en": "A police station in Tequesta, Vice City.",
+      "tr": "Vice City, Tequesta'da bir polis karakolu.",
+      "sourceId": "police-station-004",
+      "feature": "police-station"
+    },
+    "gta6-community-public-transport-024": {
+      "en": "A train station in Belville.",
+      "tr": "Belville'de bir tren istasyonu. Oyun içi tam noktası henüz doğrulanmadı.",
+      "sourceId": "public-transport-024",
+      "feature": "public-transport"
+    },
+    "gta6-community-public-transport-025": {
+      "en": "A train station in Vice-Dale County.",
+      "tr": "Vice-Dale County'de bir tren istasyonu. Oyun içi tam noktası henüz doğrulanmadı.",
+      "sourceId": "public-transport-025",
+      "feature": "public-transport"
+    },
+    "gta6-community-bar-003": {
+      "en": "A bar in Vice City.",
+      "tr": "Vice City'de bir bar.",
+      "sourceId": "bar-003",
+      "feature": "bar"
+    },
+    "gta6-community-marina-009": {
+      "en": "A marina in Peacock Bay, Vice City.",
+      "tr": "Vice City, Peacock Bay'de bir marina.",
+      "sourceId": "marina-009",
+      "feature": "marinas"
+    },
+    "gta6-community-hospital-003": {
+      "en": "A hospital in Rockridge, Vice City.",
+      "tr": "Vice City, Rockridge'de bir hastane.",
+      "sourceId": "hospital-003",
+      "feature": "hospital"
+    },
+    "gta6-community-marina-010": {
+      "en": "A marina in Goose Key.",
+      "tr": "Goose Key'de bir marina.",
+      "sourceId": "marina-010",
+      "feature": "marinas"
+    },
+    "gta6-community-marina-011": {
+      "en": "A marina in Vice Beach.",
+      "tr": "Vice Beach'ta bir marina.",
+      "sourceId": "marina-011",
+      "feature": "marinas"
+    },
+    "gta6-community-police-station-005": {
+      "en": "A police station in Waning Sands.",
+      "tr": "Waning Sands'ta bir polis karakolu.",
+      "sourceId": "police-station-005",
+      "feature": "police-station"
+    },
+    "gta6-community-public-transport-029": {
+      "en": "A train station in Salton, Vice City.",
+      "tr": "Vice City, Salton'da bir tren istasyonu.",
+      "sourceId": "public-transport-029",
+      "feature": "public-transport"
+    },
+    "gta6-community-public-transport-030": {
+      "en": "A metro station in Salton, Vice City.",
+      "tr": "Vice City, Salton'da bir metro istasyonu.",
+      "sourceId": "public-transport-030",
+      "feature": "public-transport"
+    },
+    "gta6-community-public-transport-031": {
+      "en": "A metromover station in Salton, Vice City.",
+      "tr": "Vice City, Salton'da bir metromover istasyonu.",
+      "sourceId": "public-transport-031",
+      "feature": "public-transport"
+    },
+    "gta6-community-public-transport-032": {
+      "en": "A train station in Draper Island.",
+      "tr": "Draper Island'da bir tren istasyonu.",
+      "sourceId": "public-transport-032",
+      "feature": "public-transport"
+    },
+    "gta6-community-food-and-drink-012": {
+      "en": "A restaurant in Downtown, Vice City.",
+      "tr": "Vice City, Downtown'da bir restoran.",
+      "sourceId": "food-and-drink-012",
+      "feature": "food-and-drink"
+    },
+    "gta6-community-hidden-package-002": {
+      "en": "Underwater shipwreck. A side mission for Kenton sends you here.",
+      "tr": "Sualtı enkazı. Kenton'un yan görevi buraya yönlendiriyor.",
+      "sourceId": "hidden-package-002",
+      "feature": "shipwreck"
+    },
+    "gta6-community-landmark-040": {
+      "en": "The Bay Harbor Butcher's home.",
+      "tr": "Bay Harbor Kasabı'nın evi.",
+      "sourceId": "landmark-040",
+      "feature": "landmark"
+    },
+    "gta6-community-landmark-041": {
+      "en": "Stands in for the Seven Mile Bridge in the Florida Keys, including a stretch of the old unused bridge beside it.",
+      "tr": "Florida Keys'teki Seven Mile Bridge örnek alınmış. Yanında eski, kullanılmayan köprünün bir parçası da var.",
+      "sourceId": "landmark-041",
+      "feature": "landmark"
+    },
+    "gta6-community-vehicle-spawn-002": {
+      "en": "F-16 hangar. A fighter jet is parked here.",
+      "tr": "F-16 hangarı. Burada bir savaş jeti duruyor.",
+      "sourceId": "vehicle-spawn-002",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-weapon-spawn-001": {
+      "en": "At the top of the tower beside the building.",
+      "tr": "Binanın yanındaki kulenin tepesinde.",
+      "sourceId": "weapon-spawn-001",
+      "feature": "weapon-spawn"
+    },
+    "gta6-community-weapon-spawn-002": {
+      "en": "Silenced pistol in the deck hatch of the Derelict Spy Vessel, at the south end of the south-east Permit Keys island.",
+      "tr": "Susturuculu tabanca. Permit Keys'in güneydoğu adasının güney ucundaki Derelict Spy Vessel enkazında, güverte kapağının içinde.",
+      "sourceId": "weapon-spawn-002",
+      "feature": "unique-weapon"
+    },
+    "gta6-community-message-bottle-001": {
+      "en": "On the east side of the small hill, on the south part of the island.",
+      "tr": "Adanın güneyinde, küçük tepenin doğu yamacında.",
+      "sourceId": "message-bottle-001",
+      "feature": "message-bottle"
+    },
+    "gta6-community-hidden-package-016": {
+      "en": "Up the ramp in the shack with the UV bug zapper, on the floor.",
+      "tr": "UV böcek lambalı barakada, rampanın üstünde, yerde.",
+      "sourceId": "hidden-package-016",
+      "feature": "hidden-packages"
+    },
+    "gta6-community-safe-042": {
+      "en": "The safe is in the liquor-store office, with about $1,000. The code changes every game.",
+      "tr": "İçki dükkânının arka ofisindeki kasada yaklaşık 1.000 dolar var. Kod her oyunda değişir.",
+      "sourceId": "safe-042",
+      "feature": "safe"
+    },
+    "gta6-community-safe-041": {
+      "en": "Safe code reported as 44017. It can change each game.",
+      "tr": "Kasa kodu kaynakta 44017 geçiyor. Kod her oyunda değişebilir.",
+      "sourceId": "safe-041",
+      "feature": "safe"
+    },
+    "gta6-community-standout-vehicle-086": {
+      "en": "In the garage of a house on Vespucci Island, Rialto Islands.",
+      "tr": "Vice City açıklarındaki Rialto Adaları'nda, Vespucci Adası'ndaki bir evin garajında.",
+      "sourceId": "standout-vehicle-086",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-meteorite-006": {
+      "en": "A collectible meteorite piece at the tourist camp.",
+      "tr": "Turist kampındaki toplanabilir meteor parçası.",
+      "sourceId": "meteorite-006",
+      "feature": "meteorite"
+    },
+    "gta6-community-weapon-spawn-006": {
+      "en": "Inside the warehouse behind the pawn shop.",
+      "tr": "Rehinci dükkânının arkasındaki deponun içinde.",
+      "sourceId": "weapon-spawn-006",
+      "feature": "unique-weapon"
+    },
+    "gta6-community-parachuting-002": {
+      "en": "On top of the radio tower.",
+      "tr": "Radyo kulesinin tepesinde.",
+      "sourceId": "parachuting-002",
+      "feature": "parachuting"
+    },
+    "gta6-community-standout-vehicle-087": {
+      "en": "A red 1964 Invetero Coquette can be found here.",
+      "tr": "Burada kırmızı bir 1964 Invetero Coquette durabiliyor.",
+      "sourceId": "standout-vehicle-087",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-standout-vehicle-090": {
+      "en": "Set: Blinged Up. Outside a restaurant in Ocean Beach.",
+      "tr": "Set: Blinged Up. Ocean Beach'ta bir restoranın dışında.",
+      "sourceId": "standout-vehicle-090",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-meteorite-011": {
+      "en": "Directly under the middle of the metal structure.",
+      "tr": "Metal yapının tam ortasının hemen altında.",
+      "sourceId": "meteorite-011",
+      "feature": "meteorite"
+    },
+    "gta6-community-weapon-spawn-011": {
+      "en": "At the top of the tower, in a corner.",
+      "tr": "Kulenin tepesinde, bir köşede.",
+      "sourceId": "weapon-spawn-011",
+      "feature": "weapon-spawn"
+    },
+    "gta6-community-fire-station-008": {
+      "en": "Fire station at Vice City International Airport.",
+      "tr": "Vice City Uluslararası Havalimanı itfaiyesi.",
+      "sourceId": "fire-station-008",
+      "feature": "fire-station"
+    },
+    "gta6-community-fire-station-009": {
+      "en": "Port Gellhorn fire station.",
+      "tr": "Port Gellhorn itfaiyesi.",
+      "sourceId": "fire-station-009",
+      "feature": "fire-station"
+    },
+    "gta6-community-random-event-018": {
+      "en": "Help push the van out of the mud. Leave the door shut: a tiger is inside.",
+      "tr": "Çamura saplanmış minibüsü itmene yardım eder. Kapısını açma: içinde bir kaplan var.",
+      "sourceId": "random-event-018",
+      "feature": "random-event"
+    },
+    "gta6-community-hidden-package-023": {
+      "en": "Two bags of cocaine, about $640 together.",
+      "tr": "İki torba kokain, toplam yaklaşık 640 dolar.",
+      "sourceId": "hidden-package-023",
+      "feature": "hidden-packages"
+    },
+    "gta6-community-weapon-spawn-014": {
+      "en": "In the main building connected to the pier.",
+      "tr": "İskeleye bağlı ana binanın içinde.",
+      "sourceId": "weapon-spawn-014",
+      "feature": "unique-weapon"
+    },
+    "gta6-community-random-event-022": {
+      "en": "The Witch of the Swamp talks about the swamp and asks you to return a few days later.",
+      "tr": "Bataklık Cadısı bataklığı anlatır ve birkaç gün sonra yine gelmeni ister.",
+      "sourceId": "random-event-022",
+      "feature": "random-event"
+    },
+    "gta6-community-meteorite-013": {
+      "en": "Under an overturned wooden dinghy on the beach, near the half-sunken boat.",
+      "tr": "Plajda, ters dönmüş ahşap sandalın altında. Yarı batmış teknenin yakınında.",
+      "sourceId": "meteorite-013",
+      "feature": "meteorite"
+    },
+    "gta6-community-random-event-023": {
+      "en": "A gunshot leads to two arguing hunters. They ask for a ride to the Hamlet hospital.",
+      "tr": "Bir silah sesinden sonra tartışan iki avcı çıkar. Seni Hamlet hastanesine bırakmanı isterler.",
+      "sourceId": "random-event-023",
+      "feature": "random-event"
+    },
+    "gta6-community-weapon-spawn-017": {
+      "en": "Assault rifle on a 55-gallon drum.",
+      "tr": "55 galonluk varilin üstünde bir saldırı tüfeği.",
+      "sourceId": "weapon-spawn-017",
+      "feature": "weapon-spawn"
+    },
+    "gta6-community-standout-vehicle-091": {
+      "en": "Unique Declasse Akane in an anime wrap.",
+      "tr": "Anime kaplamalı eşsiz bir Declasse Akane.",
+      "sourceId": "standout-vehicle-091",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-standout-vehicle-092": {
+      "en": "An AE86 in collector condition.",
+      "tr": "Koleksiyon durumunda bir AE86.",
+      "sourceId": "standout-vehicle-092",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-random-event-028": {
+      "en": "A yard sale here includes an Arthur Morgan hat.",
+      "tr": "Burada bir garaj satışı var. Arasında bir Arthur Morgan şapkası duruyor.",
+      "sourceId": "random-event-028",
+      "feature": "random-event"
+    },
+    "gta6-community-magazine-037": {
+      "en": "At the grocery-store entrance.",
+      "tr": "Bakkalın girişinde.",
+      "sourceId": "magazine-037",
+      "feature": "magazine"
+    },
+    "gta6-community-magazine-038": {
+      "en": "At the grocery-store entrance.",
+      "tr": "Bakkalın girişinde.",
+      "sourceId": "magazine-038",
+      "feature": "magazine"
+    },
+    "gta6-community-weapon-spawn-021": {
+      "en": "At the Ammu-Nation entrance.",
+      "tr": "Ammu-Nation girişinde.",
+      "sourceId": "weapon-spawn-021",
+      "feature": "unique-weapon"
+    },
+    "gta6-community-vehicle-spawn-007": {
+      "en": "Randy's requested vehicle spawns here.",
+      "tr": "Randy'nin istediği araç burada beliriyor.",
+      "sourceId": "vehicle-spawn-007",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-magazine-035": {
+      "en": "Orca: A Whole Different Animal.",
+      "tr": "Orca: A Whole Different Animal.",
+      "sourceId": "magazine-035",
+      "feature": "magazine"
+    },
+    "gta6-community-safe-045": {
+      "en": "The combination is behind the painting. 731997 was reported and can change each game.",
+      "tr": "Şifre tablonun arkasında. Kaynakta 731997 geçiyor; kod her oyunda değişebilir.",
+      "sourceId": "safe-045",
+      "feature": "safe"
+    },
+    "gta6-community-hidden-package-027": {
+      "en": "Three or four bags of acid, about $300-450, behind the gas-station garage in the crater. Use Focus.",
+      "tr": "Kraterdeki benzinliğin garajının arkasında 3-4 torba asit, yaklaşık 300-450 dolar. Focus ile bak.",
+      "sourceId": "hidden-package-027",
+      "feature": "hidden-packages"
+    },
+    "gta6-community-standout-vehicle-094": {
+      "en": "Set: Race Bikes. By a residence in Wild Hog Point.",
+      "tr": "Set: Race Bikes. Wild Hog Point'te bir konutun yanında.",
+      "sourceId": "standout-vehicle-094",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-vehicle-spawn-009": {
+      "en": "A Western Sovereign 107 is behind the locked gate of the canoe and kayak rental.",
+      "tr": "Kano ve kayık kiralama yerinin kilitli kapısının arkasında bir Western Sovereign 107.",
+      "sourceId": "vehicle-spawn-009",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-magazine-039": {
+      "en": "On the bedroom shelves.",
+      "tr": "Yatak odasındaki raflarda.",
+      "sourceId": "magazine-039",
+      "feature": "magazine"
+    },
+    "gta6-community-waink-curiosity-037": {
+      "en": "On the table next to the entrance.",
+      "tr": "Girişin yanındaki masada.",
+      "sourceId": "waink-curiosity-037",
+      "feature": "magazine"
+    },
+    "gta6-community-safe-048": {
+      "en": "The house has a safe with a little cash and a gun.",
+      "tr": "Bu evde biraz nakit ve bir silah bulunan bir kasa var.",
+      "sourceId": "safe-048",
+      "feature": "safe"
+    },
+    "gta6-community-random-event-032": {
+      "en": "Two men on the garage.",
+      "tr": "Garajın üstünde iki adam.",
+      "sourceId": "random-event-032",
+      "feature": "random-event"
+    },
+    "gta6-community-magazine-043": {
+      "en": "In the magazine rack inside the gas-station shop.",
+      "tr": "Benzinlik marketindeki dergi rafında.",
+      "sourceId": "magazine-043",
+      "feature": "comics"
+    },
+    "gta6-community-meteorite-015": {
+      "en": "Under the bridge.",
+      "tr": "Köprünün altında.",
+      "sourceId": "meteorite-015",
+      "feature": "meteorite"
+    },
+    "gta6-community-random-event-039": {
+      "en": "Give him a cigarette and he shows a trick.",
+      "tr": "Sigara verirsen bir sigara numarası gösterir.",
+      "sourceId": "random-event-039",
+      "feature": "random-event"
+    },
+    "gta6-community-weapon-spawn-025": {
+      "en": "Revolver on the floor of a wrecked cabin in the Pelican Valley swamp.",
+      "tr": "Revolver. Pelican Valley bataklığının ortasındaki yıkık kulübenin yerinde.",
+      "sourceId": "weapon-spawn-025",
+      "feature": "unique-weapon"
+    },
+    "gta6-community-random-event-041": {
+      "en": "The woman from the GTA 6 trailer, on Mattia's yacht.",
+      "tr": "GTA 6 fragmanındaki kadın. Mattia'nın yatında.",
+      "sourceId": "random-event-041",
+      "feature": "random-event"
+    },
+    "gta6-community-standout-vehicle-099": {
+      "en": "Black Phoenix with a gold firebird on the hood.",
+      "tr": "Kaputunda altın bir anka olan siyah Phoenix.",
+      "sourceId": "standout-vehicle-099",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-weapon-spawn-027": {
+      "en": "Leaning on the railing of a wooden deck by the beach, next to a collectible card.",
+      "tr": "Plaj kenarındaki ahşap güvertenin korkuluğuna yaslı. Yanında bir koleksiyon kartı var.",
+      "sourceId": "weapon-spawn-027",
+      "feature": "weapon-spawn"
+    },
+    "gta6-community-weapon-spawn-028": {
+      "en": "Inside the trailer covered with antennas.",
+      "tr": "Antenlerle dolu karavanın içinde.",
+      "sourceId": "weapon-spawn-028",
+      "feature": "unique-weapon"
+    },
+    "gta6-community-landmark-042": {
+      "en": "Leonida's zoo, beside Downtown Vice City.",
+      "tr": "Leonida hayvanat bahçesi, Downtown Vice City'nin hemen yanında.",
+      "sourceId": "landmark-042",
+      "feature": "landmark"
+    },
+    "gta6-community-random-event-050": {
+      "en": "Two men have a stuck van. Opening it reveals a stolen tiger.",
+      "tr": "Sıkışmış bir minibüsü olan iki adam. Minibüsü açınca çalıntı bir kaplan çıkıyor.",
+      "sourceId": "random-event-050",
+      "feature": "random-event"
+    },
+    "gta6-community-vehicle-spawn-010": {
+      "en": "Orange Pfister Neon in this driveway.",
+      "tr": "Bu evin giriş yolunda park halinde turuncu bir Pfister Neon.",
+      "sourceId": "vehicle-spawn-010",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-hospital-004": {
+      "en": "Hospital in Belville.",
+      "tr": "Belville'de hastane.",
+      "sourceId": "hospital-004",
+      "feature": "hospital"
+    },
+    "gta6-community-fire-station-012": {
+      "en": "Fire station in Ambrosia.",
+      "tr": "Ambrosia'da itfaiye.",
+      "sourceId": "fire-station-012",
+      "feature": "fire-station"
+    },
+    "gta6-community-weapon-spawn-029": {
+      "en": "Grenade launcher in the alley behind the shops.",
+      "tr": "Dükkânların arkasındaki sokakta bombaatar.",
+      "sourceId": "weapon-spawn-029",
+      "feature": "weapon-spawn"
+    },
+    "gta6-community-helipad-001": {
+      "en": "Helipad of the medical center in Ambrosia.",
+      "tr": "Ambrosia'daki sağlık merkezinin helipadı.",
+      "sourceId": "helipad-001",
+      "feature": "helipads"
+    },
+    "gta6-community-fire-station-014": {
+      "en": "Station 69.",
+      "tr": "69. istasyon.",
+      "sourceId": "fire-station-014",
+      "feature": "fire-station"
+    },
+    "gta6-community-weapon-spawn-030": {
+      "en": "On the Ambrosia tower roof, next to the Immigrantasma (Blue) card.",
+      "tr": "Ambrosia'daki kulenin çatısında, Immigrantasma (Mavi) kartının yanında.",
+      "sourceId": "weapon-spawn-030",
+      "feature": "weapon-spawn"
+    },
+    "gta6-community-hidden-package-042": {
+      "en": "On the ground in the corner between two trees, left of the fire hydrant.",
+      "tr": "İki ağacın arasındaki köşede, yangın musluğunun solunda, yerde.",
+      "sourceId": "hidden-package-042",
+      "feature": "cocaine-flamingos"
+    },
+    "gta6-community-weapon-spawn-031": {
+      "en": "Compact pistol on the roof of the 24/7 store in Key Lento.",
+      "tr": "Key Lento'daki 24/7 marketin çatısında kompakt tabanca.",
+      "sourceId": "weapon-spawn-031",
+      "feature": "weapon-spawn"
+    },
+    "gta6-community-standout-vehicle-101": {
+      "en": "Set: Leonida Man. At a luxury residence in Starfish Island.",
+      "tr": "Set: Leonida Man. Starfish Island'da bir lüks konutun yanında.",
+      "sourceId": "standout-vehicle-101",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-102": {
+      "en": "Purple Infernus beside the building.",
+      "tr": "Binanın yan tarafında mor bir Infernus.",
+      "sourceId": "standout-vehicle-102",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-magazine-046": {
+      "en": "Remote Strike, A Modern Military Memoir, on a table in Jackson Firearms.",
+      "tr": "Jackson Firearms'ta bir masada Remote Strike, A Modern Military Memoir kitabı.",
+      "sourceId": "magazine-046",
+      "feature": "magazine"
+    },
+    "gta6-community-safe-050": {
+      "en": "Enter the safe code from Vanessa's laptop.",
+      "tr": "Kasaya Vanessa'nın dizüstündeki kodu gir. Kod her oyunda değişebilir.",
+      "sourceId": "safe-050",
+      "feature": "safe"
+    },
+    "gta6-community-vehicle-spawn-011": {
+      "en": "Parked near the cabin.",
+      "tr": "Kulübenin yakınında park halinde.",
+      "sourceId": "vehicle-spawn-011",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-waink-curiosity-038": {
+      "en": "Scan the QR code to start a mission.",
+      "tr": "Görevi başlatmak için QR kodu tara.",
+      "sourceId": "waink-curiosity-038",
+      "feature": "easter-eggs"
+    },
+    "gta6-community-vehicle-spawn-012": {
+      "en": "On the shore, next to a couple sitting by a fire.",
+      "tr": "Kıyıda, ateşin başında oturan bir çiftin yanında.",
+      "sourceId": "vehicle-spawn-012",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-magazine-047": {
+      "en": "Magazine on the table. It unlocks the unique Tee'd Off Dino tattoo.",
+      "tr": "Masadaki dergi. Eşsiz Tee'd Off Dino dövmesini açar.",
+      "sourceId": "magazine-047",
+      "feature": "style-magazine"
+    },
+    "gta6-community-weapon-spawn-034": {
+      "en": "An assault rifle is here.",
+      "tr": "Burada bir saldırı tüfeği duruyor.",
+      "sourceId": "weapon-spawn-034",
+      "feature": "weapon-spawn"
+    },
+    "gta6-community-weapon-spawn-035": {
+      "en": "Inside the derailed train.",
+      "tr": "Raydan çıkmış trenin içinde.",
+      "sourceId": "weapon-spawn-035",
+      "feature": "unique-weapon"
+    },
+    "gta6-community-vehicle-spawn-013": {
+      "en": "Classic convertible just outside the barn with the Karin Cheshire Rebel.",
+      "tr": "Karin Cheshire Rebel'in durduğu ambarın hemen dışında klasik bir üstü açık araba.",
+      "sourceId": "vehicle-spawn-013",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-weapon-spawn-036": {
+      "en": "On top of the hay bales.",
+      "tr": "Saman balyalarının üstünde.",
+      "sourceId": "weapon-spawn-036",
+      "feature": "weapon-spawn"
+    },
+    "gta6-community-weapon-spawn-037": {
+      "en": "Unique weapon at the back of the garage.",
+      "tr": "Garajın arkasında eşsiz bir silah.",
+      "sourceId": "weapon-spawn-037",
+      "feature": "unique-weapon"
+    },
+    "gta6-community-safe-052": {
+      "en": "The code is directly under the collectible card. 62412 was reported and can change each game.",
+      "tr": "Kod, koleksiyon kartının hemen altında. Kaynakta 62412 geçiyor; kod her oyunda değişebilir.",
+      "sourceId": "safe-052",
+      "feature": "safe"
+    },
+    "gta6-community-ahol-street-art-004": {
+      "en": "A piece of Ahol street art.",
+      "tr": "Bir Ahol sokak sanatı parçası.",
+      "sourceId": "ahol-street-art-004",
+      "feature": "ahol-street-art"
+    },
+    "gta6-community-random-event-068": {
+      "en": "A man on the bridge is livestreaming.",
+      "tr": "Köprüdeki bir adam canlı yayın yapıyor.",
+      "sourceId": "random-event-068",
+      "feature": "random-event"
+    },
+    "gta6-community-ahol-street-art-005": {
+      "en": "Ahol street art showing a wheel.",
+      "tr": "Tekerlek gösteren bir Ahol sokak sanatı.",
+      "sourceId": "ahol-street-art-005",
+      "feature": "ahol-street-art"
+    },
+    "gta6-community-random-event-071": {
+      "en": "A crash with a bag you can take.",
+      "tr": "Alınabilir bir çantanın durduğu kaza yeri.",
+      "sourceId": "random-event-071",
+      "feature": "random-event"
+    },
+    "gta6-community-vehicle-spawn-014": {
+      "en": "On the hospital roof.",
+      "tr": "Hastanenin çatısında.",
+      "sourceId": "vehicle-spawn-014",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-vehicle-spawn-017": {
+      "en": "At the Port Gellhorn raceway, between the stands.",
+      "tr": "Port Gellhorn pistinde, tribünlerin arasında.",
+      "sourceId": "vehicle-spawn-017",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-weapon-spawn-040": {
+      "en": "At the Featherstone Islands shipwreck, in a crate on the beach.",
+      "tr": "Featherstone Adaları'ndaki enkazda, plajdaki sandıklardan birinin içinde.",
+      "sourceId": "weapon-spawn-040",
+      "feature": "weapon-spawn"
+    },
+    "gta6-community-magazine-048": {
+      "en": "On a stand by the door.",
+      "tr": "Kapının yanındaki sehpanın üstünde.",
+      "sourceId": "magazine-048",
+      "feature": "magazine"
+    },
+    "gta6-community-weapon-spawn-043": {
+      "en": "In the crate. Other players also found Molotovs, so the contents can change.",
+      "tr": "Sandığın içinde. Başka oyuncular molotof da bildirdi; içerik değişebilir.",
+      "sourceId": "weapon-spawn-043",
+      "feature": "weapon-spawn"
+    },
+    "gta6-community-weapon-spawn-044": {
+      "en": "On a crate in the fence's yard. A sawed-off shotgun was also reported, so the contents can change.",
+      "tr": "Fence'in avlusundaki bir sandığın üstünde. Bir oyuncu kısalmış pompalı bildirdi; içerik değişebilir.",
+      "sourceId": "weapon-spawn-044",
+      "feature": "weapon-spawn"
+    },
+    "gta6-community-magazine-049": {
+      "en": "On the bed. Scan it with WAiNK.",
+      "tr": "Yatağın üstünde. WAiNK ile taranır.",
+      "sourceId": "magazine-049",
+      "feature": "style-magazine"
+    },
+    "gta6-community-ahol-street-art-002": {
+      "en": "A black-and-white striped chair next to the alley dumpster.",
+      "tr": "Ara sokaktaki çöp konteynerinin yanında, siyah-beyaz çizgili bir sandalye.",
+      "sourceId": "ahol-street-art-002",
+      "feature": "ahol-street-art"
+    },
+    "gta6-community-weapon-spawn-046": {
+      "en": "In the crate. A player reported Molotov cocktails, so the contents can change.",
+      "tr": "Sandığın içinde. Bir oyuncu molotof kokteyli bildirdi; içerik değişebilir.",
+      "sourceId": "weapon-spawn-046",
+      "feature": "weapon-spawn"
+    },
+    "gta6-community-ahol-street-art-003": {
+      "en": "A pallet with painted eyes at the start of the right-hand alley.",
+      "tr": "Sağdaki ara sokağın başında, üstüne göz çizilmiş bir palet.",
+      "sourceId": "ahol-street-art-003",
+      "feature": "ahol-street-art"
+    },
+    "gta6-community-vehicle-spawn-018": {
+      "en": "Tempesta with the off-road kit.",
+      "tr": "Arazi kiti takılı bir Tempesta.",
+      "sourceId": "vehicle-spawn-018",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-weapon-spawn-048": {
+      "en": "On the top floor, near the safe.",
+      "tr": "En üst katta, kasanın yakınında.",
+      "sourceId": "weapon-spawn-048",
+      "feature": "unique-weapon"
+    },
+    "gta6-community-parachuting-003": {
+      "en": "Parachute box on the Effluvia roof.",
+      "tr": "Effluvia'nın çatısında paraşüt kutusu.",
+      "sourceId": "parachuting-003",
+      "feature": "parachuting"
+    },
+    "gta6-community-hidden-package-053": {
+      "en": "On the gas-station roof.",
+      "tr": "Benzinliğin çatısında.",
+      "sourceId": "hidden-package-053",
+      "feature": "hidden-packages"
+    },
+    "gta6-community-random-event-088": {
+      "en": "A yard sale that includes an alligator named Gary.",
+      "tr": "Gary adında bir timsahın da olduğu bir garaj satışı.",
+      "sourceId": "random-event-088",
+      "feature": "random-event"
+    },
+    "gta6-community-fishing-036": {
+      "en": "Part of Cal's fishing quest.",
+      "tr": "Cal'in balıkçılık görevinin bir parçası.",
+      "sourceId": "fishing-036",
+      "feature": "fishing"
+    },
+    "gta6-community-helipad-002": {
+      "en": "Helipad at the sheriff station.",
+      "tr": "Şeriflik binasının helipadı.",
+      "sourceId": "helipad-002",
+      "feature": "helipads"
+    },
+    "gta6-community-weapon-spawn-049": {
+      "en": "In a chest full of Molotovs.",
+      "tr": "Molotofla dolu bir sandığın içinde.",
+      "sourceId": "weapon-spawn-049",
+      "feature": "weapon-spawn"
+    },
+    "gta6-community-safe-057": {
+      "en": "Inside the wrecked ship. 0521 was reported and can change each game.",
+      "tr": "Batık geminin içinde. Kaynakta 0521 geçiyor; kod her oyunda değişebilir.",
+      "sourceId": "safe-057",
+      "feature": "safe"
+    },
+    "gta6-community-ahol-street-art-010": {
+      "en": "Behind the fence, leaning on the wall.",
+      "tr": "Çitin arkasında, duvara yaslı.",
+      "sourceId": "ahol-street-art-010",
+      "feature": "ahol-street-art"
+    },
+    "gta6-community-meteorite-030": {
+      "en": "In the O of the SOS sign.",
+      "tr": "SOS tabelasının O harfinin içinde.",
+      "sourceId": "meteorite-030",
+      "feature": "meteorite"
+    },
+    "gta6-community-ahol-street-art-012": {
+      "en": "Just inside the gated area, next to a red skip.",
+      "tr": "Çevrili alanın hemen içinde, kırmızı bir moloz konteynerinin yanında.",
+      "sourceId": "ahol-street-art-012",
+      "feature": "ahol-street-art"
+    },
+    "gta6-community-vehicle-spawn-024": {
+      "en": "A Tempesta is expected here. If it is missing, reload the save and check again.",
+      "tr": "Tempesta burada belirmesi beklenir. Yoksa kaydı yeniden yükleyip tekrar bak.",
+      "sourceId": "vehicle-spawn-024",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-weapon-spawn-050": {
+      "en": "Safe here. Reported door code 789987 and safe code 031462. Both can change each game.",
+      "tr": "Kasa burada. Kapı kodu kaynakta 789987, kasa kodu 031462 geçiyor. Kodlar her oyunda değişebilir.",
+      "sourceId": "weapon-spawn-050",
+      "feature": "unique-weapon"
+    },
+    "gta6-community-ahol-street-art-016": {
+      "en": "Between an orange construction sign and a garage marked Keep Clear.",
+      "tr": "Turuncu bir inşaat tabelası ile üstünde Keep Clear yazan garajın arasında.",
+      "sourceId": "ahol-street-art-016",
+      "feature": "ahol-street-art"
+    },
+    "gta6-community-standout-vehicle-120": {
+      "en": "Drivable green hatchback, stripped to the body and modified for off-road.",
+      "tr": "Kasasına kadar soyulmuş, sürülebilen, arazi için modifiyeli yeşil bir hatchback.",
+      "sourceId": "standout-vehicle-120",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-bar-138": {
+      "en": "Portuguese restaurant, open since 1995.",
+      "tr": "1995'ten beri açık bir Portekiz restoranı.",
+      "sourceId": "bar-138",
+      "feature": "bar"
+    },
+    "gta6-community-ahol-street-art-018": {
+      "en": "Down the alley by a red concrete bollard: a wheel rim with red decoration.",
+      "tr": "Ara sokakta, kırmızı beton babanın yanında, kırmızı süslü bir jant.",
+      "sourceId": "ahol-street-art-018",
+      "feature": "ahol-street-art"
+    },
+    "gta6-community-random-event-095": {
+      "en": "A man is filling a bathtub with gasoline.",
+      "tr": "Bir adam küvetini benzinle dolduruyor.",
+      "sourceId": "random-event-095",
+      "feature": "random-event"
+    },
+    "gta6-community-ahol-street-art-022": {
+      "en": "Just inside the open gated area, in front of a red skip.",
+      "tr": "Açık çevrili alanın hemen içinde, kırmızı bir moloz konteynerinin önünde.",
+      "sourceId": "ahol-street-art-022",
+      "feature": "ahol-street-art"
+    },
+    "gta6-community-weapon-spawn-053": {
+      "en": "In a crate that can be broken open.",
+      "tr": "Kırılarak açılan bir sandığın içinde.",
+      "sourceId": "weapon-spawn-053",
+      "feature": "weapon-spawn"
+    },
+    "gta6-community-clothing-071": {
+      "en": "Open the right-hand garage. The scuba tank is at the back.",
+      "tr": "Sağdaki garajı aç. Dalış tüpü arkada.",
+      "sourceId": "clothing-071",
+      "feature": "clothing-pickups"
+    },
+    "gta6-community-hidden-package-057": {
+      "en": "Among the flamingos on the beach. Use Focus to spot the right one.",
+      "tr": "Plajdaki flamingoların arasında. Doğru olanı Focus ile ayırt et.",
+      "sourceId": "hidden-package-057",
+      "feature": "cocaine-flamingos"
+    },
+    "gta6-community-vehicle-spawn-022": {
+      "en": "Parked here at night.",
+      "tr": "Gece burada park halinde.",
+      "sourceId": "vehicle-spawn-022",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-vehicle-request-017": {
+      "en": "In the parking lot.",
+      "tr": "Otoparkın içinde.",
+      "sourceId": "vehicle-request-017",
+      "feature": "vehicle-request"
+    },
+    "gta6-community-standout-vehicle-123": {
+      "en": "In the garage in the alley.",
+      "tr": "Ara sokaktaki garajın içinde.",
+      "sourceId": "standout-vehicle-123",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-ahol-street-art-023": {
+      "en": "In the grassy corner with rubbish and green dumpsters.",
+      "tr": "Çöplerin ve yeşil konteynerlerin durduğu çimenli köşede.",
+      "sourceId": "ahol-street-art-023",
+      "feature": "ahol-street-art"
+    },
+    "gta6-community-ahol-street-art-026": {
+      "en": "In the corner of the car park by the large red skip: a stack of tires painted green.",
+      "tr": "Otoparkın köşesinde, büyük kırmızı moloz konteynerinin yanında, yeşile boyanmış lastik yığını.",
+      "sourceId": "ahol-street-art-026",
+      "feature": "ahol-street-art"
+    },
+    "gta6-community-standout-vehicle-124": {
+      "en": "Parked here, and it looks far too good for the spot.",
+      "tr": "Burada park halinde. Durduğu yere göre fazla iyi görünüyor.",
+      "sourceId": "standout-vehicle-124",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-ahol-street-art-027": {
+      "en": "Behind the Euroform van, next to the silver shutters: a striped wheel.",
+      "tr": "Euroform minibüsünün arkasında, gümüş kepenklerin yanında, çizgili boyalı bir tekerlek.",
+      "sourceId": "ahol-street-art-027",
+      "feature": "ahol-street-art"
+    },
+    "gta6-community-ahol-street-art-028": {
+      "en": "Behind the petrol station, under the GAS sign on the wall: a painted wheel.",
+      "tr": "Benzinliğin arkasında, duvardaki GAS tabelasının altında, boyalı bir tekerlek.",
+      "sourceId": "ahol-street-art-028",
+      "feature": "ahol-street-art"
+    },
+    "gta6-community-vehicle-spawn-025": {
+      "en": "At the heliport. One player saw it here on 3 of 4 visits.",
+      "tr": "Heliportta. Bir oyuncu dört bakışın üçünde burada gördüğünü bildirdi.",
+      "sourceId": "vehicle-spawn-025",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-standout-vehicle-125": {
+      "en": "Pink and teal graffiti wrap, parked under the canopy.",
+      "tr": "Pembe ve deniz mavisi grafiti kaplamalı. Saçağın altında park halinde.",
+      "sourceId": "standout-vehicle-125",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-standout-vehicle-127": {
+      "en": "Black and purple, plate HWL YEAH, in the warehouse.",
+      "tr": "Siyah ve mor. Plaka HWL YEAH. Deponun içinde.",
+      "sourceId": "standout-vehicle-127",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-vehicle-spawn-026": {
+      "en": "A free helicopter.",
+      "tr": "Ücretsiz bir helikopter.",
+      "sourceId": "vehicle-spawn-026",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-hidden-package-062": {
+      "en": "In the store lockup.",
+      "tr": "Dükkânın kilitli deposunda.",
+      "sourceId": "hidden-package-062",
+      "feature": "cocaine-flamingos"
+    },
+    "gta6-community-magazine-054": {
+      "en": "Immediately right of the front door, on a shelf at head height.",
+      "tr": "Ön kapının hemen sağında, baş hizasındaki rafta.",
+      "sourceId": "magazine-054",
+      "feature": "magazine"
+    },
+    "gta6-community-random-event-111": {
+      "en": "Off the left side of the highway, a patch of trees is on fire.",
+      "tr": "Otoyolun solunda bir grup ağaç yanıyor.",
+      "sourceId": "random-event-111",
+      "feature": "random-event"
+    },
+    "gta6-community-clothing-072": {
+      "en": "Behind the house.",
+      "tr": "Evin arkasında.",
+      "sourceId": "clothing-072",
+      "feature": "clothing-pickups"
+    },
+    "gta6-community-parachuting-004": {
+      "en": "On top of the tower.",
+      "tr": "Kulenin üstünde.",
+      "sourceId": "parachuting-004",
+      "feature": "parachuting"
+    },
+    "gta6-community-hidden-package-077": {
+      "en": "In the garage.",
+      "tr": "Garajın içinde.",
+      "sourceId": "hidden-package-077",
+      "feature": "hidden-packages"
+    },
+    "gta6-community-safe-063": {
+      "en": "In the garage.",
+      "tr": "Garajın içinde.",
+      "sourceId": "safe-063",
+      "feature": "safe"
+    },
+    "gta6-community-safe-065": {
+      "en": "In the garage.",
+      "tr": "Garajın içinde.",
+      "sourceId": "safe-065",
+      "feature": "safe"
+    },
+    "gta6-community-standout-vehicle-152": {
+      "en": "Set: Demolition Derby. In a garage in Mount Kalaga.",
+      "tr": "Set: Demolition Derby. Mount Kalaga'da bir garajın içinde.",
+      "sourceId": "standout-vehicle-152",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-153": {
+      "en": "Set: Mudder. In a barn in Mount Kalaga National Park.",
+      "tr": "Set: Mudder. Mount Kalaga National Park'ta bir ambarın içinde.",
+      "sourceId": "standout-vehicle-153",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-159": {
+      "en": "Set: Chopper. Outside a bar in Millport.",
+      "tr": "Set: Chopper. Millport'ta bir barın dışında.",
+      "sourceId": "standout-vehicle-159",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-164": {
+      "en": "Set: Leonida Man. In a garage in Mount Hailes Country Club.",
+      "tr": "Set: Leonida Man. Mount Hailes Country Club'da bir garajın içinde.",
+      "sourceId": "standout-vehicle-164",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-167": {
+      "en": "Set: Mudder. In a barn in Mount Kalaga National Park.",
+      "tr": "Set: Mudder. Mount Kalaga National Park'ta bir ambarın içinde.",
+      "sourceId": "standout-vehicle-167",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-178": {
+      "en": "Set: Demolition Derby. In a garage in Ambrosia.",
+      "tr": "Set: Demolition Derby. Ambrosia'da bir garajın içinde.",
+      "sourceId": "standout-vehicle-178",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-185": {
+      "en": "Set: Demolition Derby. By a trailer in Ambrosia.",
+      "tr": "Set: Demolition Derby. Ambrosia'da bir karavanın yanında.",
+      "sourceId": "standout-vehicle-185",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-199": {
+      "en": "Set: Retro. In a hangar in Wild Hog Point.",
+      "tr": "Set: Retro. Wild Hog Point'te bir hangarın içinde.",
+      "sourceId": "standout-vehicle-199",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-211": {
+      "en": "Set: Hot Rods. In a garage in La Perle.",
+      "tr": "Set: Hot Rods. La Perle'de bir garajın içinde.",
+      "sourceId": "standout-vehicle-211",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-229": {
+      "en": "Set: Girlypop. Pfister Astron with hot pink accents, in a garage at a house in Belville.",
+      "tr": "Set: Girlypop. Belville'de bir evin garajında. Sıcak pembe ayrıntılı bir Pfister Astron.",
+      "sourceId": "standout-vehicle-229",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-232": {
+      "en": "Set: Street Racer. In a garage in Crosstown.",
+      "tr": "Set: Street Racer. Crosstown'da bir garajın içinde.",
+      "sourceId": "standout-vehicle-232",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-240": {
+      "en": "Set: Blinged Up. Outside a restaurant in Ocean Beach.",
+      "tr": "Set: Blinged Up. Ocean Beach'ta bir restoranın dışında.",
+      "sourceId": "standout-vehicle-240",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-250": {
+      "en": "Set: Ultra-Luxe. At a luxury residence in Starfish Island.",
+      "tr": "Set: Ultra-Luxe. Starfish Island'da bir lüks konutun yanında.",
+      "sourceId": "standout-vehicle-250",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-254": {
+      "en": "Set: Leonida Man. In a garage in Little Cuba.",
+      "tr": "Set: Leonida Man. Little Cuba'da bir garajın içinde.",
+      "sourceId": "standout-vehicle-254",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-255": {
+      "en": "Set: Clout Chaser. In a hangar in VCIA.",
+      "tr": "Set: Clout Chaser. VCIA'da bir hangarın içinde.",
+      "sourceId": "standout-vehicle-255",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-256": {
+      "en": "Set: Throwback. In a hangar in VCIA.",
+      "tr": "Set: Throwback. VCIA'da bir hangarın içinde.",
+      "sourceId": "standout-vehicle-256",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-257": {
+      "en": "Set: Ripped & Shredded. At a residence in Capri.",
+      "tr": "Set: Ripped & Shredded. Capri'de bir konutun yanında.",
+      "sourceId": "standout-vehicle-257",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-258": {
+      "en": "Set: Throwback. In a hangar in VCIA.",
+      "tr": "Set: Throwback. VCIA'da bir hangarın içinde.",
+      "sourceId": "standout-vehicle-258",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-279": {
+      "en": "Set: Girlypop. Outside a house in Watson Bay.",
+      "tr": "Set: Girlypop. Watson Bay'de bir evin dışında.",
+      "sourceId": "standout-vehicle-279",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-283": {
+      "en": "Set: Mudder. In a barn in Mount Kalaga National Park.",
+      "tr": "Set: Mudder. Mount Kalaga National Park'ta bir ambarın içinde.",
+      "sourceId": "standout-vehicle-283",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-284": {
+      "en": "Set: DriveShaft Famous. In a junkyard in Hamlet.",
+      "tr": "Set: DriveShaft Famous. Hamlet'te bir hurdalığın içinde.",
+      "sourceId": "standout-vehicle-284",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-standout-vehicle-286": {
+      "en": "Set: Girlypop. In a hangar in Grassrivers.",
+      "tr": "Set: Girlypop. Grassrivers'te bir hangarın içinde.",
+      "sourceId": "standout-vehicle-286",
+      "feature": "standout-vehicle"
+    },
+    "gta6-community-yellow-loot-box-136": {
+      "en": "Under the bridge.",
+      "tr": "Köprünün altında.",
+      "sourceId": "yellow-loot-box-136",
+      "feature": "yellow-loot-box"
+    },
+    "gta6-community-hidden-package-150": {
+      "en": "In front of the house.",
+      "tr": "Evin önünde.",
+      "sourceId": "hidden-package-150",
+      "feature": "cocaine-flamingos"
+    },
+    "gta6-community-bar-139": {
+      "en": "A DIY bar inside a private house in Ambrosia.",
+      "tr": "Ambrosia'da özel bir evin içinde bir DIY bar.",
+      "sourceId": "bar-139",
+      "feature": "bar"
+    },
+    "gta6-community-vehicle-spawn-068": {
+      "en": "Under the house.",
+      "tr": "Evin altında.",
+      "sourceId": "vehicle-spawn-068",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-safe-106": {
+      "en": "Safe code reported as 3476. It can change each game.",
+      "tr": "Kasa kodu kaynakta 3476 geçiyor. Kod her oyunda değişebilir.",
+      "sourceId": "safe-106",
+      "feature": "safe"
+    },
+    "gta6-community-clothing-077": {
+      "en": "Inside the trailer.",
+      "tr": "Karavanın içinde.",
+      "sourceId": "clothing-077",
+      "feature": "clothing-pickups"
+    },
+    "gta6-community-cocaine-flamingo-011": {
+      "en": "In front of the house.",
+      "tr": "Evin önünde.",
+      "sourceId": "cocaine-flamingo-011",
+      "feature": "cocaine-flamingos"
+    },
+    "gta6-community-cocaine-flamingo-012": {
+      "en": "In front of the house.",
+      "tr": "Evin önünde.",
+      "sourceId": "cocaine-flamingo-012",
+      "feature": "cocaine-flamingos"
+    },
+    "gta6-community-meteorite-100": {
+      "en": "Under the bridge.",
+      "tr": "Köprünün altında.",
+      "sourceId": "meteorite-100",
+      "feature": "meteorite"
+    },
+    "gta6-community-parachuting-009": {
+      "en": "At the top of the tower.",
+      "tr": "Kulenin tepesinde.",
+      "sourceId": "parachuting-009",
+      "feature": "parachuting"
+    },
+    "gta6-community-safe-118": {
+      "en": "Safe code reported as 9665. It can change each game.",
+      "tr": "Kasa kodu kaynakta 9665 geçiyor. Kod her oyunda değişebilir.",
+      "sourceId": "safe-118",
+      "feature": "safe"
+    },
+    "gta6-community-vehicle-spawn-123": {
+      "en": "In the garage.",
+      "tr": "Garajın içinde.",
+      "sourceId": "vehicle-spawn-123",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-vehicle-spawn-121": {
+      "en": "In the garage.",
+      "tr": "Garajın içinde.",
+      "sourceId": "vehicle-spawn-121",
+      "feature": "vehicle-spawn"
+    },
+    "gta6-community-food-and-drink-037": {
+      "en": "Fast-food stall.",
+      "tr": "Sokak yemeği tezgâhı.",
+      "sourceId": "food-and-drink-037",
+      "feature": "food-and-drink"
+    },
+    "gta6-community-food-and-drink-036": {
+      "en": "Fast-food stall.",
+      "tr": "Sokak yemeği tezgâhı.",
+      "sourceId": "food-and-drink-036",
+      "feature": "food-and-drink"
+    },
+    "gta6-community-food-and-drink-035": {
+      "en": "Fast-food stall.",
+      "tr": "Sokak yemeği tezgâhı.",
+      "sourceId": "food-and-drink-035",
+      "feature": "food-and-drink"
+    },
+    "gta6-community-food-and-drink-034": {
+      "en": "Fast-food stall.",
+      "tr": "Sokak yemeği tezgâhı.",
+      "sourceId": "food-and-drink-034",
+      "feature": "food-and-drink"
+    },
+    "gta6-community-magazine-106": {
+      "en": "Inside the house.",
+      "tr": "Evin içinde.",
+      "sourceId": "magazine-106",
+      "feature": "magazine"
+    },
+    "gta6-community-meteorite-102": {
+      "en": "Under the bridge.",
+      "tr": "Köprünün altında.",
+      "sourceId": "meteorite-102",
+      "feature": "meteorite"
+    },
+    "gta6-community-luxury-watch-036": {
+      "en": "Safe code reported as 731997. It can change each game.",
+      "tr": "Kasa kodu kaynakta 731997 geçiyor. Kod her oyunda değişebilir.",
+      "sourceId": "luxury-watch-036",
+      "feature": "luxury-watch"
+    },
+    "gta6-community-weapon-spawn-127": {
+      "en": "Inside the house.",
+      "tr": "Evin içinde.",
+      "sourceId": "weapon-spawn-127",
+      "feature": "weapon-spawn"
+    },
+    "gta6-community-vehicle-spawn-139": {
+      "en": "In the garage.",
+      "tr": "Garajın içinde.",
+      "sourceId": "vehicle-spawn-139",
+      "feature": "vehicle-spawn"
+    }
+  },
+  "fixes": {
+    "gta6-community-fence-003": {
+      "title": "Pawn City"
+    },
+    "gta6-community-hospital-003": {
+      "x": -0.5845554736578515,
+      "y": 0.7067976295871485
+    },
+    "gta6-community-bar-027": {
+      "title": "The Pier Hotel Poolside Bar"
+    },
+    "gta6-community-bar-028": {
+      "title": "La Costa Poolside Bar"
+    },
+    "gta6-community-cafe-takeout-034": {
+      "title": "Wiener Club"
+    },
+    "gta6-community-street-food-035": {
+      "title": "The Good Dough Bagel Co. - Peacock Bay",
+      "x": -0.5964873777364862,
+      "y": 0.599628550836149
+    },
+    "gta6-community-street-food-077": {
+      "title": "Rustler's Grill"
+    },
+    "gta6-community-street-food-109": {
+      "title": "Linnie's Diner",
+      "x": -0.7617339631013695,
+      "y": 0.964673628385021
+    },
+    "gta6-community-waink-landmark-020": {
+      "x": -0.5559686201361228,
+      "y": 0.6652392194494569
+    },
+    "gta6-community-collectible-card-098": {
+      "x": -0.6878881630744752,
+      "y": 0.3890759531821832
+    },
+    "gta6-community-police-station-014": {
+      "title": "Leonida Highway Patrol Station"
+    },
+    "gta6-community-ahol-street-art-004": {
+      "title": "Ahol Street Art: Mattress 318"
+    },
+    "gta6-community-ahol-street-art-005": {
+      "title": "Ahol Street Art: Wheel 71"
+    },
+    "gta6-community-magazine-049": {
+      "title": "Styling Magazine: Sunset Blush (Lucia make-up)"
+    },
+    "gta6-community-random-event-089": {
+      "title": "Manhunt (Side Mission)",
+      "x": -0.6524867522664572,
+      "y": 1.0489843304247737
+    },
+    "gta6-community-meteorite-036": {
+      "x": -0.7555194297270807,
+      "y": 0.987531219945964
+    },
+    "gta6-community-ahol-street-art-024": {
+      "title": "Ahol Street Art: Buckets 304"
+    },
+    "gta6-community-ahol-street-art-027": {
+      "x": -0.5903842773744259,
+      "y": 0.6648532263496835
+    },
+    "gta6-community-ahol-street-art-032": {
+      "title": "Ahol Street Art: Buckets 314"
+    },
+    "gta6-community-magazine-053": {
+      "title": "Styling Magazine: High Bun & MyMy Clip (Lucia)"
+    },
+    "gta6-community-scoop-container-002": {
+      "title": "Yellow Loot Box (garage)"
+    },
+    "gta6-community-ahol-street-art-033": {
+      "title": "Ahol Street Art: Chair 436"
+    },
+    "gta6-community-vehicle-spawn-029": {
+      "title": "Grotti RSX"
+    },
+    "gta6-community-random-event-177": {
+      "title": "Missing Posters (side mission)"
+    },
+    "gta6-community-comics-006": {
+      "title": "Book: Children of Wizard Wang (Dr Froogal)"
+    },
+    "gta6-community-unique-weapon-033": {
+      "x": -0.6471722547601689,
+      "y": 0.5249503232388041
+    },
+    "gta6-community-luxury-watch-014": {
+      "x": -0.8247364738614014,
+      "y": 0.6721699348413267
+    },
+    "gta6-community-random-event-202": {
+      "title": "Manhunt (Side Mission)"
+    },
+    "gta6-community-yellow-loot-box-150": {
+      "title": "Yellow Loot Box: Catalan Key #1"
+    },
+    "gta6-community-magazine-083": {
+      "title": "Styling Magazine: Lilac-Brown 90s Beachy Waves (Lucia)"
+    },
+    "gta6-community-hidden-package-140": {
+      "title": "Manatee Mailbox"
+    },
+    "gta6-community-hidden-package-141": {
+      "title": "Manatee Mailbox"
+    },
+    "gta6-community-luxury-watch-019": {
+      "title": "Luxury Watch: Crowex Octane 'Midas' (gang hideout)"
+    },
+    "gta6-community-random-event-265": {
+      "title": "Scarlet Sun (Sunshine Aura Reader)",
+      "x": -0.7836776947402377,
+      "y": 0.9607282123249703
+    },
+    "gta6-community-yellow-loot-box-233": {
+      "x": -0.6320002215567326,
+      "y": 0.43316677682427157
+    },
+    "gta6-community-magazine-096": {
+      "title": "Tattoo Magazine: Wandering Cowboy / Wandering Cowgirl"
+    },
+    "gta6-community-magazine-098": {
+      "title": "DriveShaft"
+    },
+    "gta6-community-hidden-package-180": {
+      "title": "Manatee Mailbox (cash)"
+    },
+    "gta6-community-hidden-package-182": {
+      "title": "Cocaine (pickup truck)"
+    },
+    "gta6-community-cocaine-flamingo-008": {
+      "title": "Cocaine Flamingo (yellow house)"
+    },
+    "gta6-community-random-event-373": {
+      "title": "Cool Dog on a Jet Ski"
+    },
+    "gta6-community-vehicle-spawn-097": {
+      "title": "Nagasaki SFB 1000"
+    },
+    "gta6-community-cocaine-flamingo-015": {
+      "x": -0.8301795479202613,
+      "y": 0.8375389757695424
+    },
+    "gta6-community-cocaine-flamingo-016": {
+      "title": "Cocaine (flamingo pool float)"
+    },
+    "gta6-community-unique-weapon-076": {
+      "x": -0.4991806427503799,
+      "y": 0.9418587684942842
+    },
+    "gta6-community-hidden-package-202": {
+      "x": -0.6799164168150426,
+      "y": 0.37998326353712053
+    },
+    "gta6-community-safe-126": {
+      "title": "Safe (second floor)"
+    },
+    "gta6-community-random-event-331": {
+      "title": "Rita Palm Reader Psychic"
+    },
+    "gta6-community-cocaine-flamingo-030": {
+      "x": -0.7619911162065126,
+      "y": 0.5196749480357725
+    },
+    "gta6-community-magazine-111": {
+      "title": "Tattoo Magazine: Vice City Monster Sculpture"
+    },
+    "gta6-community-waink-noflusher-001": {
+      "x": -0.4839657506960865,
+      "y": 0.7787198072642177
+    }
+  }
+}

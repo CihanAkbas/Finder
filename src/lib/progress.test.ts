@@ -605,6 +605,42 @@ test('alien codes, effigy quotas and optional mystery branches are not invented 
  assert.ok(unknown.warnings.some(text=>text.includes('üç kurban')))
 })
 
+test('GTABase sync renames an exact community pin and keeps curated placement notes', () => {
+  const pawn = gta6.markers.find((row) => row.id === 'gta6-community-fence-003')
+  assert.equal(pawn?.title, 'Pawn City')
+  assert.match(pawn?.descriptionTr ?? '', /Salton/)
+  assert.doesNotMatch(pawn?.descriptionTr ?? '', /\bpawn\b/i)
+  assert.equal(pawn?.sourceUrl, 'https://www.gtabase.com/gta-6/map/?feature=fence#fence-003')
+  const shrooms = gta6.markers.find((row) => row.id === 'gta6-community-hidden-package-030')
+  assert.match(shrooms?.descriptionTr ?? '', /buzdolab/)
+  const jet = gta6.markers.find((row) => row.id === 'gta6-community-card-americas-next-top-hooker-010')
+  assert.equal(jet?.title, 'Yellow Loot Box: Key Lento #2')
+  assert.match(jet?.descriptionTr ?? '', /kasaların/)
+})
+
+test('hidden loot keeps a placement note, including the Key Lento shrooms stash', () => {
+  const pin = gta6.markers.find((row) => row.id === 'gta6-community-hidden-package-030')
+  assert.ok(pin)
+  assert.equal(pin.title, 'Shrooms Stash ($240)')
+  assert.match(pin.descriptionTr ?? '', /buzdolab/)
+  assert.match(pin.descriptionTr ?? '', /karavan/)
+  assert.equal(pin.sourceUrl, 'https://www.gtabase.com/gta-6/map/?feature=hidden-packages#hidden-package-030')
+  const noted = gta6.markers.filter((row) => row.descriptionTr && row.reviewedAt === '2026-12-04')
+  assert.ok(noted.length >= 1500)
+})
+
+test('yellow loot boxes keep a placement note, including the Key Lento jet-ski box', () => {
+  const pin = gta6.markers.find((row) => row.id === 'gta6-community-card-americas-next-top-hooker-010')
+  assert.ok(pin)
+  assert.equal(pin.title, 'Yellow Loot Box: Key Lento #2')
+  assert.match(pin.descriptionTr ?? '', /jet ski/i)
+  assert.match(pin.descriptionTr ?? '', /kasaların/)
+  assert.match(pin.description, /jet ski/)
+  assert.equal(pin.sourceUrl, 'https://www.gtabase.com/gta-6/map/?feature=yellow-loot-box#card-americas-next-top-hooker-010')
+  const noted = gta6.markers.filter((row) => row.category === 'community-yellow-loot-box' && row.descriptionTr)
+  assert.ok(noted.length >= 370)
+})
+
 test('a reviewed vehicle-spawn route still warns that arrival does not guarantee a vehicle', () => {
  const guide = markerGuide({id:'reviewed-spawn',title:'Vehicle',category:'community-vehicle-spawn',x:0,y:0,description:'',guide:{directions:[{en:'Inspect the garage.',tr:'Garajı incele.'}]}}, 'en')
  assert.ok(guide.warnings.some(text=>text.includes('Arrival does not guarantee')))
